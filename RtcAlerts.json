@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64075,
-    "Timestamp": "2026-11-27 15:16",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:16 PM, Nov 27 2026 Stalled vehicle on SB I-15\u00A0before Charleston Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/27/file_attachments/3873838/attachment_0.png",
-    "Latitude": 36.15899619479174,
-    "Longitude": -115.16101956367494
-  },
-  {
     "UniqueId": 64080,
     "Timestamp": "2026-11-28 02:02",
     "IncidentType": "Crash",
@@ -740,5 +726,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874044/attachment_0.png",
     "Latitude": 36.2701554,
     "Longitude": -115.5937345
+  },
+  {
+    "UniqueId": 64132,
+    "Timestamp": "2026-11-28 15:15",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Lake Mead Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Rock Sprigs Dr",
+    "Impact": "Right lanes blocked.",
+    "Notes": "3:15 PM, Nov 28 2026 Crash on WB Lake Mead Blvd\u00A0at Rock Sprigs Dr. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874046/attachment_0.jpg",
+    "Latitude": 36.196109700000001,
+    "Longitude": -115.2470922
+  },
+  {
+    "UniqueId": 64133,
+    "Timestamp": "2026-11-28 15:19",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Windmill Ln",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:19 PM, Nov 28 2026 Stalled vehicle on SB 215 Southern Beltway\u00A0before Windmill Ln. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874072/attachment_0.png",
+    "Latitude": 36.042627600123957,
+    "Longitude": -115.13402582473329
   }
 ]
