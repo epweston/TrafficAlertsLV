@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64069,
-    "Timestamp": "2026-11-27 13:29",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "after",
-    "CrossStreet": "Red Rock Ranch Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "1:29 PM, Nov 27 2026 Crash on EB Sahara Ave\u00A0after Red Rock Ranch Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/27/file_attachments/3873828/attachment_0.png",
-    "Latitude": 36.145850600000003,
-    "Longitude": -115.34074099999999
-  },
-  {
     "UniqueId": 64070,
     "Timestamp": "2026-11-27 13:51",
     "IncidentType": "Crash",
@@ -698,5 +684,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874033/attachment_0.png",
     "Latitude": 36.166587100000001,
     "Longitude": -115.0621689
+  },
+  {
+    "UniqueId": 64124,
+    "Timestamp": "2026-11-28 13:43",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Blue Diamond Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:43 PM, Nov 28 2026 Stalled vehicle on SB I-15\u00A0before Blue Diamond Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874035/attachment_0.png",
+    "Latitude": 36.043451719876728,
+    "Longitude": -115.18080353736879
+  },
+  {
+    "UniqueId": 64125,
+    "Timestamp": "2026-11-28 13:45",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Northern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "I-11",
+    "Impact": "Left lane blocked.",
+    "Notes": "1:45 PM, Nov 28 2026 Crash on WB 215 Northern Beltway\u00A0before I-11. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874036/attachment_0.png",
+    "Latitude": 36.277752524515982,
+    "Longitude": -115.26709556579591
+  },
+  {
+    "UniqueId": 64126,
+    "Timestamp": "2026-11-28 13:47",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Paradise Rd",
+    "Relationship": "at",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Center lane blocked.",
+    "Notes": "1:47 PM, Nov 28 2026 Crash on SB Paradise Rd\u00A0at Tropicana Ave. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874039/attachment_0.png",
+    "Latitude": 36.101024170590854,
+    "Longitude": -115.14982939081087
   }
 ]
