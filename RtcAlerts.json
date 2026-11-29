@@ -1398,5 +1398,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874156/attachment_0.png",
     "Latitude": 36.107414800000001,
     "Longitude": -115.12367190000001
+  },
+  {
+    "UniqueId": 64180,
+    "Timestamp": "2026-11-29 00:35",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "12:35 AM, Nov 29 2026 Crash on SB I-11\u00A0before Flamingo Rd. Left lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.11502744006151,
+    "Longitude": -115.08282365906119
+  },
+  {
+    "UniqueId": 64181,
+    "Timestamp": "2026-11-29 00:36",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:36 AM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Craig Rd. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.24008509526989,
+    "Longitude": -115.10174274444582
+  },
+  {
+    "UniqueId": 64182,
+    "Timestamp": "2026-11-29 00:37",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Harmon Ave",
+    "Relationship": "at",
+    "CrossStreet": "Burnham Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:37 AM, Nov 29 2026 Crash on WB Harmon Ave\u00A0at Burnham Ave. Right lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.107414800000001,
+    "Longitude": -115.12367190000001
   }
 ]
