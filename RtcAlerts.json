@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64111,
-    "Timestamp": "2026-11-28 10:58",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Farm Rd",
-    "Relationship": "at",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Intersection partially blocked",
-    "Notes": "10:58 AM, Nov 28 2026 Crash on EB Farm Rd\u00A0at Rainbow Blvd. Intersection partially blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873998/attachment_0.png",
-    "Latitude": 36.297810800000001,
-    "Longitude": -115.24223859999999
-  },
-  {
-    "UniqueId": 64112,
-    "Timestamp": "2026-11-28 10:59",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Horizon Dr",
-    "Relationship": "at",
-    "CrossStreet": "Boulder Hwy",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "10:59 AM, Nov 28 2026 Crash on EB Horizon Dr\u00A0at Boulder Hwy. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873975/attachment_0.png",
-    "Latitude": 36.014086499999998,
-    "Longitude": -114.9536061
-  },
-  {
-    "UniqueId": 64113,
-    "Timestamp": "2026-11-28 11:14",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "College Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:14 AM, Nov 28 2026 Stalled vehicle on SB I-11\u00A0before College Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874019/attachment_0.png",
-    "Latitude": 36.000027078919814,
-    "Longitude": -114.96325289321217
-  },
-  {
     "UniqueId": 64114,
     "Timestamp": "2026-11-28 11:18",
     "IncidentType": "Crash",
@@ -1594,5 +1552,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874407/attachment_0.png",
     "Latitude": 36.158926000000001,
     "Longitude": -115.0935965
+  },
+  {
+    "UniqueId": 64225,
+    "Timestamp": "2026-11-29 11:15",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Washington Ave",
+    "Relationship": "before",
+    "CrossStreet": "I-15",
+    "Impact": "Intersection partially blocked",
+    "Notes": "11:15 AM, Nov 29 2026 Crash on WB Washington Ave\u00A0before I-15. Intersection partially blocked",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874430/attachment_0.png",
+    "Latitude": 36.180960652520049,
+    "Longitude": -115.14510597539126
   }
 ]
