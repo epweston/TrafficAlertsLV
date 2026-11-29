@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64085,
-    "Timestamp": "2026-11-28 04:26",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:26 AM, Nov 28 2026 Stalled vehicle on SB I-15\u00A0before Cheyenne Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873872/attachment_0.png",
-    "Latitude": 36.217617875912651,
-    "Longitude": -115.12388861409171
-  },
-  {
-    "UniqueId": 64086,
-    "Timestamp": "2026-11-28 04:29",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Cambridge St",
-    "Relationship": "before",
-    "CrossStreet": "Twain Ave",
-    "Impact": "Left shoulder blocked Right shoulder blocked.",
-    "Notes": "4:29 AM, Nov 28 2026 Crash on SB Cambridge St\u00A0before Twain Ave. Left shoulder blocked Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873873/attachment_0.png",
-    "Latitude": 36.122179600000003,
-    "Longitude": -115.1417946
-  },
-  {
     "UniqueId": 64087,
     "Timestamp": "2026-11-28 04:34",
     "IncidentType": "Crash",
@@ -1636,5 +1608,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874173/attachment_0.png",
     "Latitude": 36.126141958848514,
     "Longitude": -115.18059230343664
+  },
+  {
+    "UniqueId": 64202,
+    "Timestamp": "2026-11-29 04:27",
+    "IncidentType": "Police activity",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "4:27 AM, Nov 29 2026 Police activity on SB I-15\u00A0at Charleston Blvd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874176/attachment_0.png",
+    "Latitude": 36.15899619479174,
+    "Longitude": -115.16101956367494
   }
 ]
