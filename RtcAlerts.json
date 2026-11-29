@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64106,
-    "Timestamp": "2026-11-28 09:50",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:50 AM, Nov 28 2026 Stalled vehicle on SB I-15\u00A0at 215 Southern Beltway. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873959/attachment_0.png",
-    "Latitude": 36.063705299035611,
-    "Longitude": -115.18077135086061
-  },
-  {
-    "UniqueId": 64107,
-    "Timestamp": "2026-11-28 09:54",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:54 AM, Nov 28 2026 Stalled vehicle on SB I-15\u00A0at Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873961/attachment_0.png",
-    "Latitude": 36.114494117320874,
-    "Longitude": -115.18065333366396
-  },
-  {
     "UniqueId": 64108,
     "Timestamp": "2026-11-28 10:05",
     "IncidentType": "Crash",
@@ -1580,5 +1552,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874264/attachment_0.png",
     "Latitude": 35.968342972997235,
     "Longitude": -114.91009383325343
+  },
+  {
+    "UniqueId": 64219,
+    "Timestamp": "2026-11-29 09:49",
+    "IncidentType": "Police activity",
+    "Direction": "NB",
+    "PrimaryRoad": "Iron Horse Ct",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "All lanes are blocked.",
+    "Notes": "9:49 AM, Nov 29 2026 Police activity on NB Iron Horse Ct\u00A0at Charleston Blvd. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874243/attachment_0.png",
+    "Latitude": 36.159090499999998,
+    "Longitude": -115.2607228
+  },
+  {
+    "UniqueId": 64220,
+    "Timestamp": "2026-11-29 09:50",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Casino Dr",
+    "Relationship": "to",
+    "CrossStreet": "Colorado River Hwy",
+    "Impact": "Right turnlane blocked.",
+    "Notes": "9:50 AM, Nov 29 2026 Crash on NB Casino Dr\u00A0to Colorado River Hwy. Right turnlane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874245/attachment_0.png",
+    "Latitude": 36.171562999999999,
+    "Longitude": -115.1391009
   }
 ]
