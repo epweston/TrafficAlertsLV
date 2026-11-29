@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64110,
-    "Timestamp": "2026-11-28 10:45",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Pkwy",
-    "Relationship": "after",
-    "CrossStreet": "I-11",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:45 AM, Nov 28 2026 Crash on EB Lake Mead Pkwy\u00A0after I-11. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873971/attachment_0.png",
-    "Latitude": 36.033625694401444,
-    "Longitude": -115.0147810107534
-  },
-  {
     "UniqueId": 64111,
     "Timestamp": "2026-11-28 10:58",
     "IncidentType": "Crash",
@@ -1580,5 +1566,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874395/attachment_0.png",
     "Latitude": 36.274993366998793,
     "Longitude": -115.20657961738746
+  },
+  {
+    "UniqueId": 64223,
+    "Timestamp": "2026-11-29 10:43",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:43 AM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874422/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
   }
 ]
