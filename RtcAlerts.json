@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64119,
-    "Timestamp": "2026-11-28 12:55",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:55 PM, Nov 28 2026 Crash on WB Sunset Rd\u00A0at I-11. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874027/attachment_0.png",
-    "Latitude": 36.070325995097008,
-    "Longitude": -115.28861636686682
-  },
-  {
     "UniqueId": 64120,
     "Timestamp": "2026-11-28 13:08",
     "IncidentType": "Stalled vehicle",
@@ -1608,5 +1594,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874459/attachment_0.png",
     "Latitude": 36.174080704632161,
     "Longitude": -115.22413728104496
+  },
+  {
+    "UniqueId": 64234,
+    "Timestamp": "2026-11-29 13:00",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Spring Mountain Rd",
+    "Relationship": "before",
+    "CrossStreet": "I-15",
+    "Impact": "Intersection partially blocked",
+    "Notes": "1:00 PM, Nov 29 2026 Crash on EB Spring Mountain Rd\u00A0before I-15. Intersection partially blocked",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874462/attachment_0.png",
+    "Latitude": 36.126198294845885,
+    "Longitude": -115.1806533378587
   }
 ]
