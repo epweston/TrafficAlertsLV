@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64120,
-    "Timestamp": "2026-11-28 13:08",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Horizon Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:08 PM, Nov 28 2026 Stalled vehicle on SB I-11\u00A0before Horizon Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874029/attachment_0.png",
-    "Latitude": 36.011871323210563,
-    "Longitude": -114.99005374546798
-  },
-  {
     "UniqueId": 64121,
     "Timestamp": "2026-11-28 13:14",
     "IncidentType": "Crash",
@@ -1608,5 +1594,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874462/attachment_0.png",
     "Latitude": 36.126198294845885,
     "Longitude": -115.1806533378587
+  },
+  {
+    "UniqueId": 64235,
+    "Timestamp": "2026-11-29 13:08",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Frank Sinatra Dr",
+    "Relationship": "before",
+    "CrossStreet": "Sammy Davis Jr Dr",
+    "Impact": "Right turn lane blocked.",
+    "Notes": "1:08 PM, Nov 29 2026 Crash on NB Frank Sinatra Dr\u00A0before Sammy Davis Jr Dr. Right turn lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874444/attachment_0.png",
+    "Latitude": 36.120803500000001,
+    "Longitude": -115.18010510000001
   }
 ]
