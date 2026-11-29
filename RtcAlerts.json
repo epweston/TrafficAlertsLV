@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64121,
-    "Timestamp": "2026-11-28 13:14",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Pecos Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:14 PM, Nov 28 2026 Crash on WB 215 Southern Beltway\u00A0at Pecos Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874031/attachment_0.png",
-    "Latitude": 36.166761536436809,
-    "Longitude": -115.0982451648641
-  },
-  {
-    "UniqueId": 64122,
-    "Timestamp": "2026-11-28 13:15",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Main St",
-    "Impact": "",
-    "Notes": "1:15 PM, Nov 28 2026 Stalled vehicle on SB I-15\u00A0before Main St. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874014/attachment_0.png",
-    "Latitude": 36.175399899145084,
-    "Longitude": -115.14399336646459
-  },
-  {
-    "UniqueId": 64123,
-    "Timestamp": "2026-11-28 13:18",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Stewart Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:18 PM, Nov 28 2026 Crash on NB Nellis Blvd\u00A0at Stewart Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874033/attachment_0.png",
-    "Latitude": 36.166587100000001,
-    "Longitude": -115.0621689
-  },
-  {
     "UniqueId": 64124,
     "Timestamp": "2026-11-28 13:43",
     "IncidentType": "Stalled vehicle",
@@ -1608,5 +1566,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874444/attachment_0.png",
     "Latitude": 36.120803500000001,
     "Longitude": -115.18010510000001
+  },
+  {
+    "UniqueId": 64236,
+    "Timestamp": "2026-11-29 13:21",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Hualapai Way",
+    "Impact": ".",
+    "Notes": "1:21 PM, Nov 29 2026 Crash on EB Charleston Blvd\u00A0after Hualapai Way. .",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874464/attachment_0.png",
+    "Latitude": 36.159016100000002,
+    "Longitude": -115.31398280000001
   }
 ]
