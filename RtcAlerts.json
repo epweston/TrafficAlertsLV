@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64102,
-    "Timestamp": "2026-11-28 09:14",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Harmon Ave",
-    "Impact": "Intersection partially blocked",
-    "Notes": "9:14 AM, Nov 28 2026 Crash on SB Decatur Blvd\u00A0at Harmon Ave. Intersection partially blocked",
-    "ImagePath": "",
-    "Latitude": 36.108132148641936,
-    "Longitude": -115.20802793789625
-  },
-  {
     "UniqueId": 64103,
     "Timestamp": "2026-11-28 09:22",
     "IncidentType": "Stalled vehicle",
@@ -1566,5 +1552,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874239/attachment_0.png",
     "Latitude": 36.277752524515982,
     "Longitude": -115.26709556579591
+  },
+  {
+    "UniqueId": 64214,
+    "Timestamp": "2026-11-29 09:13",
+    "IncidentType": "Hazard",
+    "Direction": "NB",
+    "PrimaryRoad": "Iron Horse Ct",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "9:13 AM, Nov 29 2026 Hazard on NB Iron Horse Ct\u00A0at Charleston Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874198/attachment_0.png",
+    "Latitude": 36.159090499999998,
+    "Longitude": -115.2607228
   }
 ]
