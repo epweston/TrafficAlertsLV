@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64084,
-    "Timestamp": "2026-11-28 03:52",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "at",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "3:52 AM, Nov 28 2026 Crash on NB Durango Dr\u00A0at Cheyenne Ave. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873869/attachment_0.png",
-    "Latitude": 36.218685299999997,
-    "Longitude": -115.2788607
-  },
-  {
     "UniqueId": 64085,
     "Timestamp": "2026-11-28 04:26",
     "IncidentType": "Stalled vehicle",
@@ -1622,5 +1608,19 @@
     "ImagePath": "",
     "Latitude": 36.24008509526989,
     "Longitude": -115.10174274444582
+  },
+  {
+    "UniqueId": 64200,
+    "Timestamp": "2026-11-29 03:51",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Boulder Hwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:51 AM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Boulder Hwy. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.135899162360708,
+    "Longitude": -115.09041309356691
   }
 ]
