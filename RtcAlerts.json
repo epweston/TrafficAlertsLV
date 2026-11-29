@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64081,
-    "Timestamp": "2026-11-28 02:32",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "at",
-    "CrossStreet": "Sandhill Rd",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "2:32 AM, Nov 28 2026 Crash on EB Sunset Rd\u00A0at Sandhill Rd. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873846/attachment_0.png",
-    "Latitude": 36.0712847,
-    "Longitude": -115.09180379999999
-  },
-  {
     "UniqueId": 64082,
     "Timestamp": "2026-11-28 03:24",
     "IncidentType": "Police activity",
@@ -1566,5 +1552,33 @@
     "ImagePath": "",
     "Latitude": 36.203004300000003,
     "Longitude": -115.169821
+  },
+  {
+    "UniqueId": 64193,
+    "Timestamp": "2026-11-29 02:51",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Boulder Hwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:51 AM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Boulder Hwy. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.135899162360708,
+    "Longitude": -115.09041309356691
+  },
+  {
+    "UniqueId": 64194,
+    "Timestamp": "2026-11-29 02:53",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Center lane blocked.",
+    "Notes": "2:53 AM, Nov 29 2026 Crash on EB Sahara Ave\u00A0at Eastern Ave. Center lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.144294932038925,
+    "Longitude": -115.11880155749233
   }
 ]
