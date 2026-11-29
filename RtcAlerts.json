@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64108,
-    "Timestamp": "2026-11-28 10:05",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Center lane blocked.",
-    "Notes": "10:05 AM, Nov 28 2026 Crash on NB I-15\u00A0at Craig Rd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3873979/attachment_0.png",
-    "Latitude": 36.240197551211345,
-    "Longitude": -115.10190368118145
-  },
-  {
     "UniqueId": 64109,
     "Timestamp": "2026-11-28 10:06",
     "IncidentType": "Stalled vehicle",
@@ -1580,5 +1566,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874245/attachment_0.png",
     "Latitude": 36.171562999999999,
     "Longitude": -115.1391009
+  },
+  {
+    "UniqueId": 64221,
+    "Timestamp": "2026-11-29 10:01",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Mile 9",
+    "Impact": "Left shoulder blocked.",
+    "Notes": "10:01 AM, Nov 29 2026 Stalled vehicle on SB I-15\u00A0before Mile 9. Left shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874346/attachment_0.png",
+    "Latitude": null,
+    "Longitude": null
   }
 ]
