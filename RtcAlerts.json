@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64115,
-    "Timestamp": "2026-11-28 11:31",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "to",
-    "CrossStreet": "I-11",
-    "Impact": "Left turn lane blocked.",
-    "Notes": "11:31 AM, Nov 28 2026 Crash on WB Charleston Blvd\u00A0to I-11. Left turn lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874005/attachment_0.jpg",
-    "Latitude": 36.158822962125562,
-    "Longitude": -115.09162011384075
-  },
-  {
-    "UniqueId": 64116,
-    "Timestamp": "2026-11-28 11:32",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "to",
-    "CrossStreet": "I-11",
-    "Impact": "Right turn lane blocked.",
-    "Notes": "11:32 AM, Nov 28 2026 Crash on WB Charleston Blvd\u00A0to I-11. Right turn lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.158822962125562,
-    "Longitude": -115.09162011384075
-  },
-  {
-    "UniqueId": 64117,
-    "Timestamp": "2026-11-28 11:38",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:38 AM, Nov 28 2026 Stalled vehicle on NB I-11\u00A0at Eastern Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874023/attachment_0.png",
-    "Latitude": 36.167848542478005,
-    "Longitude": -115.11594772338869
-  },
-  {
     "UniqueId": 64118,
     "Timestamp": "2026-11-28 12:17",
     "IncidentType": "Crash",
@@ -1580,5 +1538,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874433/attachment_0.png",
     "Latitude": 36.21922790273323,
     "Longitude": -115.32768125268741
+  },
+  {
+    "UniqueId": 64228,
+    "Timestamp": "2026-11-29 11:49",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Railroad Pass",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:49 AM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Railroad Pass. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874413/attachment_0.png",
+    "Latitude": 35.966225110000003,
+    "Longitude": -114.91261513000001
   }
 ]
