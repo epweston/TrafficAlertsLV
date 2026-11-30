@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64217,
-    "Timestamp": "2026-11-29 09:26",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "I-11",
-    "Impact": "Exit 38 temporarily closed Use other routes",
-    "Notes": "9:26 AM, Nov 29 2026 Crash on EB 215 Northern Beltway\u00A0before I-11. Exit 38 temporarily closed Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874242/attachment_0.jpg",
-    "Latitude": 36.277752524515982,
-    "Longitude": -115.26709556579591
-  },
-  {
-    "UniqueId": 64218,
-    "Timestamp": "2026-11-29 09:28",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Railroad Pass Casino Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:28 AM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Railroad Pass Casino Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874264/attachment_0.png",
-    "Latitude": 35.968342972997235,
-    "Longitude": -114.91009383325343
-  },
-  {
     "UniqueId": 64219,
     "Timestamp": "2026-11-29 09:49",
     "IncidentType": "Police activity",
@@ -1048,5 +1020,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875391/attachment_0.png",
     "Latitude": 36.101021600000003,
     "Longitude": -115.1279854
+  },
+  {
+    "UniqueId": 64293,
+    "Timestamp": "2026-11-30 09:40",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "Paradise Rd",
+    "Relationship": "over",
+    "CrossStreet": "Flight Path Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:40 AM, Nov 30 2026 Stalled vehicle on SB Paradise Rd\u00A0over Flight Path Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875421/attachment_0.png",
+    "Latitude": 36.085028807921326,
+    "Longitude": -115.14472782611848
   }
 ]
