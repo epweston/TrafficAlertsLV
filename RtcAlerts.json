@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64230,
-    "Timestamp": "2026-11-29 11:59",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Boulder Hwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:59 AM, Nov 29 2026 Stalled vehicle on SB I-11\u00A0at Boulder Hwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874437/attachment_0.png",
-    "Latitude": 36.135899162360708,
-    "Longitude": -115.09041309356691
-  },
-  {
-    "UniqueId": 64231,
-    "Timestamp": "2026-11-29 12:21",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "at",
-    "CrossStreet": "Pirates Cove Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:21 PM, Nov 29 2026 Crash on NB Buffalo Dr\u00A0at Pirates Cove Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874416/attachment_0.png",
-    "Latitude": 36.175862899999998,
-    "Longitude": -115.2596829
-  },
-  {
     "UniqueId": 64232,
     "Timestamp": "2026-11-29 12:37",
     "IncidentType": "Crash",
@@ -992,5 +964,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875788/attachment_0.png",
     "Latitude": 36.095591400000004,
     "Longitude": -115.1482046
+  },
+  {
+    "UniqueId": 64302,
+    "Timestamp": "2026-11-30 12:23",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Carey Ave",
+    "Impact": "Left lanes blocked.",
+    "Notes": "12:23 PM, Nov 30 2026 Crash on SB Nellis Blvd\u00A0at Carey Ave. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875884/attachment_0.jpg",
+    "Latitude": 36.203605699999997,
+    "Longitude": -115.06225689999999
+  },
+  {
+    "UniqueId": 64303,
+    "Timestamp": "2026-11-30 12:26",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Indigo Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:26 PM, Nov 30 2026 Crash on EB Charleston Blvd\u00A0at Indigo Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875888/attachment_0.png",
+    "Latitude": 36.1589016,
+    "Longitude": -115.3185885
   }
 ]
