@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64237,
-    "Timestamp": "2026-11-29 13:48",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Warm Springs Rd",
-    "Relationship": "after",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Intersection partially blocked",
-    "Notes": "1:48 PM, Nov 29 2026 Crash on WB Warm Springs Rd\u00A0after 215 Southern Beltway. Intersection partially blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874447/attachment_0.png",
-    "Latitude": 36.173663860844933,
-    "Longitude": -115.13790452024138
-  },
-  {
     "UniqueId": 64238,
     "Timestamp": "2026-11-29 14:18",
     "IncidentType": "Crash",
@@ -964,5 +950,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875980/attachment_0.png",
     "Latitude": 36.158801293307732,
     "Longitude": -115.09162008762361
+  },
+  {
+    "UniqueId": 64307,
+    "Timestamp": "2026-11-30 13:55",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Blue Diamond Rd",
+    "Relationship": "to",
+    "CrossStreet": "Nb I-15",
+    "Impact": "Left lane blocked.",
+    "Notes": "1:55 PM, Nov 30 2026 Crash on EB Blue Diamond Rd ramp to NB I-15. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876028/attachment_0.png",
+    "Latitude": 36.162990899999997,
+    "Longitude": -115.1604596
+  },
+  {
+    "UniqueId": 64308,
+    "Timestamp": "2026-11-30 13:57",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Casino Center Blvd",
+    "Impact": "Single lane blocked. Expect Delays",
+    "Notes": "1:57 PM, Nov 30 2026 Crash on WB Charleston Blvd\u00A0at Casino Center Blvd. Single lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876044/attachment_0.jpg",
+    "Latitude": 36.158899599999998,
+    "Longitude": -115.1523543
   }
 ]
