@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64228,
-    "Timestamp": "2026-11-29 11:49",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Railroad Pass",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:49 AM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Railroad Pass. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874413/attachment_0.png",
-    "Latitude": 35.966225110000003,
-    "Longitude": -114.91261513000001
-  },
-  {
     "UniqueId": 64229,
     "Timestamp": "2026-11-29 11:56",
     "IncidentType": "Stalled vehicle",
@@ -992,5 +978,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875741/attachment_0.png",
     "Latitude": 36.174080704632161,
     "Longitude": -115.22413728104496
+  },
+  {
+    "UniqueId": 64300,
+    "Timestamp": "2026-11-30 11:47",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "Pahrump Valley Hwy",
+    "Relationship": "at",
+    "CrossStreet": "Mm 17",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:47 AM, Nov 30 2026 Stalled vehicle on WB Pahrump Valley Hwy\u00A0at MM 17. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875759/attachment_0.png",
+    "Latitude": 36.156549400000003,
+    "Longitude": -115.2293068
   }
 ]
