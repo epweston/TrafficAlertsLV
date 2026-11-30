@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64213,
-    "Timestamp": "2026-11-29 09:07",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "I-11",
-    "Impact": "Gore and right shoulder blocked",
-    "Notes": "9:07 AM, Nov 29 2026 Crash on EB 215 Northern Beltway\u00A0before I-11. Gore and right shoulder blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874239/attachment_0.png",
-    "Latitude": 36.277752524515982,
-    "Longitude": -115.26709556579591
-  },
-  {
-    "UniqueId": 64214,
-    "Timestamp": "2026-11-29 09:13",
-    "IncidentType": "Hazard",
-    "Direction": "NB",
-    "PrimaryRoad": "Iron Horse Ct",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:13 AM, Nov 29 2026 Hazard on NB Iron Horse Ct\u00A0at Charleston Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874198/attachment_0.png",
-    "Latitude": 36.159090499999998,
-    "Longitude": -115.2607228
-  },
-  {
     "UniqueId": 64215,
     "Timestamp": "2026-11-29 09:17",
     "IncidentType": "Stalled vehicle",
@@ -1076,5 +1048,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875255/attachment_0.png",
     "Latitude": 36.217617875912651,
     "Longitude": -115.12740612030031
+  },
+  {
+    "UniqueId": 64291,
+    "Timestamp": "2026-11-30 09:10",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Boulder Hwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:10 AM, Nov 30 2026 Stalled vehicle on NB I-11\u00A0after Boulder Hwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875325/attachment_0.png",
+    "Latitude": 36.135899162360708,
+    "Longitude": -115.09041309356691
   }
 ]
