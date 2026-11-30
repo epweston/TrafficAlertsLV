@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64148,
-    "Timestamp": "2026-11-28 17:46",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:46 PM, Nov 28 2026 Stalled vehicle on SB 215 Western Beltway\u00A0at Lake Mead Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/28/file_attachments/3874090/attachment_0.png",
-    "Latitude": 36.205568079996773,
-    "Longitude": -115.34099578857423
-  },
-  {
     "UniqueId": 64149,
     "Timestamp": "2026-11-28 18:00",
     "IncidentType": "Crash",
@@ -1440,5 +1426,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874484/attachment_0.png",
     "Latitude": 36.1701117,
     "Longitude": -115.2059091
+  },
+  {
+    "UniqueId": 64251,
+    "Timestamp": "2026-11-29 17:45",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Washington Ave",
+    "Relationship": "after",
+    "CrossStreet": "Martin L King Blvd",
+    "Impact": "Right lane blocked. Expect Delays",
+    "Notes": "5:45 PM, Nov 29 2026 Crash on WB Washington Ave\u00A0after Martin L King Blvd. Right lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874507/attachment_0.png",
+    "Latitude": 36.180812699999997,
+    "Longitude": -115.1607751
+  },
+  {
+    "UniqueId": 64252,
+    "Timestamp": "2026-11-29 17:48",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:48 PM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Jones Blvd off ramp. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874485/attachment_0.png",
+    "Latitude": 36.173306500000002,
+    "Longitude": -115.2242504
   }
 ]
