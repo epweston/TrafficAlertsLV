@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64222,
-    "Timestamp": "2026-11-29 10:29",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:29 AM, Nov 29 2026 Stalled vehicle on NB 215 Northern Beltway\u00A0after Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874395/attachment_0.png",
-    "Latitude": 36.274993366998793,
-    "Longitude": -115.20657961738746
-  },
-  {
-    "UniqueId": 64223,
-    "Timestamp": "2026-11-29 10:43",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:43 AM, Nov 29 2026 Stalled vehicle on NB I-11\u00A0at Russell Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874422/attachment_0.png",
-    "Latitude": 36.083251347122911,
-    "Longitude": -115.04975616931917
-  },
-  {
     "UniqueId": 64224,
     "Timestamp": "2026-11-29 10:55",
     "IncidentType": "Crash",
@@ -1048,5 +1020,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875473/attachment_0.png",
     "Latitude": 36.063705299035611,
     "Longitude": -115.18077135086061
+  },
+  {
+    "UniqueId": 64298,
+    "Timestamp": "2026-11-30 10:38",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Spring Mountain Rd",
+    "Relationship": "at",
+    "CrossStreet": "Duneville St",
+    "Impact": "",
+    "Notes": "10:38 AM, Nov 30 2026 Crash on EB Spring Mountain Rd\u00A0at Duneville St. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875623/attachment_0.jpg",
+    "Latitude": 36.125649000000003,
+    "Longitude": -115.2207319
   }
 ]
