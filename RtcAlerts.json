@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64208,
-    "Timestamp": "2026-11-29 05:58",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Boulder Hwy",
-    "Relationship": "at",
-    "CrossStreet": "Desert Horizon Dr",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:58 AM, Nov 29 2026 Crash on NB Boulder Hwy\u00A0at Desert Horizon Dr. Left lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.089173500000001,
-    "Longitude": -115.03754170000001
-  },
-  {
     "UniqueId": 64209,
     "Timestamp": "2026-11-29 07:48",
     "IncidentType": "Crash",
@@ -894,5 +880,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3874744/attachment_0.png",
     "Latitude": 36.173306500000002,
     "Longitude": -115.2242504
+  },
+  {
+    "UniqueId": 64272,
+    "Timestamp": "2026-11-30 05:55",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Cheyenne Ave",
+    "Relationship": "after",
+    "CrossStreet": "Civic Ctr Dr",
+    "Impact": "Right turn ane blocked.",
+    "Notes": "5:55 AM, Nov 30 2026 Crash on WB Cheyenne Ave\u00A0after Civic Ctr Dr. Right turn ane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3874753/attachment_0.png",
+    "Latitude": 36.217594200000001,
+    "Longitude": -115.12107260000001
   }
 ]
