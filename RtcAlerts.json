@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64221,
-    "Timestamp": "2026-11-29 10:01",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Mile 9",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "10:01 AM, Nov 29 2026 Stalled vehicle on SB I-15\u00A0before Mile 9. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874346/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 64222,
     "Timestamp": "2026-11-29 10:29",
     "IncidentType": "Stalled vehicle",
@@ -1034,5 +1020,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875441/attachment_0.png",
     "Latitude": 36.144511529274723,
     "Longitude": -115.2082051186522
+  },
+  {
+    "UniqueId": 64296,
+    "Timestamp": "2026-11-30 09:57",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Northern Beltway",
+    "Relationship": "to",
+    "CrossStreet": "I-11",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:57 AM, Nov 30 2026 Stalled vehicle on EB 215 Northern Beltway\u00A0to I-11. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875467/attachment_0.png",
+    "Latitude": 36.277752524515982,
+    "Longitude": -115.26709556579591
+  },
+  {
+    "UniqueId": 64297,
+    "Timestamp": "2026-11-30 09:59",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:59 AM, Nov 30 2026 Stalled vehicle on SB I-15\u00A0before 215 Southern Beltway. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875473/attachment_0.png",
+    "Latitude": 36.063705299035611,
+    "Longitude": -115.18077135086061
   }
 ]
