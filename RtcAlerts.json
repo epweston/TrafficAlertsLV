@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64194,
-    "Timestamp": "2026-11-29 02:53",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "at",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Center lane blocked.",
-    "Notes": "2:53 AM, Nov 29 2026 Crash on EB Sahara Ave\u00A0at Eastern Ave. Center lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.144294932038925,
-    "Longitude": -115.11880155749233
-  },
-  {
-    "UniqueId": 64195,
-    "Timestamp": "2026-11-29 03:01",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "after",
-    "CrossStreet": "Commerce St",
-    "Impact": "",
-    "Notes": "3:01 AM, Nov 29 2026 Crash on EB Cheyenne Ave\u00A0after Commerce St. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.217951139681212,
-    "Longitude": -115.14308631629875
-  },
-  {
-    "UniqueId": 64196,
-    "Timestamp": "2026-11-29 03:01",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Carey Ave",
-    "Relationship": "at",
-    "CrossStreet": "Clayton St All Lanes Are",
-    "Impact": "Expect Delays Use other routes",
-    "Notes": "3:01 AM, Nov 29 2026 Crash on WB Carey Ave\u00A0at Clayton St. All lanes are blocked. Expect Delays Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.203004300000003,
-    "Longitude": -115.169821
-  },
-  {
     "UniqueId": 64197,
     "Timestamp": "2026-11-29 03:19",
     "IncidentType": "Crash",
@@ -964,5 +922,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3874579/attachment_0.png",
     "Latitude": 36.162982900000003,
     "Longitude": -115.1619979
+  },
+  {
+    "UniqueId": 64263,
+    "Timestamp": "2026-11-30 03:00",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:00 AM, Nov 30 2026 Stalled vehicle on NB I-11\u00A0at I-15. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3874565/attachment_0.png",
+    "Latitude": 36.174201411171254,
+    "Longitude": -115.1549688891995
   }
 ]
