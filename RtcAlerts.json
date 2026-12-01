@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64287,
-    "Timestamp": "2026-11-30 08:07",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Lamb Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Center lane blocked.",
-    "Notes": "8:07 AM, Nov 30 2026 Crash on SB Lamb Blvd\u00A0before Las Vegas Blvd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875034/attachment_0.jpg",
-    "Latitude": 36.2254231,
-    "Longitude": -115.08002999999999
-  },
-  {
     "UniqueId": 64288,
     "Timestamp": "2026-11-30 08:24",
     "IncidentType": "Crash",
@@ -1426,5 +1412,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876892/attachment_0.jpg",
     "Latitude": 36.114494117320874,
     "Longitude": -115.18065333366396
+  },
+  {
+    "UniqueId": 64389,
+    "Timestamp": "2026-12-01 08:07",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:07 AM, Dec 01 2026 Crash on NB I-15 (CD Rd)\u00A0at Russell Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876909/attachment_0.jpg",
+    "Latitude": 36.085973850000002,
+    "Longitude": -115.18076596
   }
 ]
