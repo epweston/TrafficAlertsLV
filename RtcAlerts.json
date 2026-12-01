@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64257,
-    "Timestamp": "2026-11-29 21:32",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Silverado Ranch Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:32 PM, Nov 29 2026 Stalled vehicle on SB I-15\u00A0before Silverado Ranch Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874492/attachment_0.png",
-    "Latitude": 36.01340138174109,
-    "Longitude": -115.18049792344952
-  },
-  {
     "UniqueId": 64258,
     "Timestamp": "2026-11-29 21:37",
     "IncidentType": "Stalled vehicle",
@@ -1342,5 +1328,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876344/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64354,
+    "Timestamp": "2026-11-30 21:31",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Durango Dr",
+    "Relationship": "at",
+    "CrossStreet": "Twain Ave",
+    "Impact": "2 Left lanes blocked. Expect Delays",
+    "Notes": "9:31 PM, Nov 30 2026 Crash on SB Durango Dr\u00A0at Twain Ave. 2 Left lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876312/attachment_0.png",
+    "Latitude": 36.122235000000003,
+    "Longitude": -115.27898070000001
   }
 ]
