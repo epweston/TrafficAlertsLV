@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64251,
-    "Timestamp": "2026-11-29 17:45",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Washington Ave",
-    "Relationship": "after",
-    "CrossStreet": "Martin L King Blvd",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "5:45 PM, Nov 29 2026 Crash on WB Washington Ave\u00A0after Martin L King Blvd. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874507/attachment_0.png",
-    "Latitude": 36.180812699999997,
-    "Longitude": -115.1607751
-  },
-  {
     "UniqueId": 64252,
     "Timestamp": "2026-11-29 17:48",
     "IncidentType": "Stalled vehicle",
@@ -1202,5 +1188,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876277/attachment_0.png",
     "Latitude": 36.18108189032673,
     "Longitude": -115.14517307281496
+  },
+  {
+    "UniqueId": 64338,
+    "Timestamp": "2026-11-30 17:44",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Buffalo Dr",
+    "Relationship": "before",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lane blocked. Expect Delays",
+    "Notes": "5:44 PM, Nov 30 2026 Crash on NB Buffalo Dr\u00A0before Charleston Blvd. Left lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876279/attachment_0.png",
+    "Latitude": 36.159044199999997,
+    "Longitude": -115.2623966
   }
 ]
