@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64282,
-    "Timestamp": "2026-11-30 07:24",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "before",
-    "CrossStreet": "Pecos Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:24 AM, Nov 30 2026 Crash on EB Flamingo Rd\u00A0before Pecos Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3874914/attachment_0.png",
-    "Latitude": 36.115209200000002,
-    "Longitude": -115.1008898
-  },
-  {
-    "UniqueId": 64283,
-    "Timestamp": "2026-11-30 07:24",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rancho Dr",
-    "Relationship": "at",
-    "CrossStreet": "Ernest May Ln",
-    "Impact": "Intersection partially blocked",
-    "Notes": "7:24 AM, Nov 30 2026 Crash on SB Rancho Dr\u00A0at Ernest May Ln. Intersection partially blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3874915/attachment_0.jpg",
-    "Latitude": 36.179349199999997,
-    "Longitude": -115.1777766
-  },
-  {
     "UniqueId": 64284,
     "Timestamp": "2026-11-30 07:32",
     "IncidentType": "Stalled vehicle",
@@ -1412,5 +1384,19 @@
     "ImagePath": "",
     "Latitude": 36.126141958848514,
     "Longitude": -115.18059230343664
+  },
+  {
+    "UniqueId": 64383,
+    "Timestamp": "2026-12-01 07:26",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Craig Rd",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "3 Right lanes blocked. Expect Delays",
+    "Notes": "7:26 AM, Dec 01 2026 Crash on WB Craig Rd\u00A0at I-15. 3 Right lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876810/attachment_0.png",
+    "Latitude": 36.240214888276881,
+    "Longitude": -115.10188763197212
   }
 ]
