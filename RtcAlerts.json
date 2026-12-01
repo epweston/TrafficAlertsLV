@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64304,
-    "Timestamp": "2026-11-30 13:14",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "at",
-    "CrossStreet": "Mountain Vista St",
-    "Impact": "",
-    "Notes": "1:14 PM, Nov 30 2026 Crash on EB Flamingo Rd\u00A0at Mountain Vista St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875939/attachment_0.png",
-    "Latitude": 36.114978399999998,
-    "Longitude": -115.0737826
-  },
-  {
     "UniqueId": 64305,
     "Timestamp": "2026-11-30 13:27",
     "IncidentType": "Crash",
@@ -1524,5 +1510,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878338/attachment_0.jpg",
     "Latitude": 36.173486845471338,
     "Longitude": -115.20597436933767
+  },
+  {
+    "UniqueId": 64413,
+    "Timestamp": "2026-12-01 13:14",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:14 PM, Dec 01 2026 Stalled vehicle on SB I-11\u00A0at Rancho Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878380/attachment_0.jpg",
+    "Latitude": 36.17515833813831,
+    "Longitude": -115.17439842224121
+  },
+  {
+    "UniqueId": 64414,
+    "Timestamp": "2026-12-01 13:16",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "at",
+    "CrossStreet": "Durango Dr",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "1:16 PM, Dec 01 2026 Crash on WB Sunset Rd\u00A0at Durango Dr. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878384/attachment_0.png",
+    "Latitude": 36.070465899999988,
+    "Longitude": -115.27951229999999
   }
 ]
