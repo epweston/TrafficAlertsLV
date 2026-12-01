@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64288,
-    "Timestamp": "2026-11-30 08:24",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "after",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:24 AM, Nov 30 2026 Crash on WB Sunset Rd\u00A0after Durango Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875106/attachment_0.png",
-    "Latitude": 36.070465899999988,
-    "Longitude": -115.27951229999999
-  },
-  {
-    "UniqueId": 64289,
-    "Timestamp": "2026-11-30 08:35",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:35 AM, Nov 30 2026 Crash on WB Cheyenne Ave\u00A0at I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875266/attachment_0.jpg",
-    "Latitude": 36.217665489308381,
-    "Longitude": -115.12400501844569
-  },
-  {
     "UniqueId": 64290,
     "Timestamp": "2026-11-30 08:47",
     "IncidentType": "Crash",
@@ -1426,5 +1398,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876909/attachment_0.jpg",
     "Latitude": 36.085973850000002,
     "Longitude": -115.18076596
+  },
+  {
+    "UniqueId": 64390,
+    "Timestamp": "2026-12-01 08:36",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Durango Dr",
+    "Relationship": "at",
+    "CrossStreet": "Badura Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:36 AM, Dec 01 2026 Crash on NB Durango Dr\u00A0at Badura Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3877003/attachment_0.png",
+    "Latitude": 36.061145799999998,
+    "Longitude": -115.27935549999999
+  },
+  {
+    "UniqueId": 64391,
+    "Timestamp": "2026-12-01 08:37",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:37 AM, Dec 01 2026 Crash on NB I-15\u00A0before Lake Mead Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3877007/attachment_0.png",
+    "Latitude": 36.195823874771833,
+    "Longitude": -115.13858020305635
   }
 ]
