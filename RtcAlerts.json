@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64301,
-    "Timestamp": "2026-11-30 11:53",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "at",
-    "CrossStreet": "Wayne Newton Blvd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "11:53 AM, Nov 30 2026 Crash on NB Paradise Rd\u00A0at Wayne Newton Blvd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875788/attachment_0.png",
-    "Latitude": 36.095591400000004,
-    "Longitude": -115.1482046
-  },
-  {
     "UniqueId": 64302,
     "Timestamp": "2026-11-30 12:23",
     "IncidentType": "Crash",
@@ -1510,5 +1496,19 @@
     "ImagePath": "",
     "Latitude": 36.062004399999999,
     "Longitude": -115.2246519
+  },
+  {
+    "UniqueId": 64409,
+    "Timestamp": "2026-12-01 11:53",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Wagon Wheel Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:53 AM, Dec 01 2026 Stalled vehicle on SB I-11\u00A0at Wagon Wheel Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878228/attachment_0.png",
+    "Latitude": 35.99545027410926,
+    "Longitude": -114.93416109029313
   }
 ]
