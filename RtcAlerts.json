@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64243,
-    "Timestamp": "2026-11-29 16:07",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Apple Dr",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "4:07 PM, Nov 29 2026 Crash on WB Charleston Blvd\u00A0at Apple Dr. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874476/attachment_0.png",
-    "Latitude": 36.159044100000003,
-    "Longitude": -115.3031232
-  },
-  {
     "UniqueId": 64244,
     "Timestamp": "2026-11-29 16:31",
     "IncidentType": "Stalled vehicle",
@@ -1048,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876214/attachment_0.png",
     "Latitude": 36.17415371469631,
     "Longitude": -115.15506505966188
+  },
+  {
+    "UniqueId": 64319,
+    "Timestamp": "2026-11-30 16:04",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:04 PM, Nov 30 2026 Stalled vehicle on SB I-11\u00A0before Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876221/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
   }
 ]
