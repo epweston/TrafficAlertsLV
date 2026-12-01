@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64254,
-    "Timestamp": "2026-11-29 19:01",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Intersection partially blocked. Expect Delays",
-    "Notes": "7:01 PM, Nov 29 2026 Crash on WB Charleston Blvd\u00A0at 215 Western Beltway. Intersection partially blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/29/file_attachments/3874509/attachment_0.png",
-    "Latitude": 36.159048129218675,
-    "Longitude": -115.160685082124
-  },
-  {
     "UniqueId": 64255,
     "Timestamp": "2026-11-29 19:58",
     "IncidentType": "Stalled vehicle",
@@ -1286,5 +1272,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876307/attachment_0.png",
     "Latitude": 36.129897799999988,
     "Longitude": -115.1186276
+  },
+  {
+    "UniqueId": 64347,
+    "Timestamp": "2026-11-30 19:00",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:00 PM, Nov 30 2026 Stalled vehicle on SB I-15\u00A0at Lake Mead Blvd on ramp. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876328/attachment_0.png",
+    "Latitude": 36.195823874771833,
+    "Longitude": -115.13858020305635
   }
 ]
