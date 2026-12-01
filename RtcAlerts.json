@@ -1,75 +1,5 @@
 [
   {
-    "UniqueId": 64293,
-    "Timestamp": "2026-11-30 09:40",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "over",
-    "CrossStreet": "Flight Path Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:40 AM, Nov 30 2026 Stalled vehicle on SB Paradise Rd\u00A0over Flight Path Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875421/attachment_0.png",
-    "Latitude": 36.085028807921326,
-    "Longitude": -115.14472782611848
-  },
-  {
-    "UniqueId": 64294,
-    "Timestamp": "2026-11-30 09:47",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "after",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:47 AM, Nov 30 2026 Crash on WB Sahara Ave\u00A0after Rainbow Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875450/attachment_0.jpg",
-    "Latitude": 36.144077500000002,
-    "Longitude": -115.24303310000001
-  },
-  {
-    "UniqueId": 64295,
-    "Timestamp": "2026-11-30 09:52",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:52 AM, Nov 30 2026 Crash on NB Decatur Blvd\u00A0after Sahara Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875441/attachment_0.png",
-    "Latitude": 36.144511529274723,
-    "Longitude": -115.2082051186522
-  },
-  {
-    "UniqueId": 64296,
-    "Timestamp": "2026-11-30 09:57",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "to",
-    "CrossStreet": "I-11",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:57 AM, Nov 30 2026 Stalled vehicle on EB 215 Northern Beltway\u00A0to I-11. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875467/attachment_0.png",
-    "Latitude": 36.277752524515982,
-    "Longitude": -115.26709556579591
-  },
-  {
-    "UniqueId": 64297,
-    "Timestamp": "2026-11-30 09:59",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:59 AM, Nov 30 2026 Stalled vehicle on SB I-15\u00A0before 215 Southern Beltway. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875473/attachment_0.png",
-    "Latitude": 36.063705299035611,
-    "Longitude": -115.18077135086061
-  },
-  {
     "UniqueId": 64298,
     "Timestamp": "2026-11-30 10:38",
     "IncidentType": "Crash",
@@ -1482,5 +1412,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3877202/attachment_0.jpg",
     "Latitude": 36.165322799999998,
     "Longitude": -115.1315541
+  },
+  {
+    "UniqueId": 64399,
+    "Timestamp": "2026-12-01 10:04",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Center lane blocked.",
+    "Notes": "10:04 AM, Dec 01 2026 Crash on SB I-15\u00A0at Charleston Blvd. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3877356/attachment_0.png",
+    "Latitude": 36.15899619479174,
+    "Longitude": -115.16101956367494
   }
 ]
