@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64273,
-    "Timestamp": "2026-11-30 06:12",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Auto Show Dr",
-    "Relationship": "over",
-    "CrossStreet": "I-11",
-    "Impact": "Intersection partially blocked",
-    "Notes": "6:12 AM, Nov 30 2026 Crash on WB Auto Show Dr\u00A0over I-11. Intersection partially blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3874803/attachment_0.png",
-    "Latitude": 36.045173200000001,
-    "Longitude": -115.0290857
-  },
-  {
-    "UniqueId": 64274,
-    "Timestamp": "2026-11-30 06:14",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Nellis Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:14 AM, Nov 30 2026 Crash on NB Las Vegas Blvd\u00A0after Nellis Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3874805/attachment_0.jpg",
-    "Latitude": 36.235863999999999,
-    "Longitude": -115.0622212
-  },
-  {
     "UniqueId": 64276,
     "Timestamp": "2026-11-30 06:36",
     "IncidentType": "Stalled vehicle",
@@ -1356,5 +1328,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876644/attachment_0.png",
     "Latitude": 36.239019399999997,
     "Longitude": -115.2196842
+  },
+  {
+    "UniqueId": 64371,
+    "Timestamp": "2026-12-01 06:11",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Paradise Rd",
+    "Relationship": "at",
+    "CrossStreet": "Harmon Ave",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "6:11 AM, Dec 01 2026 Crash on SB Paradise Rd\u00A0at Harmon Ave. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876648/attachment_0.png",
+    "Latitude": 36.108041800000002,
+    "Longitude": -115.15202669999999
   }
 ]
