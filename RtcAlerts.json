@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64312,
-    "Timestamp": "2026-11-30 14:36",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Center lane blocked.",
-    "Notes": "2:36 PM, Nov 30 2026 Crash on EB 215 Northern Beltway\u00A0at Jones Blvd Off Ramp. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876123/attachment_0.png",
-    "Latitude": 36.174080704632161,
-    "Longitude": -115.22413728104496
-  },
-  {
     "UniqueId": 64313,
     "Timestamp": "2026-11-30 14:52",
     "IncidentType": "Crash",
@@ -1524,5 +1510,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878490/attachment_0.jpg",
     "Latitude": 36.144454899999999,
     "Longitude": -115.1820584
+  },
+  {
+    "UniqueId": 64421,
+    "Timestamp": "2026-12-01 14:46",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Auto Show Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:46 PM, Dec 01 2026 Stalled vehicle on SB I-11\u00A0at Auto Show Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878500/attachment_0.jpg",
+    "Latitude": 36.04604550983511,
+    "Longitude": -115.02263862305127
   }
 ]
