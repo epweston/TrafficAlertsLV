@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64313,
-    "Timestamp": "2026-11-30 14:52",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Stephanie St",
-    "Impact": "",
-    "Notes": "2:52 PM, Nov 30 2026 Crash on EB 215 Southern Beltway\u00A0before Stephanie St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876130/attachment_0.png",
-    "Latitude": 36.029344864632797,
-    "Longitude": -115.04717588424684
-  },
-  {
     "UniqueId": 64314,
     "Timestamp": "2026-11-30 15:25",
     "IncidentType": "Crash",
@@ -1524,5 +1510,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878500/attachment_0.jpg",
     "Latitude": 36.04604550983511,
     "Longitude": -115.02263862305127
+  },
+  {
+    "UniqueId": 64422,
+    "Timestamp": "2026-12-01 14:54",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Rampart Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "2:54 PM, Dec 01 2026 Crash on SB Rampart Blvd\u00A0after Lake Mead Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878502/attachment_0.jpg",
+    "Latitude": 36.199951899999988,
+    "Longitude": -115.28239290000001
   }
 ]
