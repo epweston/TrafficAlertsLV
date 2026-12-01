@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64305,
-    "Timestamp": "2026-11-30 13:27",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rampart Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Summerlin Pkwy",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:27 PM, Nov 30 2026 Crash on SB Rampart Blvd\u00A0after Summerlin Pkwy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875970/attachment_0.png",
-    "Latitude": 36.177835743591984,
-    "Longitude": -115.28722561818798
-  },
-  {
-    "UniqueId": 64306,
-    "Timestamp": "2026-11-30 13:38",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:38 PM, Nov 30 2026 Crash on SB I-11\u00A0before Charleston Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3875980/attachment_0.png",
-    "Latitude": 36.158801293307732,
-    "Longitude": -115.09162008762361
-  },
-  {
     "UniqueId": 64307,
     "Timestamp": "2026-11-30 13:55",
     "IncidentType": "Crash",
@@ -1538,5 +1510,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878384/attachment_0.png",
     "Latitude": 36.070465899999988,
     "Longitude": -115.27951229999999
+  },
+  {
+    "UniqueId": 64415,
+    "Timestamp": "2026-12-01 13:42",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Intersection partially blocked Expect Delays",
+    "Notes": "1:42 PM, Dec 01 2026 Crash on SB I-15\u00A0at Spring Mountain Rd. Intersection partially blocked Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878407/attachment_0.png",
+    "Latitude": 36.126141958848514,
+    "Longitude": -115.18059230343664
   }
 ]
