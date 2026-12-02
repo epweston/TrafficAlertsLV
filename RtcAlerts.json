@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64410,
-    "Timestamp": "2026-12-01 12:06",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Pecos Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:06 PM, Dec 01 2026 Stalled vehicle on EB 215 Northern Beltway\u00A0at Pecos Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878245/attachment_0.png",
-    "Latitude": 36.289687579999999,
-    "Longitude": -115.09891034
-  },
-  {
     "UniqueId": 64411,
     "Timestamp": "2026-12-01 12:56",
     "IncidentType": "Stalled vehicle",
@@ -1678,5 +1664,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879837/attachment_0.png",
     "Latitude": 36.185124299999998,
     "Longitude": -115.0622729
+  },
+  {
+    "UniqueId": 64530,
+    "Timestamp": "2026-12-02 12:15",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Flamingo Rd",
+    "Relationship": "at",
+    "CrossStreet": "Durango Dr",
+    "Impact": "Left lane blocked.",
+    "Notes": "12:15 PM, Dec 02 2026 Crash on EB Flamingo Rd\u00A0at Durango Dr. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879859/attachment_0.png",
+    "Latitude": 36.115006600000001,
+    "Longitude": -115.2791146
   }
 ]
