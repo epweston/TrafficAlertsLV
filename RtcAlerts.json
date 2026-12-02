@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64361,
-    "Timestamp": "2026-12-01 03:32",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Starr Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:32 AM, Dec 01 2026 Stalled vehicle on SB I-15\u00A0at Starr Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876415/attachment_0.png",
-    "Latitude": 35.984309228710906,
-    "Longitude": -115.18096446990968
-  },
-  {
     "UniqueId": 64362,
     "Timestamp": "2026-12-01 04:29",
     "IncidentType": "Crash",
@@ -1762,5 +1748,19 @@
     "ImagePath": "",
     "Latitude": 36.0622471,
     "Longitude": -115.0461124
+  },
+  {
+    "UniqueId": 64487,
+    "Timestamp": "2026-12-02 03:32",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "at",
+    "CrossStreet": "Eldorado Lane",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:32 AM, Dec 02 2026 Crash on NB Eastern Ave\u00A0at Eldorado Lane. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878837/attachment_0.png",
+    "Latitude": 36.053209000000003,
+    "Longitude": -115.11825
   }
 ]
