@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64419,
-    "Timestamp": "2026-12-01 14:07",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "to",
-    "CrossStreet": "Wb Lake Mead Blvd",
-    "Impact": "Transition ramp right lane blocked.",
-    "Notes": "2:07 PM, Dec 01 2026 Crash on NB I-11\u00A0to WB Lake Mead Blvd. Transition ramp right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878444/attachment_0.jpg",
-    "Latitude": 36.196014353999097,
-    "Longitude": -115.24451135959842
-  },
-  {
     "UniqueId": 64420,
     "Timestamp": "2026-12-01 14:22",
     "IncidentType": "Crash",
@@ -1706,5 +1692,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880062/attachment_0.png",
     "Latitude": 36.258134290000001,
     "Longitude": -115.07989877
+  },
+  {
+    "UniqueId": 64541,
+    "Timestamp": "2026-12-02 14:03",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "at",
+    "CrossStreet": "University Ave",
+    "Impact": "Right lanes blocked.",
+    "Notes": "2:03 PM, Dec 02 2026 Crash on NB Decatur Blvd\u00A0at University Ave. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880090/attachment_0.png",
+    "Latitude": 36.110002399999999,
+    "Longitude": -115.2078884
   }
 ]
