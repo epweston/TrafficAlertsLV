@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64353,
-    "Timestamp": "2026-11-30 21:07",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:07 PM, Nov 30 2026 Stalled vehicle on NB I-15\u00A0after Sahara Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876344/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 64354,
     "Timestamp": "2026-11-30 21:31",
     "IncidentType": "Crash",
@@ -1538,5 +1524,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878736/attachment_0.png",
     "Latitude": 36.160792299999997,
     "Longitude": -115.3230109
+  },
+  {
+    "UniqueId": 64463,
+    "Timestamp": "2026-12-01 21:10",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Twain Ave",
+    "Relationship": "at",
+    "CrossStreet": "Zenia St",
+    "Impact": "",
+    "Notes": "9:10 PM, Dec 01 2026 Crash on EB Twain Ave\u00A0at Zenia St. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878738/attachment_0.png",
+    "Latitude": 36.122421899999999,
+    "Longitude": -115.2113435
+  },
+  {
+    "UniqueId": 64464,
+    "Timestamp": "2026-12-01 21:12",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "9:12 PM, Dec 01 2026 Crash on SB 215 Western Beltway\u00A0at Sahara Ave. Left lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.144563512522332,
+    "Longitude": -115.33671498298646
   }
 ]
