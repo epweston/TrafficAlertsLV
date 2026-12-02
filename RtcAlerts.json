@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64338,
-    "Timestamp": "2026-11-30 17:44",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "before",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Left lane blocked. Expect Delays",
-    "Notes": "5:44 PM, Nov 30 2026 Crash on NB Buffalo Dr\u00A0before Charleston Blvd. Left lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876279/attachment_0.png",
-    "Latitude": 36.159044199999997,
-    "Longitude": -115.2623966
-  },
-  {
     "UniqueId": 64339,
     "Timestamp": "2026-11-30 17:58",
     "IncidentType": "Crash",
@@ -1356,5 +1342,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878647/attachment_0.png",
     "Latitude": 36.063705299035611,
     "Longitude": -115.18077135086061
+  },
+  {
+    "UniqueId": 64435,
+    "Timestamp": "2026-12-01 17:47",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Anasazi Dr",
+    "Relationship": "over",
+    "CrossStreet": "Summerlin Pkwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:47 PM, Dec 01 2026 Crash on SB Anasazi Dr\u00A0over Summerlin Pkwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878670/attachment_0.png",
+    "Latitude": 36.184442500000003,
+    "Longitude": -115.3029622
   }
 ]
