@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64352,
-    "Timestamp": "2026-11-30 20:12",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "8:12 PM, Nov 30 2026 Crash on NB I-11\u00A0before Jones Blvd. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876340/attachment_0.png",
-    "Latitude": 36.173306500000002,
-    "Longitude": -115.2242504
-  },
-  {
     "UniqueId": 64353,
     "Timestamp": "2026-11-30 21:07",
     "IncidentType": "Stalled vehicle",
@@ -1440,5 +1426,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878707/attachment_0.jpg",
     "Latitude": 36.007212199999998,
     "Longitude": -115.11429010000001
+  },
+  {
+    "UniqueId": 64455,
+    "Timestamp": "2026-12-01 20:16",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right lanes blocked.",
+    "Notes": "8:16 PM, Dec 01 2026 Crash on SB I-15\u00A0at Flamingo Rd. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878729/attachment_0.png",
+    "Latitude": 36.114494117320874,
+    "Longitude": -115.18065333366396
+  },
+  {
+    "UniqueId": 64456,
+    "Timestamp": "2026-12-01 20:19",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "after",
+    "CrossStreet": "Pecos Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "8:19 PM, Dec 01 2026 Crash on WB Tropicana Ave\u00A0after Pecos Rd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878714/attachment_0.png",
+    "Latitude": 36.100040265115744,
+    "Longitude": -115.10106147384289
   }
 ]
