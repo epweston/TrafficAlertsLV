@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64369,
-    "Timestamp": "2026-12-01 05:43",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "to",
-    "CrossStreet": "Spring Mountain Rd",
-    "Impact": "Ramp to WB Spring Mountain blocked Use other routes",
-    "Notes": "5:43 AM, Dec 01 2026 Crash on NB I-15\u00A0to Spring Mountain Rd. Ramp to WB Spring Mountain blocked Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876595/attachment_0.jpg",
-    "Latitude": 36.126141958848514,
-    "Longitude": -115.18059230343664
-  },
-  {
     "UniqueId": 64370,
     "Timestamp": "2026-12-01 06:05",
     "IncidentType": "Crash",
@@ -1734,5 +1720,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878959/attachment_0.png",
     "Latitude": 36.240452876389568,
     "Longitude": -115.08002755928754
+  },
+  {
+    "UniqueId": 64493,
+    "Timestamp": "2026-12-02 05:55",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:55 AM, Dec 02 2026 Stalled vehicle on SB I-15\u00A0at Cheyenne Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878974/attachment_0.png",
+    "Latitude": 36.217617875912651,
+    "Longitude": -115.12388861409171
   }
 ]
