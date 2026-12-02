@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64403,
-    "Timestamp": "2026-12-01 10:27",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:27 AM, Dec 01 2026 Stalled vehicle on SB I-15\u00A0at I-11. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3877512/attachment_0.png",
-    "Latitude": 36.17415371469631,
-    "Longitude": -115.15506505966188
-  },
-  {
-    "UniqueId": 64404,
-    "Timestamp": "2026-12-01 10:34",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Blue Diamond Rd",
-    "Relationship": "at",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "10:34 AM, Dec 01 2026 Crash on EB Blue Diamond Rd\u00A0at Rainbow Blvd. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3877682/attachment_0.png",
-    "Latitude": 36.022412007316184,
-    "Longitude": -115.24351356526064
-  },
-  {
     "UniqueId": 64405,
     "Timestamp": "2026-12-01 11:05",
     "IncidentType": "Crash",
@@ -1692,5 +1664,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879587/attachment_0.png",
     "Latitude": 36.143662482122316,
     "Longitude": -115.1573931887723
+  },
+  {
+    "UniqueId": 64524,
+    "Timestamp": "2026-12-02 10:38",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mtn Rd",
+    "Impact": "Center lane blocked.",
+    "Notes": "10:38 AM, Dec 02 2026 Stalled vehicle on SB I-15\u00A0at Spring Mtn Rd. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879694/attachment_0.png",
+    "Latitude": 36.125444299999998,
+    "Longitude": -115.1701368
   }
 ]
