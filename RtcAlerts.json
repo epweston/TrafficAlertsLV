@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64385,
-    "Timestamp": "2026-12-01 07:41",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:41 AM, Dec 01 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876862/attachment_0.png",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
-    "UniqueId": 64386,
-    "Timestamp": "2026-12-01 07:45",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "at",
-    "CrossStreet": "Alta Dr",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "7:45 AM, Dec 01 2026 Crash on SB Buffalo Dr\u00A0at Alta Dr. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876869/attachment_0.jpg",
-    "Latitude": 36.1665572,
-    "Longitude": -115.26004070000001
-  },
-  {
     "UniqueId": 64387,
     "Timestamp": "2026-12-01 08:00",
     "IncidentType": "Crash",
@@ -1664,5 +1636,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879168/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64504,
+    "Timestamp": "2026-12-02 07:40",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "after",
+    "CrossStreet": "Mountain Vista St 2",
+    "Impact": "",
+    "Notes": "7:40 AM, Dec 02 2026 Crash on WB Sunset Rd\u00A0after Mountain Vista St. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879174/attachment_0.jpg",
+    "Latitude": 36.121504899999998,
+    "Longitude": -115.0769566
   }
 ]
