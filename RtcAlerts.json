@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64360,
-    "Timestamp": "2026-12-01 00:44",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Lamb Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Vegas Valley Dr",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "12:44 AM, Dec 01 2026 Crash on SB Lamb Blvd\u00A0at Vegas Valley Dr. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876365/attachment_0.png",
-    "Latitude": 36.136967299999988,
-    "Longitude": -115.082842
-  },
-  {
     "UniqueId": 64361,
     "Timestamp": "2026-12-01 03:32",
     "IncidentType": "Stalled vehicle",
@@ -1734,5 +1720,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878794/attachment_0.png",
     "Latitude": 36.135899162360708,
     "Longitude": -115.09041309356691
+  },
+  {
+    "UniqueId": 64484,
+    "Timestamp": "2026-12-02 01:27",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "to",
+    "CrossStreet": "I-15",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:27 AM, Dec 02 2026 Crash on EB 215 Southern Beltway\u00A0to I-15. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878816/attachment_0.png",
+    "Latitude": 36.063556878517637,
+    "Longitude": -115.18083173887375
   }
 ]
