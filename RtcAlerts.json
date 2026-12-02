@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64392,
-    "Timestamp": "2026-12-01 08:40",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Summerlin Pkwy",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "8:40 AM, Dec 01 2026 Stalled vehicle on SB I-11\u00A0after Summerlin Pkwy. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3877011/attachment_0.jpg",
-    "Latitude": 36.177653931557593,
-    "Longitude": -115.24496227194625
-  },
-  {
     "UniqueId": 64393,
     "Timestamp": "2026-12-01 09:06",
     "IncidentType": "Crash",
@@ -1692,5 +1678,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879305/attachment_0.png",
     "Latitude": 35.968342972997235,
     "Longitude": -114.91009383325343
+  },
+  {
+    "UniqueId": 64513,
+    "Timestamp": "2026-12-02 08:47",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Maryland Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "2 Right lanes blocked.",
+    "Notes": "8:47 AM, Dec 02 2026 Crash on NB Maryland Pkwy\u00A0at Sahara Ave. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879338/attachment_0.png",
+    "Latitude": 36.144340100000001,
+    "Longitude": -115.1371013
+  },
+  {
+    "UniqueId": 64514,
+    "Timestamp": "2026-12-02 08:56",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Apple Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:56 AM, Dec 02 2026 Stalled vehicle on WB Charleston Blvd\u00A0at Apple Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879376/attachment_0.png",
+    "Latitude": 36.159044100000003,
+    "Longitude": -115.3031232
   }
 ]
