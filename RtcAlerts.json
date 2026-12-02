@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64354,
-    "Timestamp": "2026-11-30 21:31",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "at",
-    "CrossStreet": "Twain Ave",
-    "Impact": "2 Left lanes blocked. Expect Delays",
-    "Notes": "9:31 PM, Nov 30 2026 Crash on SB Durango Dr\u00A0at Twain Ave. 2 Left lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876312/attachment_0.png",
-    "Latitude": 36.122235000000003,
-    "Longitude": -115.27898070000001
-  },
-  {
     "UniqueId": 64355,
     "Timestamp": "2026-11-30 22:20",
     "IncidentType": "Crash",
@@ -1552,5 +1538,33 @@
     "ImagePath": "",
     "Latitude": 36.144563512522332,
     "Longitude": -115.33671498298646
+  },
+  {
+    "UniqueId": 64465,
+    "Timestamp": "2026-12-01 21:30",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "9:30 PM, Dec 01 2026 Crash on WB 215 Southern Beltway\u00A0at Rainbow Blvd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878721/attachment_0.png",
+    "Latitude": 36.275373984021336,
+    "Longitude": -115.24246214142418
+  },
+  {
+    "UniqueId": 64466,
+    "Timestamp": "2026-12-01 21:32",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Koval Ln",
+    "Relationship": "at",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "9:32 PM, Dec 01 2026 Crash on NB Koval Ln\u00A0at Tropicana Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878739/attachment_0.png",
+    "Latitude": 36.100994,
+    "Longitude": -115.1639284
   }
 ]
