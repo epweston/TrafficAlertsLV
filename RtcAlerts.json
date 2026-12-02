@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64358,
-    "Timestamp": "2026-11-30 22:47",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Blue Diamond Rd",
-    "Relationship": "after",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:47 PM, Nov 30 2026 Crash on EB Blue Diamond Rd\u00A0after Jones Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876353/attachment_0.png",
-    "Latitude": 36.025615794939291,
-    "Longitude": -115.22575744025848
-  },
-  {
     "UniqueId": 64359,
     "Timestamp": "2026-12-01 00:20",
     "IncidentType": "Crash",
@@ -1594,5 +1580,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878747/attachment_0.png",
     "Latitude": 36.1517567,
     "Longitude": -115.22568219999999
+  },
+  {
+    "UniqueId": 64472,
+    "Timestamp": "2026-12-01 22:56",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "10:56 PM, Dec 01 2026 Crash on NB I-11\u00A0at Las Vegas Blvd . Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878772/attachment_0.jpg",
+    "Latitude": 36.173755550244252,
+    "Longitude": -115.13794856955228
   }
 ]
