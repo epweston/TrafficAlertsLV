@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64394,
-    "Timestamp": "2026-12-01 09:11",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Left lane blocked.",
-    "Notes": "9:11 AM, Dec 01 2026 Stalled vehicle on SB Las Vegas Blvd\u00A0at 215 Southern Beltway. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3877059/attachment_0.png",
-    "Latitude": 36.063540607409585,
-    "Longitude": -115.17238147551866
-  },
-  {
     "UniqueId": 64395,
     "Timestamp": "2026-12-01 09:15",
     "IncidentType": "Crash",
@@ -1706,5 +1692,19 @@
     "ImagePath": "",
     "Latitude": 36.0622471,
     "Longitude": -115.0461124
+  },
+  {
+    "UniqueId": 64516,
+    "Timestamp": "2026-12-02 09:09",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "Sumnmerlin Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:09 AM, Dec 02 2026 Stalled vehicle on EB Sumnmerlin Pkwy\u00A0at Buffalo Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879514/attachment_0.png",
+    "Latitude": 36.183238600000003,
+    "Longitude": -115.30132519999999
   }
 ]
