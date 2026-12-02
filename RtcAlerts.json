@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64362,
-    "Timestamp": "2026-12-01 04:29",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:29 AM, Dec 01 2026 Crash on WB 215 Northern Beltway\u00A0after I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876451/attachment_0.png",
-    "Latitude": 36.271455539999998,
-    "Longitude": -115.05661742
-  },
-  {
-    "UniqueId": 64363,
-    "Timestamp": "2026-12-01 04:34",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Lamb Blvd",
-    "Impact": "Left lane blocked Center lane blocked.",
-    "Notes": "4:34 AM, Dec 01 2026 Crash on WB Charleston Blvd\u00A0at Lamb Blvd. Left lane blocked Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876482/attachment_0.png",
-    "Latitude": 36.158944221110033,
-    "Longitude": -115.08028507232667
-  },
-  {
-    "UniqueId": 64364,
-    "Timestamp": "2026-12-01 04:35",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Starr Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:35 AM, Dec 01 2026 Stalled vehicle on SB I-15\u00A0at Starr Ave. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": 35.984309228710906,
-    "Longitude": -115.18096446990968
-  },
-  {
-    "UniqueId": 64365,
-    "Timestamp": "2026-12-01 04:45",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Lamb Blvd",
-    "Impact": "2 Left lanes blocked. Expect Delays",
-    "Notes": "4:45 AM, Dec 01 2026 Crash on SB I-15\u00A0at Lamb Blvd. 2 Left lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3876457/attachment_0.png",
-    "Latitude": 36.258134290000001,
-    "Longitude": -115.07989877
-  },
-  {
     "UniqueId": 64366,
     "Timestamp": "2026-12-01 05:28",
     "IncidentType": "Stalled vehicle",
@@ -1776,5 +1720,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878862/attachment_0.png",
     "Latitude": 36.174231679999998,
     "Longitude": -115.15505450000001
+  },
+  {
+    "UniqueId": 64489,
+    "Timestamp": "2026-12-02 04:43",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:43 AM, Dec 02 2026 Stalled vehicle on SB I-11\u00A0at Russell Rd Offramp. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878865/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
   }
 ]
