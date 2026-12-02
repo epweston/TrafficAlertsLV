@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64423,
-    "Timestamp": "2026-12-01 15:24",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Cimarron Rd",
-    "Relationship": "at",
-    "CrossStreet": "Arby Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:24 PM, Dec 01 2026 Crash on NB Cimarron Rd\u00A0at Arby Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878528/attachment_0.png",
-    "Latitude": 36.059229100000003,
-    "Longitude": -115.2701247
-  },
-  {
     "UniqueId": 64424,
     "Timestamp": "2026-12-01 15:34",
     "IncidentType": "Crash",
@@ -1748,5 +1734,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880156/attachment_0.png",
     "Latitude": 36.02740562519562,
     "Longitude": -115.06272733211519
+  },
+  {
+    "UniqueId": 64548,
+    "Timestamp": "2026-12-02 15:24",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lanes blocked.",
+    "Notes": "3:24 PM, Dec 02 2026 Crash on NB 215 Western Beltway\u00A0at Charleston Blvd off ramp. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880160/attachment_0.png",
+    "Latitude": 36.158978791794347,
+    "Longitude": -115.33726757257516
+  },
+  {
+    "UniqueId": 64549,
+    "Timestamp": "2026-12-02 15:27",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Galleria Dr",
+    "Relationship": "at",
+    "CrossStreet": "Stufflebeam Ave",
+    "Impact": "Right lanes blocked.",
+    "Notes": "3:27 PM, Dec 02 2026 Crash on EB Galleria Dr\u00A0at Stufflebeam Ave. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880162/attachment_0.jpg",
+    "Latitude": 36.071300700000002,
+    "Longitude": -115.0326221
   }
 ]
