@@ -1,75 +1,5 @@
 [
   {
-    "UniqueId": 64316,
-    "Timestamp": "2026-11-30 15:41",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Galleria Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:41 PM, Nov 30 2026 Crash on NB I-11\u00A0after Galleria Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876179/attachment_0.png",
-    "Latitude": 36.071512268486451,
-    "Longitude": -115.03666022156237
-  },
-  {
-    "UniqueId": 64317,
-    "Timestamp": "2026-11-30 15:52",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:52 PM, Nov 30 2026 Crash on NB Decatur Blvd\u00A0before Flamingo Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876184/attachment_0.png",
-    "Latitude": 36.115562400000009,
-    "Longitude": -115.208167
-  },
-  {
-    "UniqueId": 64318,
-    "Timestamp": "2026-11-30 15:57",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "I-11",
-    "Impact": "Center lane blocked.",
-    "Notes": "3:57 PM, Nov 30 2026 Crash on NB I-15 \u00A0before I-11. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876214/attachment_0.png",
-    "Latitude": 36.17415371469631,
-    "Longitude": -115.15506505966188
-  },
-  {
-    "UniqueId": 64319,
-    "Timestamp": "2026-11-30 16:04",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:04 PM, Nov 30 2026 Stalled vehicle on SB I-11\u00A0before Russell Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876221/attachment_0.png",
-    "Latitude": 36.083251347122911,
-    "Longitude": -115.04975616931917
-  },
-  {
-    "UniqueId": 64320,
-    "Timestamp": "2026-11-30 16:06",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "4:06 PM, Nov 30 2026 Stalled vehicle on NB I-15\u00A0at Tropicana Ave. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/11/30/file_attachments/3876222/attachment_0.png",
-    "Latitude": 36.100677398719725,
-    "Longitude": -115.1805353164673
-  },
-  {
     "UniqueId": 64321,
     "Timestamp": "2026-11-30 16:19",
     "IncidentType": "Crash",
@@ -1524,5 +1454,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878541/attachment_0.png",
     "Latitude": 36.239405831454576,
     "Longitude": -115.16201199569203
+  },
+  {
+    "UniqueId": 64425,
+    "Timestamp": "2026-12-01 16:02",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Silverado Ranch Blvd",
+    "Impact": "Left lanes blocked.",
+    "Notes": "4:02 PM, Dec 01 2026 Crash on SB Las Vegas Blvd\u00A0after Silverado Ranch Blvd. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878580/attachment_0.png",
+    "Latitude": 36.013793100000001,
+    "Longitude": -115.1722729
   }
 ]
