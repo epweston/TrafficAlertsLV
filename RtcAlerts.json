@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64408,
-    "Timestamp": "2026-12-01 11:46",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Badura Ave",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:46 AM, Dec 01 2026 Crash on EB Badura Ave\u00A0at Jones Blvd. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.062004399999999,
-    "Longitude": -115.2246519
-  },
-  {
     "UniqueId": 64409,
     "Timestamp": "2026-12-01 11:53",
     "IncidentType": "Stalled vehicle",
@@ -1664,5 +1650,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879819/attachment_0.png",
     "Latitude": 36.17515833813831,
     "Longitude": -115.17439842224121
+  },
+  {
+    "UniqueId": 64527,
+    "Timestamp": "2026-12-02 11:47",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "at",
+    "CrossStreet": "Coroneos Dr",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "11:47 AM, Dec 02 2026 Crash on EB Sunset Rd\u00A0at Coroneos Dr. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879789/attachment_0.png",
+    "Latitude": 36.0637659,
+    "Longitude": -115.01620699999999
   }
 ]
