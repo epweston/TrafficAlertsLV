@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64491,
-    "Timestamp": "2026-12-02 05:22",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "to",
-    "CrossStreet": "I-15 Sb",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:22 AM, Dec 02 2026 Crash on SB I-11\u00A0to I-15 SB. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878937/attachment_0.png",
-    "Latitude": 36.174231679999998,
-    "Longitude": -115.15505450000001
-  },
-  {
-    "UniqueId": 64492,
-    "Timestamp": "2026-12-02 05:38",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Craig Rd",
-    "Relationship": "at",
-    "CrossStreet": "Lamb Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:38 AM, Dec 02 2026 Crash on WB Craig Rd\u00A0at Lamb Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878959/attachment_0.png",
-    "Latitude": 36.240452876389568,
-    "Longitude": -115.08002755928754
-  },
-  {
     "UniqueId": 64493,
     "Timestamp": "2026-12-02 05:55",
     "IncidentType": "Stalled vehicle",
@@ -1608,5 +1580,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880519/attachment_0.png",
     "Latitude": 36.1676833,
     "Longitude": -115.0461152
+  },
+  {
+    "UniqueId": 64606,
+    "Timestamp": "2026-12-03 05:42",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "5:42 AM, Dec 03 2026 Crash on SB I-15\u00A0at Sahara Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880537/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64607,
+    "Timestamp": "2026-12-03 05:46",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Valley View Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Alta Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:46 AM, Dec 03 2026 Crash on SB Valley View Blvd\u00A0after Alta Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880539/attachment_0.jpg",
+    "Latitude": 36.166238200000002,
+    "Longitude": -115.1925249
   }
 ]
