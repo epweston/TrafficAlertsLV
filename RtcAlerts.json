@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64446,
-    "Timestamp": "2026-12-01 18:37",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "to",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:37 PM, Dec 01 2026 Crash on NB I-15 offramp to Sahara Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878685/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 64447,
     "Timestamp": "2026-12-01 18:50",
     "IncidentType": "Crash",
@@ -1944,5 +1930,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880302/attachment_0.png",
     "Latitude": 36.083251347122911,
     "Longitude": -115.04975616931917
+  },
+  {
+    "UniqueId": 64585,
+    "Timestamp": "2026-12-02 18:42",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "College Dr",
+    "Impact": "off ramp. Right shoulder blocked.",
+    "Notes": "6:42 PM, Dec 02 2026 Crash on NB I-11\u00A0at College Dr. off ramp. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880303/attachment_0.png",
+    "Latitude": 36.000027078919814,
+    "Longitude": -114.96325289321217
+  },
+  {
+    "UniqueId": 64586,
+    "Timestamp": "2026-12-02 18:44",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Left shoulder blocked.",
+    "Notes": "6:44 PM, Dec 02 2026 Crash on NB I-15\u00A0before Sahara Ave. Left shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880304/attachment_0.jpg",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
   }
 ]
