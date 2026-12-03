@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64437,
-    "Timestamp": "2026-12-01 17:53",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Alta Dr",
-    "Relationship": "before",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:53 PM, Dec 01 2026 Crash on WB Alta Dr\u00A0before Jones Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878674/attachment_0.png",
-    "Latitude": 36.1663827,
-    "Longitude": -115.2237853
-  },
-  {
-    "UniqueId": 64438,
-    "Timestamp": "2026-12-01 17:56",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Harmon Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:56 PM, Dec 01 2026 Crash on SB Jones Blvd\u00A0at Harmon Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878689/attachment_0.png",
-    "Latitude": 36.107171399999999,
-    "Longitude": -115.2249746
-  },
-  {
-    "UniqueId": 64439,
-    "Timestamp": "2026-12-01 17:56",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "before",
-    "CrossStreet": "Maryland Parkway",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:56 PM, Dec 01 2026 Crash on WB Tropicana Ave\u00A0before Maryland Parkway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878690/attachment_0.png",
-    "Latitude": 36.101038899999999,
-    "Longitude": -115.1370057
-  },
-  {
     "UniqueId": 64440,
     "Timestamp": "2026-12-01 18:05",
     "IncidentType": "Crash",
@@ -1986,5 +1944,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880288/attachment_0.png",
     "Latitude": 36.24008509526989,
     "Longitude": -115.10174274444582
+  },
+  {
+    "UniqueId": 64579,
+    "Timestamp": "2026-12-02 17:54",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:54 PM, Dec 02 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Las Vegas Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880289/attachment_0.png",
+    "Latitude": 36.063514658779816,
+    "Longitude": -115.1723385276652
   }
 ]
