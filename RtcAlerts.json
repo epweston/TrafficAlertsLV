@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64484,
-    "Timestamp": "2026-12-02 01:27",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "to",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:27 AM, Dec 02 2026 Crash on EB 215 Southern Beltway\u00A0to I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878816/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
-    "UniqueId": 64485,
-    "Timestamp": "2026-12-02 02:42",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Russell Rd Cd Road",
-    "Impact": "Left lane blocked.",
-    "Notes": "2:42 AM, Dec 02 2026 Crash on SB I-15\u00A0after Russell Rd CD Road. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878827/attachment_0.png",
-    "Latitude": 41.127296600000001,
-    "Longitude": -112.0255346
-  },
-  {
-    "UniqueId": 64486,
-    "Timestamp": "2026-12-02 03:10",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Stephanie St 2",
-    "Impact": "",
-    "Notes": "3:10 AM, Dec 02 2026 Crash on WB 215 Southern Beltway\u00A0before Stephanie St. 2 Right lanes blocked.",
-    "ImagePath": "",
-    "Latitude": 36.0622471,
-    "Longitude": -115.0461124
-  },
-  {
     "UniqueId": 64487,
     "Timestamp": "2026-12-02 03:32",
     "IncidentType": "Crash",
@@ -1622,5 +1580,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880382/attachment_0.png",
     "Latitude": 36.089767633615281,
     "Longitude": -115.17273374029794
+  },
+  {
+    "UniqueId": 64600,
+    "Timestamp": "2026-12-03 03:29",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Fort Apache Rd",
+    "Relationship": "at",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:29 AM, Dec 03 2026 Crash on NB Fort Apache Rd\u00A0at Flamingo Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880420/attachment_0.png",
+    "Latitude": 36.115025099999997,
+    "Longitude": -115.2969282
   }
 ]
