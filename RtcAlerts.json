@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64427,
-    "Timestamp": "2026-12-01 16:17",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "to",
-    "CrossStreet": "Boulder Hwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:17 PM, Dec 01 2026 Crash on SB I-11\u00A0to Boulder Hwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878597/attachment_0.png",
-    "Latitude": 36.135899162360708,
-    "Longitude": -115.09041309356691
-  },
-  {
     "UniqueId": 64428,
     "Timestamp": "2026-12-01 16:23",
     "IncidentType": "Crash",
@@ -1804,5 +1790,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880208/attachment_0.png",
     "Latitude": 36.217617875912651,
     "Longitude": -115.12388861409171
+  },
+  {
+    "UniqueId": 64556,
+    "Timestamp": "2026-12-02 16:12",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "Rainbow Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Hacienda Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "4:12 PM, Dec 02 2026 Stalled vehicle on NB Rainbow Blvd\u00A0at Hacienda Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880210/attachment_0.png",
+    "Latitude": 36.092429699999997,
+    "Longitude": -115.24293179999999
+  },
+  {
+    "UniqueId": 64557,
+    "Timestamp": "2026-12-02 16:13",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Boulder Hwy",
+    "Relationship": "at",
+    "CrossStreet": "Corn St",
+    "Impact": "",
+    "Notes": "4:13 PM, Dec 02 2026 Crash on SB Boulder Hwy\u00A0at Corn St. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880218/attachment_0.png",
+    "Latitude": 36.060206600000001,
+    "Longitude": -115.00499910000001
   }
 ]
