@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64428,
-    "Timestamp": "2026-12-01 16:23",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "4:23 PM, Dec 01 2026 Crash on EB 215 Southern Beltway\u00A0at Jones Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878614/attachment_0.png",
-    "Latitude": 36.173872897631313,
-    "Longitude": -115.2240943740902
-  },
-  {
-    "UniqueId": 64429,
-    "Timestamp": "2026-12-01 16:27",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Bonneville Ave",
-    "Relationship": "at",
-    "CrossStreet": "Main St",
-    "Impact": "",
-    "Notes": "4:27 PM, Dec 01 2026 Crash on EB Bonneville Ave\u00A0at Main St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878615/attachment_0.jpg",
-    "Latitude": 36.1658331,
-    "Longitude": -115.1502643
-  },
-  {
-    "UniqueId": 64430,
-    "Timestamp": "2026-12-01 16:28",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Lake Mead Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "4:28 PM, Dec 01 2026 Crash on WB Lake Mead Blvd\u00A0before Jones Blvd. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878617/attachment_0.png",
-    "Latitude": 36.195678600000001,
-    "Longitude": -115.2238713
-  },
-  {
     "UniqueId": 64431,
     "Timestamp": "2026-12-01 16:57",
     "IncidentType": "Crash",
@@ -1818,5 +1776,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880218/attachment_0.png",
     "Latitude": 36.060206600000001,
     "Longitude": -115.00499910000001
+  },
+  {
+    "UniqueId": 64558,
+    "Timestamp": "2026-12-02 16:23",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Blue Diamond Rd",
+    "Relationship": "after",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:23 PM, Dec 02 2026 Crash on WB Blue Diamond Rd\u00A0after Rainbow Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880222/attachment_0.png",
+    "Latitude": 36.022412007316184,
+    "Longitude": -115.24351356526064
+  },
+  {
+    "UniqueId": 64559,
+    "Timestamp": "2026-12-02 16:28",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Fort Apache Rd",
+    "Relationship": "after",
+    "CrossStreet": "Blue Diamond Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:28 PM, Dec 02 2026 Crash on NB Fort Apache Rd\u00A0after Blue Diamond Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880238/attachment_0.png",
+    "Latitude": 36.020538700000003,
+    "Longitude": -115.29798
   }
 ]
