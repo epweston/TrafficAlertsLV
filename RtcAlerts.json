@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64508,
-    "Timestamp": "2026-12-02 08:26",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:26 AM, Dec 02 2026 Crash on SB I-15\u00A0at I-11. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879291/attachment_0.png",
-    "Latitude": 36.17415371469631,
-    "Longitude": -115.15506505966188
-  },
-  {
     "UniqueId": 64509,
     "Timestamp": "2026-12-02 08:28",
     "IncidentType": "Crash",
@@ -1580,5 +1566,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880756/attachment_0.png",
     "Latitude": 36.099959300000002,
     "Longitude": -115.22498229999999
+  },
+  {
+    "UniqueId": 64623,
+    "Timestamp": "2026-12-03 08:20",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Paradise Rd",
+    "Relationship": "before",
+    "CrossStreet": "Elvis Presley Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:20 AM, Dec 03 2026 Crash on SB Paradise Rd\u00A0before Elvis Presley Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880761/attachment_0.png",
+    "Latitude": 36.136071899999997,
+    "Longitude": -115.1548945
+  },
+  {
+    "UniqueId": 64624,
+    "Timestamp": "2026-12-03 08:23",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Hacienda Ave",
+    "Relationship": "after",
+    "CrossStreet": "Decatur Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "8:23 AM, Dec 03 2026 Crash on WB Hacienda Ave\u00A0after Decatur Blvd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880762/attachment_0.png",
+    "Latitude": 36.093671700000002,
+    "Longitude": -115.2080354
+  },
+  {
+    "UniqueId": 64625,
+    "Timestamp": "2026-12-03 08:24",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Hoover Ave",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Intersection partially blocked.",
+    "Notes": "8:24 AM, Dec 03 2026 Crash on WB Hoover Ave\u00A0at Las Vegas Blvd. Intersection partially blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880766/attachment_0.png",
+    "Latitude": 36.159957400000003,
+    "Longitude": -115.1468106
   }
 ]
