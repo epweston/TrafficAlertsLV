@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64515,
-    "Timestamp": "2026-12-02 09:07",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Stephanie St 2",
-    "Impact": "Expect Delays",
-    "Notes": "9:07 AM, Dec 02 2026 Crash on WB 215 Southern Beltway\u00A0before Stephanie St. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "",
-    "Latitude": 36.0622471,
-    "Longitude": -115.0461124
-  },
-  {
-    "UniqueId": 64516,
-    "Timestamp": "2026-12-02 09:09",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "Sumnmerlin Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:09 AM, Dec 02 2026 Stalled vehicle on EB Sumnmerlin Pkwy\u00A0at Buffalo Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879514/attachment_0.png",
-    "Latitude": 36.183238600000003,
-    "Longitude": -115.30132519999999
-  },
-  {
     "UniqueId": 64517,
     "Timestamp": "2026-12-02 09:14",
     "IncidentType": "Crash",
@@ -1550,6 +1522,20 @@
     "Impact": "Left lanes are open.",
     "Notes": "9:01 AM, Dec 03 2026 Update Crash on NB Decatur Blvd\u00A0at Spring Mountain Rd. Left lanes are open.",
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880840/attachment_0.png",
+    "Latitude": 36.126278200000002,
+    "Longitude": -115.20802190000001
+  },
+  {
+    "UniqueId": 64628,
+    "Timestamp": "2026-12-03 09:08",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "9:08 AM, Dec 03 2026 Crash on SB Decatur Blvd\u00A0at Spring Mountain Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880849/attachment_0.png",
     "Latitude": 36.126278200000002,
     "Longitude": -115.20802190000001
   }
