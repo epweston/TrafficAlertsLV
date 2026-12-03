@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64493,
-    "Timestamp": "2026-12-02 05:55",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:55 AM, Dec 02 2026 Stalled vehicle on SB I-15\u00A0at Cheyenne Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878974/attachment_0.png",
-    "Latitude": 36.217617875912651,
-    "Longitude": -115.12388861409171
-  },
-  {
-    "UniqueId": 64494,
-    "Timestamp": "2026-12-02 06:00",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:00 AM, Dec 02 2026 Crash on NB Durango Dr\u00A0at 215 Southern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878978/attachment_0.png",
-    "Latitude": 36.066225699999997,
-    "Longitude": -115.2791549
-  },
-  {
     "UniqueId": 64495,
     "Timestamp": "2026-12-02 06:20",
     "IncidentType": "Stalled vehicle",
@@ -1622,5 +1594,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880547/attachment_0.jpg",
     "Latitude": 36.126278200000002,
     "Longitude": -115.20802190000001
+  },
+  {
+    "UniqueId": 64609,
+    "Timestamp": "2026-12-03 06:05",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:05 AM, Dec 03 2026 Crash on SB I-15\u00A0at Sahara Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880578/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64610,
+    "Timestamp": "2026-12-03 06:07",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Airport Connector",
+    "Impact": "Right shoulder.",
+    "Notes": "6:07 AM, Dec 03 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Airport Connector. Right shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880580/attachment_0.png",
+    "Latitude": 36.062760057022381,
+    "Longitude": -115.14973283652975
   }
 ]
