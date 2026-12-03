@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64487,
-    "Timestamp": "2026-12-02 03:32",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Eldorado Lane",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:32 AM, Dec 02 2026 Crash on NB Eastern Ave\u00A0at Eldorado Lane. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878837/attachment_0.png",
-    "Latitude": 36.053209000000003,
-    "Longitude": -115.11825
-  },
-  {
     "UniqueId": 64488,
     "Timestamp": "2026-12-02 04:00",
     "IncidentType": "Crash",
@@ -1594,5 +1580,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880420/attachment_0.png",
     "Latitude": 36.115025099999997,
     "Longitude": -115.2969282
+  },
+  {
+    "UniqueId": 64601,
+    "Timestamp": "2026-12-03 03:36",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "Rancho Dr",
+    "Relationship": "at",
+    "CrossStreet": "Bonanza Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:36 AM, Dec 03 2026 Stalled vehicle on SB Rancho Dr\u00A0at Bonanza Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880423/attachment_0.png",
+    "Latitude": 36.177181599999997,
+    "Longitude": -115.1756073
+  },
+  {
+    "UniqueId": 64602,
+    "Timestamp": "2026-12-03 03:37",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Washington Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:37 AM, Dec 03 2026 Stalled vehicle on NB I-15\u00A0at Washington Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880425/attachment_0.png",
+    "Latitude": 36.18108189032673,
+    "Longitude": -115.14517307281496
   }
 ]
