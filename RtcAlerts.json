@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64448,
-    "Timestamp": "2026-12-01 19:00",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "7:00 PM, Dec 01 2026 Crash on SB 215 Western Beltway\u00A0after Sahara Ave. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878699/attachment_0.png",
-    "Latitude": 36.144563512522332,
-    "Longitude": -115.33671498298646
-  },
-  {
-    "UniqueId": 64449,
-    "Timestamp": "2026-12-01 19:02",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Galleria Dr",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "7:02 PM, Dec 01 2026 Stalled vehicle on NB I-11\u00A0at Galleria Dr. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878688/attachment_0.png",
-    "Latitude": 36.071512268486451,
-    "Longitude": -115.03666022156237
-  },
-  {
-    "UniqueId": 64450,
-    "Timestamp": "2026-12-01 19:02",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:02 PM, Dec 01 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Eastern Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878709/attachment_0.png",
-    "Latitude": 36.167891848962327,
-    "Longitude": -115.11588871479036
-  },
-  {
-    "UniqueId": 64451,
-    "Timestamp": "2026-12-01 19:03",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "",
-    "Notes": "7:03 PM, Dec 01 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0before Decatur Blvd on right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878703/attachment_0.png",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
     "UniqueId": 64452,
     "Timestamp": "2026-12-01 19:15",
     "IncidentType": "Crash",
@@ -1958,5 +1902,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880315/attachment_0.png",
     "Latitude": 36.196000602251971,
     "Longitude": -115.24454390895161
+  },
+  {
+    "UniqueId": 64588,
+    "Timestamp": "2026-12-02 19:02",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:02 PM, Dec 02 2026 Stalled vehicle on NB 215 Western Beltway\u00A0after Lake Mead Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880306/attachment_0.png",
+    "Latitude": 36.205568079996773,
+    "Longitude": -115.34099578857423
   }
 ]
