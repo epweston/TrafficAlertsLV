@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64480,
-    "Timestamp": "2026-12-02 00:05",
-    "IncidentType": "Flooding",
-    "Direction": "EB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "All lanes are blocked.",
-    "Notes": "12:05 AM, Dec 02 2026 Flooding on EB Cheyenne Ave\u00A0at Las Vegas Blvd. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878790/attachment_0.jpg",
-    "Latitude": 36.217682774760789,
-    "Longitude": -115.09340642834067
-  },
-  {
-    "UniqueId": 64481,
-    "Timestamp": "2026-12-02 00:20",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Stephanie St",
-    "Impact": "",
-    "Notes": "12:20 AM, Dec 02 2026 Crash on WB 215 Southern Beltway\u00A0before Stephanie St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878762/attachment_0.png",
-    "Latitude": 36.029344864632797,
-    "Longitude": -115.04717588424684
-  },
-  {
-    "UniqueId": 64482,
-    "Timestamp": "2026-12-02 00:33",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Ogden Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:33 AM, Dec 02 2026 Crash on SB Las Vegas Blvd\u00A0after Ogden Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878793/attachment_0.jpg",
-    "Latitude": 36.170422799999997,
-    "Longitude": -115.139985
-  },
-  {
-    "UniqueId": 64483,
-    "Timestamp": "2026-12-02 00:41",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Boulder Hwy",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:41 AM, Dec 02 2026 Crash on NB I-11\u00A0at Boulder Hwy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3878794/attachment_0.png",
-    "Latitude": 36.135899162360708,
-    "Longitude": -115.09041309356691
-  },
-  {
     "UniqueId": 64484,
     "Timestamp": "2026-12-02 01:27",
     "IncidentType": "Crash",
@@ -1664,5 +1608,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880331/attachment_0.png",
     "Latitude": 36.166804848968461,
     "Longitude": -115.28802752494813
+  },
+  {
+    "UniqueId": 64599,
+    "Timestamp": "2026-12-03 01:16",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Four Seasons Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "1:16 AM, Dec 03 2026 Crash on NB Las Vegas Blvd\u00A0at Four Seasons Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880382/attachment_0.png",
+    "Latitude": 36.089767633615281,
+    "Longitude": -115.17273374029794
   }
 ]
