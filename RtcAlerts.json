@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64463,
-    "Timestamp": "2026-12-01 21:10",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Twain Ave",
-    "Relationship": "at",
-    "CrossStreet": "Zenia St",
-    "Impact": "",
-    "Notes": "9:10 PM, Dec 01 2026 Crash on EB Twain Ave\u00A0at Zenia St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878738/attachment_0.png",
-    "Latitude": 36.122421899999999,
-    "Longitude": -115.2113435
-  },
-  {
-    "UniqueId": 64464,
-    "Timestamp": "2026-12-01 21:12",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "9:12 PM, Dec 01 2026 Crash on SB 215 Western Beltway\u00A0at Sahara Ave. Left lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.144563512522332,
-    "Longitude": -115.33671498298646
-  },
-  {
     "UniqueId": 64465,
     "Timestamp": "2026-12-01 21:30",
     "IncidentType": "Crash",
@@ -1804,5 +1776,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880320/attachment_0.png",
     "Latitude": 36.01340138174109,
     "Longitude": -115.18049792344952
+  },
+  {
+    "UniqueId": 64592,
+    "Timestamp": "2026-12-02 21:17",
+    "IncidentType": "Police activity",
+    "Direction": "EB",
+    "PrimaryRoad": "Vegas Dr",
+    "Relationship": "at",
+    "CrossStreet": "Torrey Pines Dr",
+    "Impact": "All lanes are blocked.",
+    "Notes": "9:17 PM, Dec 02 2026 Police activity on EB Vegas Dr\u00A0at Torrey Pines Dr. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880322/attachment_0.jpg",
+    "Latitude": 36.188546100000003,
+    "Longitude": -115.23318089999999
   }
 ]
