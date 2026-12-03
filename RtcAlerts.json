@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64530,
-    "Timestamp": "2026-12-02 12:15",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "at",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Left lane blocked.",
-    "Notes": "12:15 PM, Dec 02 2026 Crash on EB Flamingo Rd\u00A0at Durango Dr. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879859/attachment_0.png",
-    "Latitude": 36.115006600000001,
-    "Longitude": -115.2791146
-  },
-  {
     "UniqueId": 64531,
     "Timestamp": "2026-12-02 12:27",
     "IncidentType": "Stalled vehicle",
@@ -1608,5 +1594,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881575/attachment_0.png",
     "Latitude": 36.114494117320874,
     "Longitude": -115.18065333366396
+  },
+  {
+    "UniqueId": 64647,
+    "Timestamp": "2026-12-03 12:19",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "at",
+    "CrossStreet": "Silverado Ranch Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:19 PM, Dec 03 2026 Crash on SB Eastern Ave\u00A0at Silverado Ranch Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881648/attachment_0.jpg",
+    "Latitude": 36.013321931077591,
+    "Longitude": -115.1188606707682
   }
 ]
