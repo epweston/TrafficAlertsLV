@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64425,
-    "Timestamp": "2026-12-01 16:02",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Silverado Ranch Blvd",
-    "Impact": "Left lanes blocked.",
-    "Notes": "4:02 PM, Dec 01 2026 Crash on SB Las Vegas Blvd\u00A0after Silverado Ranch Blvd. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878580/attachment_0.png",
-    "Latitude": 36.013793100000001,
-    "Longitude": -115.1722729
-  },
-  {
     "UniqueId": 64426,
     "Timestamp": "2026-12-01 16:10",
     "IncidentType": "Crash",
@@ -1776,5 +1762,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880180/attachment_0.png",
     "Latitude": 36.163908900000003,
     "Longitude": -115.1456287
+  },
+  {
+    "UniqueId": 64552,
+    "Timestamp": "2026-12-02 16:01",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:01 PM, Dec 02 2026 Crash on NB I-11\u00A0at Eastern Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880190/attachment_0.png",
+    "Latitude": 36.167848542478005,
+    "Longitude": -115.11594772338869
   }
 ]
