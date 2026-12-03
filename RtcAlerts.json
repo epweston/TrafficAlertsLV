@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64433,
-    "Timestamp": "2026-12-01 17:12",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "5:12 PM, Dec 01 2026 Crash on EB Charleston Blvd\u00A0before Eastern Ave. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878650/attachment_0.jpg",
-    "Latitude": 36.158840294342966,
-    "Longitude": -115.11887670821717
-  },
-  {
     "UniqueId": 64434,
     "Timestamp": "2026-12-01 17:34",
     "IncidentType": "Stalled vehicle",
@@ -1930,5 +1916,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880265/attachment_0.png",
     "Latitude": 36.167848542478005,
     "Longitude": -115.11594772338869
+  },
+  {
+    "UniqueId": 64571,
+    "Timestamp": "2026-12-02 17:08",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:08 PM, Dec 02 2026 Crash on SB I-11\u00A0after Rancho Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880279/attachment_0.png",
+    "Latitude": 36.17515833813831,
+    "Longitude": -115.17439842224121
+  },
+  {
+    "UniqueId": 64572,
+    "Timestamp": "2026-12-02 17:10",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Silverado Ranch Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:10 PM, Dec 02 2026 Crash on SB I-15\u00A0before Silverado Ranch Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880280/attachment_0.png",
+    "Latitude": 36.01340138174109,
+    "Longitude": -115.18049792344952
   }
 ]
