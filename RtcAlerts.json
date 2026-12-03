@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64536,
-    "Timestamp": "2026-12-02 13:12",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:12 PM, Dec 02 2026 Stalled vehicle on SB 215 Western Beltway\u00A0before Cheyenne Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879930/attachment_0.png",
-    "Latitude": 36.21922790273323,
-    "Longitude": -115.32768125268741
-  },
-  {
-    "UniqueId": 64537,
-    "Timestamp": "2026-12-02 13:14",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Spring Mountain",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:14 PM, Dec 02 2026 Stalled vehicle on SB I-15\u00A0at Spring Mountain . Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879939/attachment_0.png",
-    "Latitude": 36.126297727017835,
-    "Longitude": -115.18079072794158
-  },
-  {
-    "UniqueId": 64538,
-    "Timestamp": "2026-12-02 13:19",
-    "IncidentType": "Update Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "at",
-    "CrossStreet": "Coroneos Dr",
-    "Impact": "All lanes are open.",
-    "Notes": "1:19 PM, Dec 02 2026 Update Crash on EB Sunset Rd\u00A0at Coroneos Dr. All lanes are open.",
-    "ImagePath": "",
-    "Latitude": 36.0637659,
-    "Longitude": -115.01620699999999
-  },
-  {
-    "UniqueId": 64539,
-    "Timestamp": "2026-12-02 13:19",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Warm Springs Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:19 PM, Dec 02 2026 Stalled vehicle on SB 215 Southern Beltway\u00A0after Warm Springs Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879968/attachment_0.png",
-    "Latitude": 36.057356226354429,
-    "Longitude": -115.14068558631651
-  },
-  {
     "UniqueId": 64540,
     "Timestamp": "2026-12-02 13:58",
     "IncidentType": "Crash",
@@ -1566,5 +1510,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881727/attachment_0.jpg",
     "Latitude": 36.239502199999997,
     "Longitude": -115.16208640000001
+  },
+  {
+    "UniqueId": 64650,
+    "Timestamp": "2026-12-03 13:13",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:13 PM, Dec 03 2026 Crash on SB I-15\u00A0at Sahara Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881779/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
   }
 ]
