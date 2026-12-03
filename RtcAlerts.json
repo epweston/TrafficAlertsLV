@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64507,
-    "Timestamp": "2026-12-02 08:12",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Cactus Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:12 AM, Dec 02 2026 Stalled vehicle on NB I-15\u00A0before Cactus Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879226/attachment_0.png",
-    "Latitude": 35.999066361520875,
-    "Longitude": -115.18071595327889
-  },
-  {
     "UniqueId": 64508,
     "Timestamp": "2026-12-02 08:26",
     "IncidentType": "Crash",
@@ -1566,5 +1552,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880691/attachment_0.png",
     "Latitude": 36.177653931557593,
     "Longitude": -115.24496227194625
+  },
+  {
+    "UniqueId": 64621,
+    "Timestamp": "2026-12-03 08:13",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "University Center Dr",
+    "Relationship": "before",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Center lanes blocked.",
+    "Notes": "8:13 AM, Dec 03 2026 Crash on NB University Center Dr\u00A0before Tropicana Ave. Center lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880750/attachment_0.png",
+    "Latitude": 36.101074300000001,
+    "Longitude": -115.1459157
+  },
+  {
+    "UniqueId": 64622,
+    "Timestamp": "2026-12-03 08:16",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "after",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Left and Right lanes blocked.",
+    "Notes": "8:16 AM, Dec 03 2026 Crash on WB Tropicana Ave\u00A0after Jones Blvd. Left and Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880756/attachment_0.png",
+    "Latitude": 36.099959300000002,
+    "Longitude": -115.22498229999999
   }
 ]
