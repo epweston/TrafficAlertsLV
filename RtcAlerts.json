@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64447,
-    "Timestamp": "2026-12-01 18:50",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Rancho Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:50 PM, Dec 01 2026 Crash on NB I-11\u00A0at Rancho Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878686/attachment_0.png",
-    "Latitude": 36.17515833813831,
-    "Longitude": -115.17439842224121
-  },
-  {
     "UniqueId": 64448,
     "Timestamp": "2026-12-01 19:00",
     "IncidentType": "Crash",
@@ -1958,5 +1944,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880304/attachment_0.jpg",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64587,
+    "Timestamp": "2026-12-02 18:49",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Lake Mead Blvd",
+    "Relationship": "over",
+    "CrossStreet": "I-11",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:49 PM, Dec 02 2026 Crash on EB Lake Mead Blvd\u00A0over I-11. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880315/attachment_0.png",
+    "Latitude": 36.196000602251971,
+    "Longitude": -115.24454390895161
   }
 ]
