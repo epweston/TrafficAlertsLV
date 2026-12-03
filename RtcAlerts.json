@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64503,
-    "Timestamp": "2026-12-02 07:36",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "7:36 AM, Dec 02 2026 Crash on SB I-15 \u00A0at Sahara Ave. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879168/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
-    "UniqueId": 64504,
-    "Timestamp": "2026-12-02 07:40",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "after",
-    "CrossStreet": "Mountain Vista St 2",
-    "Impact": "",
-    "Notes": "7:40 AM, Dec 02 2026 Crash on WB Sunset Rd\u00A0after Mountain Vista St. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879174/attachment_0.jpg",
-    "Latitude": 36.121504899999998,
-    "Longitude": -115.0769566
-  },
-  {
-    "UniqueId": 64505,
-    "Timestamp": "2026-12-02 07:44",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:44 AM, Dec 02 2026 Stalled vehicle on NB I-11\u00A0after Craig Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879142/attachment_0.png",
-    "Latitude": 36.24008509526989,
-    "Longitude": -115.10174274444582
-  },
-  {
-    "UniqueId": 64506,
-    "Timestamp": "2026-12-02 07:51",
-    "IncidentType": "Police activity",
-    "Direction": "SB",
-    "PrimaryRoad": "Rancho Dr",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "All lanes are blocked. Expect Delays",
-    "Notes": "7:51 AM, Dec 02 2026 Police activity on SB Rancho Dr\u00A0at Sahara Ave. All lanes are blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879195/attachment_0.jpg",
-    "Latitude": 36.144174199999988,
-    "Longitude": -115.1731231
-  },
-  {
     "UniqueId": 64507,
     "Timestamp": "2026-12-02 08:12",
     "IncidentType": "Stalled vehicle",
@@ -1608,5 +1552,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880696/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64620,
+    "Timestamp": "2026-12-03 07:47",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Summerlin Pkwy",
+    "Impact": "Right shoulder",
+    "Notes": "7:47 AM, Dec 03 2026 Stalled vehicle on SB I-11\u00A0before Summerlin Pkwy. Right shoulder",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880691/attachment_0.png",
+    "Latitude": 36.177653931557593,
+    "Longitude": -115.24496227194625
   }
 ]
