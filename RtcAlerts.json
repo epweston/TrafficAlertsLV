@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64514,
-    "Timestamp": "2026-12-02 08:56",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Apple Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:56 AM, Dec 02 2026 Stalled vehicle on WB Charleston Blvd\u00A0at Apple Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3879376/attachment_0.png",
-    "Latitude": 36.159044100000003,
-    "Longitude": -115.3031232
-  },
-  {
     "UniqueId": 64515,
     "Timestamp": "2026-12-02 09:07",
     "IncidentType": "Crash",
@@ -1552,5 +1538,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880790/attachment_0.png",
     "Latitude": 36.085176179133548,
     "Longitude": -115.28905992484975
+  },
+  {
+    "UniqueId": 64627,
+    "Timestamp": "2026-12-03 09:01",
+    "IncidentType": "Update Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Left lanes are open.",
+    "Notes": "9:01 AM, Dec 03 2026 Update Crash on NB Decatur Blvd\u00A0at Spring Mountain Rd. Left lanes are open.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880840/attachment_0.png",
+    "Latitude": 36.126278200000002,
+    "Longitude": -115.20802190000001
   }
 ]
