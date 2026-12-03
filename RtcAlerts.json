@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64442,
-    "Timestamp": "2026-12-01 18:27",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "6:27 PM, Dec 01 2026 Stalled vehicle on NB I-11\u00A0before Charleston Blvd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878680/attachment_0.png",
-    "Latitude": 36.158801293307732,
-    "Longitude": -115.09162008762361
-  },
-  {
-    "UniqueId": 64443,
-    "Timestamp": "2026-12-01 18:30",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Lindell Rd",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "6:30 PM, Dec 01 2026 Crash on EB Charleston Blvd\u00A0at Lindell Rd. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878681/attachment_0.png",
-    "Latitude": 36.159088099999998,
-    "Longitude": -115.2168951
-  },
-  {
-    "UniqueId": 64444,
-    "Timestamp": "2026-12-01 18:32",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:32 PM, Dec 01 2026 Crash on NB Rainbow Blvd\u00A0at Russell Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878695/attachment_0.png",
-    "Latitude": 36.085185000000003,
-    "Longitude": -115.24271880000001
-  },
-  {
-    "UniqueId": 64445,
-    "Timestamp": "2026-12-01 18:34",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:34 PM, Dec 01 2026 Crash on WB 215 Southern Beltway\u00A0before Durango Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878696/attachment_0.png",
-    "Latitude": 36.066203023950436,
-    "Longitude": -115.27945518493652
-  },
-  {
     "UniqueId": 64446,
     "Timestamp": "2026-12-01 18:37",
     "IncidentType": "Crash",
@@ -1972,5 +1916,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880290/attachment_0.png",
     "Latitude": 36.105695400000002,
     "Longitude": -115.14983909999999
+  },
+  {
+    "UniqueId": 64583,
+    "Timestamp": "2026-12-02 18:30",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Silverado Ranch Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:30 PM, Dec 02 2026 Stalled vehicle on SB I-15\u00A0at Silverado Ranch Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880299/attachment_0.png",
+    "Latitude": 36.01340138174109,
+    "Longitude": -115.18049792344952
+  },
+  {
+    "UniqueId": 64584,
+    "Timestamp": "2026-12-02 18:32",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:32 PM, Dec 02 2026 Stalled vehicle on NB I-11\u00A0at Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880302/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
   }
 ]
