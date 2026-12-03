@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64465,
-    "Timestamp": "2026-12-01 21:30",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "9:30 PM, Dec 01 2026 Crash on WB 215 Southern Beltway\u00A0at Rainbow Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878721/attachment_0.png",
-    "Latitude": 36.275373984021336,
-    "Longitude": -115.24246214142418
-  },
-  {
-    "UniqueId": 64466,
-    "Timestamp": "2026-12-01 21:32",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Koval Ln",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:32 PM, Dec 01 2026 Crash on NB Koval Ln\u00A0at Tropicana Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/01/file_attachments/3878739/attachment_0.png",
-    "Latitude": 36.100994,
-    "Longitude": -115.1639284
-  },
-  {
     "UniqueId": 64467,
     "Timestamp": "2026-12-01 21:54",
     "IncidentType": "Crash",
@@ -1790,5 +1762,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880322/attachment_0.jpg",
     "Latitude": 36.188546100000003,
     "Longitude": -115.23318089999999
+  },
+  {
+    "UniqueId": 64593,
+    "Timestamp": "2026-12-02 21:47",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:47 PM, Dec 02 2026 Crash on NB 215 Western Beltway\u00A0before Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880324/attachment_0.png",
+    "Latitude": 36.085176179133548,
+    "Longitude": -115.28905992484975
   }
 ]
