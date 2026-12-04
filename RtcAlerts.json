@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64651,
-    "Timestamp": "2026-12-03 13:56",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "1:56 PM, Dec 03 2026 Crash on WB Charleston Blvd\u00A0at 215 Western Beltway. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881865/attachment_0.png",
-    "Latitude": 36.159048129218675,
-    "Longitude": -115.160685082124
-  },
-  {
     "UniqueId": 64652,
     "Timestamp": "2026-12-03 13:59",
     "IncidentType": "Crash",
@@ -1300,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883566/attachment_0.png",
     "Latitude": 36.101074300000001,
     "Longitude": -115.1459157
+  },
+  {
+    "UniqueId": 64745,
+    "Timestamp": "2026-12-04 13:54",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Roy Horn Way",
+    "Relationship": "after",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:54 PM, Dec 04 2026 Crash on EB Roy Horn Way\u00A0after Jones Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883568/attachment_0.png",
+    "Latitude": 36.065881500000003,
+    "Longitude": -115.2244378
   }
 ]
