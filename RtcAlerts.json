@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64575,
-    "Timestamp": "2026-12-02 17:27",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "5:27 PM, Dec 02 2026 Stalled vehicle on SB I-11\u00A0after Jones Blvd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880284/attachment_0.png",
-    "Latitude": 36.173306500000002,
-    "Longitude": -115.2242504
-  },
-  {
-    "UniqueId": 64576,
-    "Timestamp": "2026-12-02 17:30",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Warm Springs Rd",
-    "Relationship": "before",
-    "CrossStreet": "Stephanie St",
-    "Impact": "",
-    "Notes": "5:30 PM, Dec 02 2026 Crash on EB Warm Springs Rd\u00A0before Stephanie St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880270/attachment_0.png",
-    "Latitude": 36.056285299999999,
-    "Longitude": -115.0463513
-  },
-  {
     "UniqueId": 64577,
     "Timestamp": "2026-12-02 17:47",
     "IncidentType": "Crash",
@@ -1426,5 +1398,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882095/attachment_0.png",
     "Latitude": 36.144299294499945,
     "Longitude": -115.17759562167909
+  },
+  {
+    "UniqueId": 64679,
+    "Timestamp": "2026-12-03 17:24",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:24 PM, Dec 03 2026 Crash on SB I-15 \u00A0at Sahara Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882105/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64680,
+    "Timestamp": "2026-12-03 17:27",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Left shoulder blocked Right shoulder blocked.",
+    "Notes": "5:27 PM, Dec 03 2026 Crash on NB I-15\u00A0at Spring Mountain Rd off ramp. Left shoulder blocked Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882120/attachment_0.png",
+    "Latitude": 36.126141958848514,
+    "Longitude": -115.18059230343664
   }
 ]
