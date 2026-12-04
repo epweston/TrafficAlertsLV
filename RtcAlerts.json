@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64629,
-    "Timestamp": "2026-12-03 09:43",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "St Rose Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:43 AM, Dec 03 2026 Crash on SB St Rose Pkwy\u00A0at 215 Southern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880921/attachment_0.jpg",
-    "Latitude": 35.961751371359661,
-    "Longitude": -115.18186569213869
-  },
-  {
-    "UniqueId": 64630,
-    "Timestamp": "2026-12-03 09:59",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "after",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:59 AM, Dec 03 2026 Stalled vehicle on WB Summerlin Pkwy\u00A0after Buffalo Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880945/attachment_0.png",
-    "Latitude": 36.178483896259188,
-    "Longitude": -115.25997161865236
-  },
-  {
     "UniqueId": 64631,
     "Timestamp": "2026-12-03 10:10",
     "IncidentType": "Crash",
@@ -1398,5 +1370,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882760/attachment_0.png",
     "Latitude": 36.18145166,
     "Longitude": -115.34132636
+  },
+  {
+    "UniqueId": 64729,
+    "Timestamp": "2026-12-04 09:56",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Buffalo Dr",
+    "Relationship": "before",
+    "CrossStreet": "Summerlin Pkwy",
+    "Impact": "Right lanes blocked.",
+    "Notes": "9:56 AM, Dec 04 2026 Crash on NB Buffalo Dr\u00A0before Summerlin Pkwy. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882788/attachment_0.jpg",
+    "Latitude": 36.178622470000001,
+    "Longitude": -115.25986433
   }
 ]
