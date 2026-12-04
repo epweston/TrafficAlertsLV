@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64580,
-    "Timestamp": "2026-12-02 18:08",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Robindale Rd",
-    "Relationship": "at",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "6:08 PM, Dec 02 2026 Crash on EB Robindale Rd\u00A0at Rainbow Blvd. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880294/attachment_0.jpg",
-    "Latitude": 36.048849400000002,
-    "Longitude": -115.2431284
-  },
-  {
-    "UniqueId": 64581,
-    "Timestamp": "2026-12-02 18:08",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Pecos Rd",
-    "Relationship": "at",
-    "CrossStreet": "Owens Ave",
-    "Impact": "Right lanes blocked.",
-    "Notes": "6:08 PM, Dec 02 2026 Crash on SB Pecos Rd\u00A0at Owens Ave. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880296/attachment_0.png",
-    "Latitude": 36.188139700000001,
-    "Longitude": -115.0983279
-  },
-  {
     "UniqueId": 64582,
     "Timestamp": "2026-12-02 18:16",
     "IncidentType": "Crash",
@@ -1412,5 +1384,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882106/attachment_0.png",
     "Latitude": 36.158801293307732,
     "Longitude": -115.09162008762361
+  },
+  {
+    "UniqueId": 64683,
+    "Timestamp": "2026-12-03 18:09",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Gowan Rd",
+    "Relationship": "at",
+    "CrossStreet": "Cimarron Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:09 PM, Dec 03 2026 Crash on WB Gowan Rd\u00A0at Cimarron Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882124/attachment_0.png",
+    "Latitude": 36.225940399999999,
+    "Longitude": -115.2697739
+  },
+  {
+    "UniqueId": 64684,
+    "Timestamp": "2026-12-03 18:10",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Warm Springs Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:10 PM, Dec 03 2026 Stalled vehicle on SB 215 Southern Beltway\u00A0at Warm Springs Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882125/attachment_0.png",
+    "Latitude": 36.057356226354429,
+    "Longitude": -115.14068558631651
   }
 ]
