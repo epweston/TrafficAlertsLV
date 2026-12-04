@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64626,
-    "Timestamp": "2026-12-03 08:52",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:52 AM, Dec 03 2026 Stalled vehicle on NB 215 Western Beltway\u00A0at Russell Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880790/attachment_0.png",
-    "Latitude": 36.085176179133548,
-    "Longitude": -115.28905992484975
-  },
-  {
     "UniqueId": 64627,
     "Timestamp": "2026-12-03 09:01",
     "IncidentType": "Update Crash",
@@ -1398,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882650/attachment_0.png",
     "Latitude": 36.277752524515982,
     "Longitude": -115.26709556579591
+  },
+  {
+    "UniqueId": 64726,
+    "Timestamp": "2026-12-04 08:51",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "after",
+    "CrossStreet": "I-11",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:51 AM, Dec 04 2026 Crash on SB Las Vegas Blvd\u00A0after I-11. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882699/attachment_0.jpg",
+    "Latitude": 36.17364268,
+    "Longitude": -115.13789891
   }
 ]
