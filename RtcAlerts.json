@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64597,
-    "Timestamp": "2026-12-02 22:45",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:45 PM, Dec 02 2026 Crash on NB I-15\u00A0before Sahara Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880336/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 64598,
     "Timestamp": "2026-12-02 23:46",
     "IncidentType": "Stalled vehicle",
@@ -1440,5 +1426,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882153/attachment_0.jpg",
     "Latitude": 36.262912100000001,
     "Longitude": -115.2786974
+  },
+  {
+    "UniqueId": 64702,
+    "Timestamp": "2026-12-03 22:45",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Fashion Show Dr - Wynn Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "10:45 PM, Dec 03 2026 Crash on SB Las Vegas Blvd\u00A0at Fashion Show Dr - Wynn Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882154/attachment_0.png",
+    "Latitude": 36.128089600000003,
+    "Longitude": -115.1643558
   }
 ]
