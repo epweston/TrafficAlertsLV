@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64602,
-    "Timestamp": "2026-12-03 03:37",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Washington Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:37 AM, Dec 03 2026 Stalled vehicle on NB I-15\u00A0at Washington Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880425/attachment_0.png",
-    "Latitude": 36.18108189032673,
-    "Longitude": -115.14517307281496
-  },
-  {
     "UniqueId": 64603,
     "Timestamp": "2026-12-03 04:54",
     "IncidentType": "Police activity",
@@ -1510,5 +1496,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882232/attachment_0.png",
     "Latitude": 36.14359315288705,
     "Longitude": -115.15748977661134
+  },
+  {
+    "UniqueId": 64712,
+    "Timestamp": "2026-12-04 04:08",
+    "IncidentType": "Police activity",
+    "Direction": "SB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Wyoming Ave",
+    "Impact": "All lanes are blocked.",
+    "Notes": "4:08 AM, Dec 04 2026 Police activity on SB Las Vegas Blvd\u00A0before Wyoming Ave. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882238/attachment_0.jpg",
+    "Latitude": 36.15204008510792,
+    "Longitude": -115.15191615781393
   }
 ]
