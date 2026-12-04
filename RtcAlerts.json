@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64618,
-    "Timestamp": "2026-12-03 07:23",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder",
-    "Notes": "7:23 AM, Dec 03 2026 Stalled vehicle on SB I-15\u00A0after Sahara Ave. Right shoulder",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880696/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 64620,
     "Timestamp": "2026-12-03 07:47",
     "IncidentType": "Stalled vehicle",
@@ -1398,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882471/attachment_0.png",
     "Latitude": 36.101028027323217,
     "Longitude": -115.14987222272508
+  },
+  {
+    "UniqueId": 64719,
+    "Timestamp": "2026-12-04 07:25",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Stephanie St",
+    "Impact": "",
+    "Notes": "7:25 AM, Dec 04 2026 Crash on EB 215 Southern Beltway\u00A0after Stephanie St. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882505/attachment_0.jpg",
+    "Latitude": 36.029344864632797,
+    "Longitude": -115.04717588424684
   }
 ]
