@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64599,
-    "Timestamp": "2026-12-03 01:16",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Four Seasons Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:16 AM, Dec 03 2026 Crash on NB Las Vegas Blvd\u00A0at Four Seasons Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880382/attachment_0.png",
-    "Latitude": 36.089767633615281,
-    "Longitude": -115.17273374029794
-  },
-  {
     "UniqueId": 64600,
     "Timestamp": "2026-12-03 03:29",
     "IncidentType": "Crash",
@@ -1524,5 +1510,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882187/attachment_0.png",
     "Latitude": 36.144246600000002,
     "Longitude": -115.0655266
+  },
+  {
+    "UniqueId": 64710,
+    "Timestamp": "2026-12-04 03:01",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "from",
+    "CrossStreet": "Horizon Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:01 AM, Dec 04 2026 Crash on NB I-11\u00A0from Horizon Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882225/attachment_0.png",
+    "Latitude": 36.011871323210563,
+    "Longitude": -114.99005374546798
   }
 ]
