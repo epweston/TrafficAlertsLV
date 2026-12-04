@@ -1,75 +1,5 @@
 [
   {
-    "UniqueId": 64635,
-    "Timestamp": "2026-12-03 10:51",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder.",
-    "Notes": "10:51 AM, Dec 03 2026 Stalled vehicle on NB I-11\u00A0at Flamingo Rd. Right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881089/attachment_0.png",
-    "Latitude": 36.11502744006151,
-    "Longitude": -115.08282365906119
-  },
-  {
-    "UniqueId": 64636,
-    "Timestamp": "2026-12-03 10:55",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Horizon Dr",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "3 Left lanes blocked.",
-    "Notes": "10:55 AM, Dec 03 2026 Crash on WB Horizon Dr\u00A0at I-11. 3 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881092/attachment_0.png",
-    "Latitude": 36.011908047333456,
-    "Longitude": -114.99005788396181
-  },
-  {
-    "UniqueId": 64637,
-    "Timestamp": "2026-12-03 10:56",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Valley View Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:56 AM, Dec 03 2026 Crash on EB I-11\u00A0at Valley View Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881102/attachment_0.png",
-    "Latitude": 36.176171251817379,
-    "Longitude": -115.19257306423404
-  },
-  {
-    "UniqueId": 64638,
-    "Timestamp": "2026-12-03 10:59",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:59 AM, Dec 03 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881129/attachment_0.png",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
-    "UniqueId": 64639,
-    "Timestamp": "2026-12-03 11:11",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:11 AM, Dec 03 2026 Crash on SB I-15\u00A0at Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881325/attachment_0.png",
-    "Latitude": 36.114494117320874,
-    "Longitude": -115.18065333366396
-  },
-  {
     "UniqueId": 64640,
     "Timestamp": "2026-12-03 11:21",
     "IncidentType": "Crash",
@@ -1342,5 +1272,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882873/attachment_0.png",
     "Latitude": 36.195751199999997,
     "Longitude": -115.1382376
+  },
+  {
+    "UniqueId": 64732,
+    "Timestamp": "2026-12-04 11:13",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Ann Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:13 AM, Dec 04 2026 Stalled vehicle on SB I-11\u00A0before Ann Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882945/attachment_0.png",
+    "Latitude": 36.26305439011032,
+    "Longitude": -115.25378367086844
   }
 ]
