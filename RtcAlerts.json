@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64620,
-    "Timestamp": "2026-12-03 07:47",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Summerlin Pkwy",
-    "Impact": "Right shoulder",
-    "Notes": "7:47 AM, Dec 03 2026 Stalled vehicle on SB I-11\u00A0before Summerlin Pkwy. Right shoulder",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880691/attachment_0.png",
-    "Latitude": 36.177653931557593,
-    "Longitude": -115.24496227194625
-  },
-  {
     "UniqueId": 64621,
     "Timestamp": "2026-12-03 08:13",
     "IncidentType": "Crash",
@@ -1412,5 +1398,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882551/attachment_0.png",
     "Latitude": 36.125444299999998,
     "Longitude": -115.1701368
+  },
+  {
+    "UniqueId": 64721,
+    "Timestamp": "2026-12-04 07:52",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Ann Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:52 AM, Dec 04 2026 Stalled vehicle on SB I-11\u00A0after Ann Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882556/attachment_0.png",
+    "Latitude": 36.26305439011032,
+    "Longitude": -115.25378367086844
   }
 ]
