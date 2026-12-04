@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64582,
-    "Timestamp": "2026-12-02 18:16",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "University Center Dr",
-    "Relationship": "at",
-    "CrossStreet": "Naples Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "6:16 PM, Dec 02 2026 Crash on NB University Center Dr\u00A0at Naples Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880290/attachment_0.png",
-    "Latitude": 36.105695400000002,
-    "Longitude": -115.14983909999999
-  },
-  {
     "UniqueId": 64583,
     "Timestamp": "2026-12-02 18:30",
     "IncidentType": "Stalled vehicle",
@@ -1412,5 +1398,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882125/attachment_0.png",
     "Latitude": 36.057356226354429,
     "Longitude": -115.14068558631651
+  },
+  {
+    "UniqueId": 64685,
+    "Timestamp": "2026-12-03 18:20",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:20 PM, Dec 03 2026 Stalled vehicle on NB I-11\u00A0at Flamingo Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882111/attachment_0.png",
+    "Latitude": 36.11502744006151,
+    "Longitude": -115.08282365906119
+  },
+  {
+    "UniqueId": 64686,
+    "Timestamp": "2026-12-03 18:23",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:23 PM, Dec 03 2026 Crash on WB 215 Southern Beltway \u00A0at Jones Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882113/attachment_0.png",
+    "Latitude": 36.173872897631313,
+    "Longitude": -115.2240943740902
   }
 ]
