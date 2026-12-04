@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64652,
-    "Timestamp": "2026-12-03 13:59",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "at",
-    "CrossStreet": "Elkhorn Rd",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "1:59 PM, Dec 03 2026 Crash on SB Buffalo Dr\u00A0at Elkhorn Rd. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881818/attachment_0.jpg",
-    "Latitude": 36.290615500000001,
-    "Longitude": -115.26024820000001
-  },
-  {
     "UniqueId": 64653,
     "Timestamp": "2026-12-03 14:09",
     "IncidentType": "Crash",
@@ -1300,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883568/attachment_0.png",
     "Latitude": 36.065881500000003,
     "Longitude": -115.2244378
+  },
+  {
+    "UniqueId": 64746,
+    "Timestamp": "2026-12-04 13:59",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Owens Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "1:59 PM, Dec 04 2026 Crash on SB Nellis Blvd\u00A0before Owens Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883572/attachment_0.png",
+    "Latitude": 36.1888723,
+    "Longitude": -115.0622758
   }
 ]
