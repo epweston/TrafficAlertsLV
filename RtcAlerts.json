@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64615,
-    "Timestamp": "2026-12-03 07:02",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Left shoulder",
-    "Notes": "7:02 AM, Dec 03 2026 Stalled vehicle on SB I-11\u00A0before Craig Rd. Left shoulder",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880667/attachment_0.png",
-    "Latitude": 36.24008509526989,
-    "Longitude": -115.10174274444582
-  },
-  {
-    "UniqueId": 64616,
-    "Timestamp": "2026-12-03 07:06",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder.",
-    "Notes": "7:06 AM, Dec 03 2026 Stalled vehicle on SB I-15\u00A0before Sahara Ave. Right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880644/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
-    "UniqueId": 64617,
-    "Timestamp": "2026-12-03 07:09",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Stephanie St",
-    "Impact": "",
-    "Notes": "7:09 AM, Dec 03 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Stephanie St. Right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3880676/attachment_0.png",
-    "Latitude": 36.029344864632797,
-    "Longitude": -115.04717588424684
-  },
-  {
     "UniqueId": 64618,
     "Timestamp": "2026-12-03 07:23",
     "IncidentType": "Stalled vehicle",
@@ -1426,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882430/attachment_0.png",
     "Latitude": 36.143967600000003,
     "Longitude": -115.2338688
+  },
+  {
+    "UniqueId": 64718,
+    "Timestamp": "2026-12-04 07:07",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "after",
+    "CrossStreet": "Paradise Rd",
+    "Impact": "Center lane blocked.",
+    "Notes": "7:07 AM, Dec 04 2026 Crash on WB Tropicana Ave\u00A0after Paradise Rd. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882471/attachment_0.png",
+    "Latitude": 36.101028027323217,
+    "Longitude": -115.14987222272508
   }
 ]
