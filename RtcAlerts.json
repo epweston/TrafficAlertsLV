@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64589,
-    "Timestamp": "2026-12-02 19:39",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Sandhill Rd",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Left lane blocked Right lane blocked.",
-    "Notes": "7:39 PM, Dec 02 2026 Crash on NB Sandhill Rd\u00A0at Russell Rd. Left lane blocked Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880308/attachment_0.png",
-    "Latitude": 36.085619800000003,
-    "Longitude": -115.09131979999999
-  },
-  {
     "UniqueId": 64590,
     "Timestamp": "2026-12-02 20:21",
     "IncidentType": "Crash",
@@ -1440,5 +1426,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882133/attachment_0.png",
     "Latitude": 36.097205099999996,
     "Longitude": -115.170205
+  },
+  {
+    "UniqueId": 64694,
+    "Timestamp": "2026-12-03 19:37",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:37 PM, Dec 03 2026 Crash on SB I-11\u00A0at Lake Mead Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882135/attachment_0.png",
+    "Latitude": 36.196054784798598,
+    "Longitude": -115.24447712475862
+  },
+  {
+    "UniqueId": 64695,
+    "Timestamp": "2026-12-03 19:38",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Coronado Center Dr",
+    "Relationship": "before",
+    "CrossStreet": "St Rose Pkwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:38 PM, Dec 03 2026 Crash on NB Coronado Center Dr\u00A0before St Rose Pkwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882140/attachment_0.png",
+    "Latitude": 36.015730400000002,
+    "Longitude": -115.1020003
   }
 ]
