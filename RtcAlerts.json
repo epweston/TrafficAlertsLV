@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64662,
-    "Timestamp": "2026-12-03 15:45",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:45 PM, Dec 03 2026 Crash on SB I-15\u00A0before Lake Mead Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881976/attachment_0.png",
-    "Latitude": 36.195823874771833,
-    "Longitude": -115.13858020305635
-  },
-  {
     "UniqueId": 64663,
     "Timestamp": "2026-12-03 15:47",
     "IncidentType": "Stalled vehicle",
@@ -1314,5 +1300,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884010/attachment_0.png",
     "Latitude": 36.0889928,
     "Longitude": -115.1369655
+  },
+  {
+    "UniqueId": 64757,
+    "Timestamp": "2026-12-04 15:40",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Neon Gateway",
+    "Impact": "Left lane blocked.",
+    "Notes": "3:40 PM, Dec 04 2026 Crash on NB I-15\u00A0after Neon Gateway. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884014/attachment_0.jpg",
+    "Latitude": 36.154855519034463,
+    "Longitude": -115.16114824468919
+  },
+  {
+    "UniqueId": 64758,
+    "Timestamp": "2026-12-04 15:41",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:41 PM, Dec 04 2026 Stalled vehicle on SB I-15\u00A0before Lake Mead Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884071/attachment_0.png",
+    "Latitude": 36.195823874771833,
+    "Longitude": -115.13858020305635
   }
 ]
