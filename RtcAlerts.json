@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64658,
-    "Timestamp": "2026-12-03 14:46",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Badura Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "2:46 PM, Dec 03 2026 Crash on SB Rainbow Blvd\u00A0before Badura Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3881934/attachment_0.jpg",
-    "Latitude": 36.061311589035434,
-    "Longitude": -115.24259087906742
-  },
-  {
     "UniqueId": 64659,
     "Timestamp": "2026-12-03 14:50",
     "IncidentType": "Crash",
@@ -1258,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883608/attachment_0.png",
     "Latitude": 36.275066093673964,
     "Longitude": -115.20667091211907
+  },
+  {
+    "UniqueId": 64749,
+    "Timestamp": "2026-12-04 14:45",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "I-11",
+    "Impact": "Right lane blocked.",
+    "Notes": "2:45 PM, Dec 04 2026 Stalled vehicle on NB I-15\u00A0before I-11. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883630/attachment_0.png",
+    "Latitude": 36.17415371469631,
+    "Longitude": -115.15506505966188
   }
 ]
