@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64567,
-    "Timestamp": "2026-12-02 17:02",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:02 PM, Dec 02 2026 Stalled vehicle on SB Paradise Rd\u00A0at Russell Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880273/attachment_0.png",
-    "Latitude": 36.089409500000002,
-    "Longitude": -115.1461541
-  },
-  {
-    "UniqueId": 64568,
-    "Timestamp": "2026-12-02 17:03",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Blvd",
-    "Relationship": "after",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:03 PM, Dec 02 2026 Crash on EB Lake Mead Blvd\u00A0after I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880262/attachment_0.png",
-    "Latitude": 36.195751199999997,
-    "Longitude": -115.1382376
-  },
-  {
     "UniqueId": 64569,
     "Timestamp": "2026-12-02 17:05",
     "IncidentType": "Crash",
@@ -1482,5 +1454,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882080/attachment_0.png",
     "Latitude": 36.114494117320874,
     "Longitude": -115.18065333366396
+  },
+  {
+    "UniqueId": 64675,
+    "Timestamp": "2026-12-03 16:57",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Desert Inn Rd",
+    "Relationship": "at",
+    "CrossStreet": "Decatur Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "4:57 PM, Dec 03 2026 Crash on WB Desert Inn Rd\u00A0at Decatur Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882075/attachment_0.png",
+    "Latitude": 36.129981600000001,
+    "Longitude": -115.20814
   }
 ]
