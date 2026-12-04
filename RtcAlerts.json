@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64569,
-    "Timestamp": "2026-12-02 17:05",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "I-15",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:05 PM, Dec 02 2026 Crash on SB I-11\u00A0after I-15. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880263/attachment_0.jpg",
-    "Latitude": 36.174201411171254,
-    "Longitude": -115.1549688891995
-  },
-  {
-    "UniqueId": 64570,
-    "Timestamp": "2026-12-02 17:06",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:06 PM, Dec 02 2026 Crash on NB I-11\u00A0at Eastern Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880265/attachment_0.png",
-    "Latitude": 36.167848542478005,
-    "Longitude": -115.11594772338869
-  },
-  {
-    "UniqueId": 64571,
-    "Timestamp": "2026-12-02 17:08",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Rancho Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:08 PM, Dec 02 2026 Crash on SB I-11\u00A0after Rancho Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880279/attachment_0.png",
-    "Latitude": 36.17515833813831,
-    "Longitude": -115.17439842224121
-  },
-  {
-    "UniqueId": 64572,
-    "Timestamp": "2026-12-02 17:10",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Silverado Ranch Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:10 PM, Dec 02 2026 Crash on SB I-15\u00A0before Silverado Ranch Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880280/attachment_0.png",
-    "Latitude": 36.01340138174109,
-    "Longitude": -115.18049792344952
-  },
-  {
     "UniqueId": 64573,
     "Timestamp": "2026-12-02 17:20",
     "IncidentType": "Crash",
@@ -1468,5 +1412,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882075/attachment_0.png",
     "Latitude": 36.129981600000001,
     "Longitude": -115.20814
+  },
+  {
+    "UniqueId": 64676,
+    "Timestamp": "2026-12-03 17:10",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "before",
+    "CrossStreet": "Arville St",
+    "Impact": "",
+    "Notes": "5:10 PM, Dec 03 2026 Crash on EB Sahara Ave\u00A0before Arville St. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882077/attachment_0.png",
+    "Latitude": 36.144388499999998,
+    "Longitude": -115.19990439999999
+  },
+  {
+    "UniqueId": 64677,
+    "Timestamp": "2026-12-03 17:13",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Badura Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:13 PM, Dec 03 2026 Crash on SB Decatur Blvd\u00A0at Badura Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882100/attachment_0.png",
+    "Latitude": 36.063457999999997,
+    "Longitude": -115.20791970000001
   }
 ]
