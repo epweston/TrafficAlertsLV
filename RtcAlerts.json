@@ -1258,5 +1258,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883634/attachment_0.jpg",
     "Latitude": 35.998949400000001,
     "Longitude": -115.1896289
+  },
+  {
+    "UniqueId": 64751,
+    "Timestamp": "2026-12-04 15:04",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "I-11",
+    "Impact": "Right shoulder",
+    "Notes": "3:04 PM, Dec 04 2026 Stalled vehicle on SB I-15\u00A0at I-11. Right shoulder",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883659/attachment_0.png",
+    "Latitude": 36.17415371469631,
+    "Longitude": -115.15506505966188
+  },
+  {
+    "UniqueId": 64752,
+    "Timestamp": "2026-12-04 15:05",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "after",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:05 PM, Dec 04 2026 Crash on WB Tropicana Ave\u00A0after Buffalo Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883662/attachment_0.png",
+    "Latitude": 36.099596400000003,
+    "Longitude": -115.2611137
+  },
+  {
+    "UniqueId": 64753,
+    "Timestamp": "2026-12-04 15:07",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Right shoulder",
+    "Notes": "3:07 PM, Dec 04 2026 Stalled vehicle on SB I-15\u00A0before Spring Mountain Rd. Right shoulder",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883653/attachment_0.jpg",
+    "Latitude": 36.126141958848514,
+    "Longitude": -115.18059230343664
   }
 ]
