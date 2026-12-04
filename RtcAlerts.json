@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64573,
-    "Timestamp": "2026-12-02 17:20",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Center lane blocked.",
-    "Notes": "5:20 PM, Dec 02 2026 Crash on SB I-11\u00A0at Rainbow Blvd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880281/attachment_0.png",
-    "Latitude": 36.176699158494841,
-    "Longitude": -115.24366395563143
-  },
-  {
-    "UniqueId": 64574,
-    "Timestamp": "2026-12-02 17:25",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:25 PM, Dec 02 2026 Crash on SB I-11\u00A0at Craig Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/02/file_attachments/3880269/attachment_0.jpg",
-    "Latitude": 36.24008509526989,
-    "Longitude": -115.10174274444582
-  },
-  {
     "UniqueId": 64575,
     "Timestamp": "2026-12-02 17:27",
     "IncidentType": "Stalled vehicle",
@@ -1440,5 +1412,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882100/attachment_0.png",
     "Latitude": 36.063457999999997,
     "Longitude": -115.20791970000001
+  },
+  {
+    "UniqueId": 64678,
+    "Timestamp": "2026-12-03 17:21",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "before",
+    "CrossStreet": "Teddy Dr",
+    "Impact": "Left lane blocked.",
+    "Notes": "5:21 PM, Dec 03 2026 Crash on EB Sahara Ave\u00A0before Teddy Dr. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882095/attachment_0.png",
+    "Latitude": 36.144299294499945,
+    "Longitude": -115.17759562167909
   }
 ]
