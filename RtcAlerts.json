@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64738,
-    "Timestamp": "2026-12-04 13:02",
-    "IncidentType": "Police activity",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Mile 11",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:02 PM, Dec 04 2026 Police activity on SB I-15\u00A0after Mile 11 (past Jean). Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883148/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 64739,
     "Timestamp": "2026-12-04 13:06",
     "IncidentType": "Crash",
@@ -1216,5 +1202,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884316/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64825,
+    "Timestamp": "2026-12-05 12:58",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Twain Ave",
+    "Relationship": "at",
+    "CrossStreet": "Decatur Blvd",
+    "Impact": "Right lanes blocked.",
+    "Notes": "12:58 PM, Dec 05 2026 Crash on EB Twain Ave\u00A0at Decatur Blvd. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884309/attachment_0.jpg",
+    "Latitude": 36.122551399999999,
+    "Longitude": -115.2080967
+  },
+  {
+    "UniqueId": 64826,
+    "Timestamp": "2026-12-05 13:00",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Vegas Valley Dr",
+    "Relationship": "before",
+    "CrossStreet": "Nellis Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "1:00 PM, Dec 05 2026 Crash on EB Vegas Valley Dr\u00A0before Nellis Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884317/attachment_0.jpg",
+    "Latitude": 36.136966899999997,
+    "Longitude": -115.0656101
   }
 ]
