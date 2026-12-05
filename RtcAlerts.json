@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64729,
-    "Timestamp": "2026-12-04 09:56",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "before",
-    "CrossStreet": "Summerlin Pkwy",
-    "Impact": "Right lanes blocked.",
-    "Notes": "9:56 AM, Dec 04 2026 Crash on NB Buffalo Dr\u00A0before Summerlin Pkwy. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882788/attachment_0.jpg",
-    "Latitude": 36.178622470000001,
-    "Longitude": -115.25986433
-  },
-  {
     "UniqueId": 64731,
     "Timestamp": "2026-12-04 10:43",
     "IncidentType": "Crash",
@@ -1132,5 +1118,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884230/attachment_0.png",
     "Latitude": 36.24008509526989,
     "Longitude": -115.10174274444582
+  },
+  {
+    "UniqueId": 64811,
+    "Timestamp": "2026-12-05 10:11",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Flamingo Rd",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "10:11 AM, Dec 05 2026 Crash on WB Flamingo Rd\u00A0at I-15. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884246/attachment_0.jpg",
+    "Latitude": 36.114442114154052,
+    "Longitude": -115.18066236782498
   }
 ]
