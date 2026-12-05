@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64712,
-    "Timestamp": "2026-12-04 04:08",
-    "IncidentType": "Police activity",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Wyoming Ave",
-    "Impact": "All lanes are blocked.",
-    "Notes": "4:08 AM, Dec 04 2026 Police activity on SB Las Vegas Blvd\u00A0before Wyoming Ave. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882238/attachment_0.jpg",
-    "Latitude": 36.15204008510792,
-    "Longitude": -115.15191615781393
-  },
-  {
     "UniqueId": 64713,
     "Timestamp": "2026-12-04 06:00",
     "IncidentType": "Crash",
@@ -1216,5 +1202,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884162/attachment_0.png",
     "Latitude": 36.114676128133588,
     "Longitude": -115.17288565635683
+  },
+  {
+    "UniqueId": 64800,
+    "Timestamp": "2026-12-05 04:11",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Fremont St",
+    "Relationship": "at",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "4:11 AM, Dec 05 2026 Crash on SB Fremont St\u00A0at Eastern Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884175/attachment_0.jpg",
+    "Latitude": 36.159645862905897,
+    "Longitude": -115.1184904575348
   }
 ]
