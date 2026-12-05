@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64689,
-    "Timestamp": "2026-12-03 18:43",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "215 Northern Beltway",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:43 PM, Dec 03 2026 Crash on NB I-15\u00A0at 215 Northern Beltway. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882116/attachment_0.png",
-    "Latitude": 36.174083889581247,
-    "Longitude": -115.15534412685216
-  },
-  {
     "UniqueId": 64690,
     "Timestamp": "2026-12-03 18:59",
     "IncidentType": "Stalled vehicle",
@@ -1244,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884115/attachment_0.png",
     "Latitude": 36.04604550983511,
     "Longitude": -115.02263862305127
+  },
+  {
+    "UniqueId": 64779,
+    "Timestamp": "2026-12-04 18:42",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:42 PM, Dec 04 2026 Crash on WB Charleston Blvd\u00A0after Jones Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884116/attachment_0.png",
+    "Latitude": 36.159254500000003,
+    "Longitude": -115.2238706
   }
 ]
