@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64728,
-    "Timestamp": "2026-12-04 09:35",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Far Hills Ave",
-    "Relationship": "before",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Left lane blocked.",
-    "Notes": "9:35 AM, Dec 04 2026 Crash on EB Far Hills Ave\u00A0before 215 Western Beltway. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882760/attachment_0.png",
-    "Latitude": 36.18145166,
-    "Longitude": -115.34132636
-  },
-  {
     "UniqueId": 64729,
     "Timestamp": "2026-12-04 09:56",
     "IncidentType": "Crash",
@@ -1132,5 +1118,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884227/attachment_0.png",
     "Latitude": 36.277381871493823,
     "Longitude": -115.26709154723478
+  },
+  {
+    "UniqueId": 64810,
+    "Timestamp": "2026-12-05 09:39",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:39 AM, Dec 05 2026 Stalled vehicle on SB I-11\u00A0after Craig Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884230/attachment_0.png",
+    "Latitude": 36.24008509526989,
+    "Longitude": -115.10174274444582
   }
 ]
