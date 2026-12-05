@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64709,
-    "Timestamp": "2026-12-04 00:56",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:56 AM, Dec 04 2026 Crash on SB Nellis Blvd\u00A0after Sahara Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882187/attachment_0.png",
-    "Latitude": 36.144246600000002,
-    "Longitude": -115.0655266
-  },
-  {
     "UniqueId": 64710,
     "Timestamp": "2026-12-04 03:01",
     "IncidentType": "Crash",
@@ -1174,5 +1160,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884145/attachment_0.png",
     "Latitude": 36.114494117320874,
     "Longitude": -115.18065333366396
+  },
+  {
+    "UniqueId": 64794,
+    "Timestamp": "2026-12-05 01:11",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Spring Mountain Rd",
+    "Relationship": "at",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "1:11 AM, Dec 05 2026 Crash on EB Spring Mountain Rd\u00A0at Buffalo Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884147/attachment_0.png",
+    "Latitude": 36.125518011145282,
+    "Longitude": -115.26106595993043
   }
 ]
