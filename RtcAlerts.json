@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64713,
-    "Timestamp": "2026-12-04 06:00",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "I-11",
-    "Impact": "Left lane blocked.",
-    "Notes": "6:00 AM, Dec 04 2026 Crash on SB I-15\u00A0after I-11. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882327/attachment_0.png",
-    "Latitude": 36.17415371469631,
-    "Longitude": -115.15506505966188
-  },
-  {
-    "UniqueId": 64714,
-    "Timestamp": "2026-12-04 06:35",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:35 AM, Dec 04 2026 Stalled vehicle on NB I-11\u00A0before Las Vegas Blvd . Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882415/attachment_0.jpg",
-    "Latitude": 36.173755550244252,
-    "Longitude": -115.13794856955228
-  },
-  {
-    "UniqueId": 64715,
-    "Timestamp": "2026-12-04 06:39",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:39 AM, Dec 04 2026 Stalled vehicle on SB I-15\u00A0after Craig Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882419/attachment_0.jpg",
-    "Latitude": 36.240197551211345,
-    "Longitude": -115.10190368118145
-  },
-  {
     "UniqueId": 64716,
     "Timestamp": "2026-12-04 06:43",
     "IncidentType": "Stalled vehicle",
@@ -1216,5 +1174,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884175/attachment_0.jpg",
     "Latitude": 36.159645862905897,
     "Longitude": -115.1184904575348
+  },
+  {
+    "UniqueId": 64801,
+    "Timestamp": "2026-12-05 06:40",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Mile 11",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:40 AM, Dec 05 2026 Stalled vehicle on SB I-11\u00A0at Mile 11. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884214/attachment_0.png",
+    "Latitude": null,
+    "Longitude": null
   }
 ]
