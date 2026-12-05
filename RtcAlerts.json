@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64724,
-    "Timestamp": "2026-12-04 08:33",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "to",
-    "CrossStreet": "Boulder Hwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:33 AM, Dec 04 2026 Stalled vehicle on SB I-11\u00A0to Boulder Hwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882616/attachment_0.png",
-    "Latitude": 36.135899162360708,
-    "Longitude": -115.09041309356691
-  },
-  {
-    "UniqueId": 64725,
-    "Timestamp": "2026-12-04 08:35",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "to",
-    "CrossStreet": "I-11",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:35 AM, Dec 04 2026 Stalled vehicle on WB 215 Northern Beltway\u00A0to I-11. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3882650/attachment_0.png",
-    "Latitude": 36.277752524515982,
-    "Longitude": -115.26709556579591
-  },
-  {
     "UniqueId": 64726,
     "Timestamp": "2026-12-04 08:51",
     "IncidentType": "Crash",
@@ -1132,5 +1104,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884235/attachment_0.png",
     "Latitude": 36.159346999999997,
     "Longitude": -115.0473999
+  },
+  {
+    "UniqueId": 64806,
+    "Timestamp": "2026-12-05 08:34",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Paradise Rd",
+    "Relationship": "before",
+    "CrossStreet": "Sierra Vista Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:34 AM, Dec 05 2026 Crash on SB Paradise Rd\u00A0before Sierra Vista Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884237/attachment_0.jpg",
+    "Latitude": 36.126834100000004,
+    "Longitude": -115.15505899999999
   }
 ]
