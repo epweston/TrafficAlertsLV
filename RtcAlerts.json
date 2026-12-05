@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64665,
-    "Timestamp": "2026-12-03 16:06",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Main St",
-    "Relationship": "after",
-    "CrossStreet": "Washington Ave",
-    "Impact": "Multiple lanes blocked.",
-    "Notes": "4:06 PM, Dec 03 2026 Crash on SB Main St\u00A0after Washington Ave. Multiple lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882044/attachment_0.png",
-    "Latitude": 36.181250200000001,
-    "Longitude": -115.1401274
-  },
-  {
-    "UniqueId": 64666,
-    "Timestamp": "2026-12-03 16:10",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:10 PM, Dec 03 2026 Stalled vehicle on NB I-15\u00A0at Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882029/attachment_0.png",
-    "Latitude": 36.114494117320874,
-    "Longitude": -115.18065333366396
-  },
-  {
     "UniqueId": 64667,
     "Timestamp": "2026-12-03 16:13",
     "IncidentType": "Stalled vehicle",
@@ -1314,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884075/attachment_0.jpg",
     "Latitude": 36.015730400000002,
     "Longitude": -115.1020003
+  },
+  {
+    "UniqueId": 64760,
+    "Timestamp": "2026-12-04 16:06",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Mile 9",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:06 PM, Dec 04 2026 Stalled vehicle on NB I-11\u00A0at Mile 9. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884083/attachment_0.png",
+    "Latitude": null,
+    "Longitude": null
   }
 ]
