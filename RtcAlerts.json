@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64699,
-    "Timestamp": "2026-12-03 20:33",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Las Vegas Blvd North",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:33 PM, Dec 03 2026 Crash on NB Nellis Blvd\u00A0at Las Vegas Blvd North. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882166/attachment_0.png",
-    "Latitude": 36.235863999999999,
-    "Longitude": -115.0622212
-  },
-  {
-    "UniqueId": 64700,
-    "Timestamp": "2026-12-03 22:02",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Auto Show Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:02 PM, Dec 03 2026 Stalled vehicle on NB I-11\u00A0at Auto Show Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882150/attachment_0.png",
-    "Latitude": 36.04604550983511,
-    "Longitude": -115.02263862305127
-  },
-  {
     "UniqueId": 64701,
     "Timestamp": "2026-12-03 22:28",
     "IncidentType": "Crash",
@@ -1174,5 +1146,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884121/attachment_0.png",
     "Latitude": 36.115285299999996,
     "Longitude": -115.18716740000001
+  },
+  {
+    "UniqueId": 64784,
+    "Timestamp": "2026-12-04 22:01",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15 Collector Distributor",
+    "Relationship": "after",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:01 PM, Dec 04 2026 Crash on SB I-15 Collector Distributor\u00A0after Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884135/attachment_0.png",
+    "Latitude": 36.078835617458502,
+    "Longitude": -115.18136633150022
   }
 ]
