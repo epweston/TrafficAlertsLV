@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64702,
-    "Timestamp": "2026-12-03 22:45",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Fashion Show Dr - Wynn Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "10:45 PM, Dec 03 2026 Crash on SB Las Vegas Blvd\u00A0at Fashion Show Dr - Wynn Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882154/attachment_0.png",
-    "Latitude": 36.128089600000003,
-    "Longitude": -115.1643558
-  },
-  {
-    "UniqueId": 64703,
-    "Timestamp": "2026-12-03 22:47",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:47 PM, Dec 03 2026 Stalled vehicle on NB I-15\u00A0at Cheyenne Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882169/attachment_0.png",
-    "Latitude": 36.217617875912651,
-    "Longitude": -115.12388861409171
-  },
-  {
     "UniqueId": 64704,
     "Timestamp": "2026-12-03 23:16",
     "IncidentType": "Stalled vehicle",
@@ -1174,5 +1146,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884138/attachment_0.png",
     "Latitude": 36.159038700000004,
     "Longitude": -115.074563
+  },
+  {
+    "UniqueId": 64787,
+    "Timestamp": "2026-12-04 23:00",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Lake Mead Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Pecos Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "11:00 PM, Dec 04 2026 Crash on EB Lake Mead Blvd\u00A0after Pecos Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884125/attachment_0.png",
+    "Latitude": 36.195750279980111,
+    "Longitude": -115.09840610713668
   }
 ]
