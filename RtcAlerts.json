@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64667,
-    "Timestamp": "2026-12-03 16:13",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "to",
-    "CrossStreet": "Boulder City Pkwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:13 PM, Dec 03 2026 Stalled vehicle on SB I-11\u00A0to Boulder City Pkwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882047/attachment_0.png",
-    "Latitude": 35.968977157769686,
-    "Longitude": -114.91321582177561
-  },
-  {
     "UniqueId": 64668,
     "Timestamp": "2026-12-03 16:20",
     "IncidentType": "Stalled vehicle",
@@ -1300,5 +1286,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884083/attachment_0.png",
     "Latitude": null,
     "Longitude": null
+  },
+  {
+    "UniqueId": 64761,
+    "Timestamp": "2026-12-04 16:11",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "I-11",
+    "Impact": "Left shoulder blocked.",
+    "Notes": "4:11 PM, Dec 04 2026 Crash on NB I-15 \u00A0at I-11. Left shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884085/attachment_0.png",
+    "Latitude": 36.17415371469631,
+    "Longitude": -115.15506505966188
+  },
+  {
+    "UniqueId": 64762,
+    "Timestamp": "2026-12-04 16:12",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Saint Rose Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Bermuda Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:12 PM, Dec 04 2026 Crash on NB Saint Rose Pkwy\u00A0at Bermuda Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884088/attachment_0.png",
+    "Latitude": 35.978025199999998,
+    "Longitude": -115.1551843
   }
 ]
