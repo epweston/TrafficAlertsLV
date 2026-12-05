@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64668,
-    "Timestamp": "2026-12-03 16:20",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Stephanie St",
-    "Impact": "",
-    "Notes": "4:20 PM, Dec 03 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at Stephanie St. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882035/attachment_0.png",
-    "Latitude": 36.029344864632797,
-    "Longitude": -115.04717588424684
-  },
-  {
-    "UniqueId": 64669,
-    "Timestamp": "2026-12-03 16:21",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:21 PM, Dec 03 2026 Stalled vehicle on NB I-11\u00A0at Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882050/attachment_0.png",
-    "Latitude": 36.173486845471338,
-    "Longitude": -115.20597436933767
-  },
-  {
     "UniqueId": 64670,
     "Timestamp": "2026-12-03 16:25",
     "IncidentType": "Crash",
@@ -1314,5 +1286,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884088/attachment_0.png",
     "Latitude": 35.978025199999998,
     "Longitude": -115.1551843
+  },
+  {
+    "UniqueId": 64763,
+    "Timestamp": "2026-12-04 16:17",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Spencer St",
+    "Relationship": "at",
+    "CrossStreet": "Rochelle Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "4:17 PM, Dec 04 2026 Crash on NB Spencer St\u00A0at Rochelle Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884089/attachment_0.png",
+    "Latitude": 36.111069100000002,
+    "Longitude": -115.12839870000001
+  },
+  {
+    "UniqueId": 64764,
+    "Timestamp": "2026-12-04 16:19",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Sunset Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "4:19 PM, Dec 04 2026 Crash on NB I-11\u00A0before Sunset Rd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884031/attachment_0.png",
+    "Latitude": 36.063788769857624,
+    "Longitude": -115.03192757450051
   }
 ]
