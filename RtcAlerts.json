@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64681,
-    "Timestamp": "2026-12-03 17:36",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Warm Springs Rd",
-    "Relationship": "before",
-    "CrossStreet": "Spencer St",
-    "Impact": "",
-    "Notes": "5:36 PM, Dec 03 2026 Crash on WB Warm Springs Rd\u00A0before Spencer St. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882122/attachment_0.png",
-    "Latitude": 36.057628800000003,
-    "Longitude": -115.1276196
-  },
-  {
     "UniqueId": 64682,
     "Timestamp": "2026-12-03 17:53",
     "IncidentType": "Crash",
@@ -1272,5 +1258,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884047/attachment_0.png",
     "Latitude": 36.063556878517637,
     "Longitude": -115.18083173887375
+  },
+  {
+    "UniqueId": 64773,
+    "Timestamp": "2026-12-04 17:42",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Summerlin Pkwy",
+    "Impact": "Left shoulder.",
+    "Notes": "5:42 PM, Dec 04 2026 Stalled vehicle on NB I-11\u00A0at Summerlin Pkwy. Left shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884048/attachment_0.png",
+    "Latitude": 36.177653931557593,
+    "Longitude": -115.24496227194625
   }
 ]
