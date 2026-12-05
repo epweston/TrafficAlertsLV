@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64739,
-    "Timestamp": "2026-12-04 13:06",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Cahlan Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:06 PM, Dec 04 2026 Crash on EB Charleston Blvd\u00A0before Cahlan Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883164/attachment_0.jpg",
-    "Latitude": 36.158858899999998,
-    "Longitude": -115.17891210000001
-  },
-  {
-    "UniqueId": 64740,
-    "Timestamp": "2026-12-04 13:29",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Boulder Hwy",
-    "Relationship": "before",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Left lanes blocked.",
-    "Notes": "1:29 PM, Dec 04 2026 Crash on NB Boulder Hwy\u00A0before Sahara Ave. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3883535/attachment_0.png",
-    "Latitude": 36.145842600000002,
-    "Longitude": -115.10139150000001
-  },
-  {
     "UniqueId": 64741,
     "Timestamp": "2026-12-04 13:39",
     "IncidentType": "Crash",
@@ -1230,5 +1202,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884317/attachment_0.jpg",
     "Latitude": 36.136966899999997,
     "Longitude": -115.0656101
+  },
+  {
+    "UniqueId": 64827,
+    "Timestamp": "2026-12-05 13:30",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "to",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:30 PM, Dec 05 2026 Stalled vehicle on SB I-15\u00A0to Tropicana Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884321/attachment_0.png",
+    "Latitude": 36.100677398719725,
+    "Longitude": -115.1805353164673
   }
 ]
