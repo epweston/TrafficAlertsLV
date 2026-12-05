@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64670,
-    "Timestamp": "2026-12-03 16:25",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Mountain Vista St",
-    "Relationship": "before",
-    "CrossStreet": "Sunset Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "4:25 PM, Dec 03 2026 Crash on SB Mountain Vista St\u00A0before Sunset Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882038/attachment_0.png",
-    "Latitude": 36.0714209,
-    "Longitude": -115.0712872
-  },
-  {
     "UniqueId": 64671,
     "Timestamp": "2026-12-03 16:35",
     "IncidentType": "Crash",
@@ -1314,5 +1300,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884031/attachment_0.png",
     "Latitude": 36.063788769857624,
     "Longitude": -115.03192757450051
+  },
+  {
+    "UniqueId": 64765,
+    "Timestamp": "2026-12-04 16:23",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Vegas Dr",
+    "Relationship": "at",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "4:23 PM, Dec 04 2026 Crash on WB Vegas Dr\u00A0at Buffalo Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884091/attachment_0.png",
+    "Latitude": 36.188771000000003,
+    "Longitude": -115.2599802
   }
 ]
