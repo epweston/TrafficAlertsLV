@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64701,
-    "Timestamp": "2026-12-03 22:28",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "at",
-    "CrossStreet": "Ann Rd",
-    "Impact": "Left lanes blocked.",
-    "Notes": "10:28 PM, Dec 03 2026 Crash on NB Durango Dr\u00A0at Ann Rd. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882153/attachment_0.jpg",
-    "Latitude": 36.262912100000001,
-    "Longitude": -115.2786974
-  },
-  {
     "UniqueId": 64702,
     "Timestamp": "2026-12-03 22:45",
     "IncidentType": "Crash",
@@ -1160,5 +1146,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884135/attachment_0.png",
     "Latitude": 36.078835617458502,
     "Longitude": -115.18136633150022
+  },
+  {
+    "UniqueId": 64785,
+    "Timestamp": "2026-12-04 22:29",
+    "IncidentType": "Police activity",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15 Collector Distributor",
+    "Relationship": "to",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Right lane blocked.",
+    "Notes": "10:29 PM, Dec 04 2026 Police activity on SB I-15 Collector Distributor\u00A0to 215 Southern Beltway. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884123/attachment_0.png",
+    "Latitude": 41.127296600000001,
+    "Longitude": -112.0255346
+  },
+  {
+    "UniqueId": 64786,
+    "Timestamp": "2026-12-04 22:33",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Marion Dr",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": ".",
+    "Notes": "10:33 PM, Dec 04 2026 Crash on NB Marion Dr\u00A0at Charleston Blvd. .",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884138/attachment_0.png",
+    "Latitude": 36.159038700000004,
+    "Longitude": -115.074563
   }
 ]
