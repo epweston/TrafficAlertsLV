@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64682,
-    "Timestamp": "2026-12-03 17:53",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:53 PM, Dec 03 2026 Crash on NB I-11\u00A0before Charleston Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/03/file_attachments/3882106/attachment_0.png",
-    "Latitude": 36.158801293307732,
-    "Longitude": -115.09162008762361
-  },
-  {
     "UniqueId": 64683,
     "Timestamp": "2026-12-03 18:09",
     "IncidentType": "Crash",
@@ -1272,5 +1258,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884048/attachment_0.png",
     "Latitude": 36.177653931557593,
     "Longitude": -115.24496227194625
+  },
+  {
+    "UniqueId": 64774,
+    "Timestamp": "2026-12-04 17:55",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Right lanes blocked.",
+    "Notes": "5:55 PM, Dec 04 2026 Crash on SB I-11\u00A0before Jones Blvd. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884102/attachment_0.png",
+    "Latitude": 36.173306500000002,
+    "Longitude": -115.2242504
+  },
+  {
+    "UniqueId": 64775,
+    "Timestamp": "2026-12-04 17:56",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Paradise Rd",
+    "Relationship": "after",
+    "CrossStreet": "Sands Ave",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "5:56 PM, Dec 04 2026 Crash on SB Paradise Rd\u00A0after Sands Ave. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884104/attachment_0.png",
+    "Latitude": 36.121315799999998,
+    "Longitude": -115.155061
+  },
+  {
+    "UniqueId": 64776,
+    "Timestamp": "2026-12-04 17:59",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Warm Springs Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:59 PM, Dec 04 2026 Stalled vehicle on SB 215 Southern Beltway\u00A0before Warm Springs Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884106/attachment_0.png",
+    "Latitude": 36.057356226354429,
+    "Longitude": -115.14068558631651
   }
 ]
