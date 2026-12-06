@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64801,
-    "Timestamp": "2026-12-05 06:40",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Mile 11",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:40 AM, Dec 05 2026 Stalled vehicle on SB I-11\u00A0at Mile 11. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884214/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
-    "UniqueId": 64802,
-    "Timestamp": "2026-12-05 06:50",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Gore blocked.",
-    "Notes": "6:50 AM, Dec 05 2026 Stalled vehicle on EB 215 Northern Beltway\u00A0after Jones Blvd. Gore blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884216/attachment_0.png",
-    "Latitude": 36.174080704632161,
-    "Longitude": -115.22413728104496
-  },
-  {
     "UniqueId": 64803,
     "Timestamp": "2026-12-05 07:27",
     "IncidentType": "Crash",
@@ -1118,5 +1090,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884430/attachment_0.png",
     "Latitude": 36.103318600000001,
     "Longitude": -115.1483961
+  },
+  {
+    "UniqueId": 64881,
+    "Timestamp": "2026-12-06 06:57",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "St Rose Pkwy",
+    "Impact": "Left lane blocked.",
+    "Notes": "6:57 AM, Dec 06 2026 Crash on NB I-15\u00A0before St Rose Pkwy. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884461/attachment_0.png",
+    "Latitude": 35.962029259465844,
+    "Longitude": -115.18155555355972
   }
 ]
