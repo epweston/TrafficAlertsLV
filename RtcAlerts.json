@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64828,
-    "Timestamp": "2026-12-05 14:17",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "2:17 PM, Dec 05 2026 Crash on EB 215 Northern Beltway\u00A0after Durango Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884335/attachment_0.jpg",
-    "Latitude": 36.298386639861533,
-    "Longitude": -115.28597831726076
-  },
-  {
     "UniqueId": 64829,
     "Timestamp": "2026-12-05 14:29",
     "IncidentType": "Crash",
@@ -1118,5 +1104,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884671/attachment_0.jpg",
     "Latitude": 36.100677398719725,
     "Longitude": -115.1805353164673
+  },
+  {
+    "UniqueId": 64909,
+    "Timestamp": "2026-12-06 14:23",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Bonanza Rd",
+    "Relationship": "before",
+    "CrossStreet": "Nellis Blvd",
+    "Impact": "Left turn lane blocked.",
+    "Notes": "2:23 PM, Dec 06 2026 Crash on EB Bonanza Rd\u00A0before Nellis Blvd. Left turn lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884665/attachment_0.jpg",
+    "Latitude": 36.174032455275999,
+    "Longitude": -115.06216409024444
   }
 ]
