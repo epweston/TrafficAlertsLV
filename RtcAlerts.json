@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64798,
-    "Timestamp": "2026-12-05 03:27",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "at",
-    "CrossStreet": "Edison Circle",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "3:27 AM, Dec 05 2026 Crash on SB Paradise Rd\u00A0at Edison Circle. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884172/attachment_0.png",
-    "Latitude": 36.124938899999997,
-    "Longitude": -115.1550072
-  },
-  {
     "UniqueId": 64799,
     "Timestamp": "2026-12-05 04:05",
     "IncidentType": "Crash",
@@ -1020,5 +1006,47 @@
     "ImagePath": "",
     "Latitude": 36.166891999999997,
     "Longitude": -115.1421349
+  },
+  {
+    "UniqueId": 64871,
+    "Timestamp": "2026-12-06 03:25",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:25 AM, Dec 06 2026 Stalled vehicle on SB I-15\u00A0at Craig Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884407/attachment_0.png",
+    "Latitude": 36.240197551211345,
+    "Longitude": -115.10190368118145
+  },
+  {
+    "UniqueId": 64872,
+    "Timestamp": "2026-12-06 03:26",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Fort Apache Rd",
+    "Relationship": "at",
+    "CrossStreet": "Desert Inn Rd",
+    "Impact": "Multiple lanes blocked.",
+    "Notes": "3:26 AM, Dec 06 2026 Crash on SB Fort Apache Rd\u00A0at Desert Inn Rd. Multiple lanes blocked.",
+    "ImagePath": "",
+    "Latitude": 36.129783199999999,
+    "Longitude": -115.29714060000001
+  },
+  {
+    "UniqueId": 64873,
+    "Timestamp": "2026-12-06 03:27",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Industrial Rd",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "3:27 AM, Dec 06 2026 Crash on NB Industrial Rd\u00A0at Charleston Blvd. 2 Left lanes blocked.",
+    "ImagePath": "",
+    "Latitude": 36.158865800000001,
+    "Longitude": -115.1586595
   }
 ]
