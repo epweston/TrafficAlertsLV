@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64806,
-    "Timestamp": "2026-12-05 08:34",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "before",
-    "CrossStreet": "Sierra Vista Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:34 AM, Dec 05 2026 Crash on SB Paradise Rd\u00A0before Sierra Vista Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884237/attachment_0.jpg",
-    "Latitude": 36.126834100000004,
-    "Longitude": -115.15505899999999
-  },
-  {
-    "UniqueId": 64807,
-    "Timestamp": "2026-12-05 08:41",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "to",
-    "CrossStreet": "I-11",
-    "Impact": "Left lane blocked.",
-    "Notes": "8:41 AM, Dec 05 2026 Crash on EB 215 Southern Beltway\u00A0to I-11. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884238/attachment_0.png",
-    "Latitude": 36.277381871493823,
-    "Longitude": -115.26709154723478
-  },
-  {
-    "UniqueId": 64808,
-    "Timestamp": "2026-12-05 08:43",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Stewart Ave",
-    "Relationship": "after",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:43 AM, Dec 05 2026 Crash on WB Stewart Ave\u00A0after Eastern Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884240/attachment_0.png",
-    "Latitude": 36.1665621,
-    "Longitude": -115.11585959999999
-  },
-  {
     "UniqueId": 64809,
     "Timestamp": "2026-12-05 09:00",
     "IncidentType": "Crash",
@@ -1132,5 +1090,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884485/attachment_0.png",
     "Latitude": 36.17415371469631,
     "Longitude": -115.15506505966188
+  },
+  {
+    "UniqueId": 64887,
+    "Timestamp": "2026-12-06 08:45",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15 Cd",
+    "Relationship": "over",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:45 AM, Dec 06 2026 Crash on SB I-15 CD over Charleston Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884494/attachment_0.png",
+    "Latitude": 36.159090499999998,
+    "Longitude": -115.2607228
   }
 ]
