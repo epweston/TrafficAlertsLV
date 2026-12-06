@@ -1,75 +1,5 @@
 [
   {
-    "UniqueId": 64788,
-    "Timestamp": "2026-12-04 23:38",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:38 PM, Dec 04 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0after Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884127/attachment_0.png",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
-    "UniqueId": 64789,
-    "Timestamp": "2026-12-05 00:03",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "to",
-    "CrossStreet": "I-15",
-    "Impact": "Multiple lanes blocked.",
-    "Notes": "12:03 AM, Dec 05 2026 Crash on EB 215 Southern Beltway\u00A0to I-15. Multiple lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884129/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
-    "UniqueId": 64790,
-    "Timestamp": "2026-12-05 00:09",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "12:09 AM, Dec 05 2026 Crash on NB Decatur Blvd\u00A0after Sahara Ave. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884130/attachment_0.png",
-    "Latitude": 36.144511529274723,
-    "Longitude": -115.2082051186522
-  },
-  {
-    "UniqueId": 64791,
-    "Timestamp": "2026-12-05 00:14",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Left lane blocked Right lane blocked.",
-    "Notes": "12:14 AM, Dec 05 2026 Crash on NB I-11\u00A0at Flamingo Rd. Left lane blocked Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884142/attachment_0.png",
-    "Latitude": 36.11502744006151,
-    "Longitude": -115.08282365906119
-  },
-  {
-    "UniqueId": 64792,
-    "Timestamp": "2026-12-05 00:26",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Neon Gateway",
-    "Impact": "Left lane blocked.",
-    "Notes": "12:26 AM, Dec 05 2026 Crash on NB I-15\u00A0at Neon Gateway. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884143/attachment_0.png",
-    "Latitude": 36.154855519034463,
-    "Longitude": -115.16114824468919
-  },
-  {
     "UniqueId": 64793,
     "Timestamp": "2026-12-05 00:33",
     "IncidentType": "Crash",
@@ -936,5 +866,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884393/attachment_0.png",
     "Latitude": 36.166312300000001,
     "Longitude": -115.16994440000001
+  },
+  {
+    "UniqueId": 64855,
+    "Timestamp": "2026-12-06 00:28",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "10Th St",
+    "Relationship": "at",
+    "CrossStreet": "Ogden Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "12:28 AM, Dec 06 2026 Crash on NB 10th St\u00A0at Ogden Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884395/attachment_0.png",
+    "Latitude": 36.167966499999999,
+    "Longitude": -115.134236
   }
 ]
