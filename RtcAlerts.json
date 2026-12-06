@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64812,
-    "Timestamp": "2026-12-05 10:14",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215",
-    "Relationship": "at",
-    "CrossStreet": "Stephanie St",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:14 AM, Dec 05 2026 Crash on EB 215\u00A0at Stephanie St Offramp. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884259/attachment_0.png",
-    "Latitude": 36.107705099999997,
-    "Longitude": -115.0467512
-  },
-  {
-    "UniqueId": 64813,
-    "Timestamp": "2026-12-05 10:17",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Bermuda Rd",
-    "Relationship": "at",
-    "CrossStreet": "Cactus Ave",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "10:17 AM, Dec 05 2026 Crash on NB Bermuda Rd\u00A0at Cactus Ave. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884248/attachment_0.png",
-    "Latitude": 35.999231399999999,
-    "Longitude": -115.15506480000001
-  },
-  {
     "UniqueId": 64814,
     "Timestamp": "2026-12-05 10:19",
     "IncidentType": "Crash",
@@ -1132,5 +1104,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884515/attachment_0.png",
     "Latitude": 36.240197551211345,
     "Longitude": -115.10190368118145
+  },
+  {
+    "UniqueId": 64893,
+    "Timestamp": "2026-12-06 10:14",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:14 AM, Dec 06 2026 Stalled vehicle on NB I-15\u00A0at Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884520/attachment_0.png",
+    "Latitude": 36.085973850000002,
+    "Longitude": -115.18076596
+  },
+  {
+    "UniqueId": 64894,
+    "Timestamp": "2026-12-06 10:16",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Valley View Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:16 AM, Dec 06 2026 Stalled vehicle on NB I-11\u00A0after Valley View Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884523/attachment_0.png",
+    "Latitude": 36.176171251817379,
+    "Longitude": -115.19257306423404
   }
 ]
