@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64805,
-    "Timestamp": "2026-12-05 08:07",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Sloan Ln",
-    "Impact": "Center lane blocked.",
-    "Notes": "8:07 AM, Dec 05 2026 Crash on EB Charleston Blvd\u00A0before Sloan Ln. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884235/attachment_0.png",
-    "Latitude": 36.159346999999997,
-    "Longitude": -115.0473999
-  },
-  {
     "UniqueId": 64806,
     "Timestamp": "2026-12-05 08:34",
     "IncidentType": "Crash",
@@ -1132,5 +1118,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884482/attachment_0.png",
     "Latitude": 36.078835617458502,
     "Longitude": -115.18136633150022
+  },
+  {
+    "UniqueId": 64886,
+    "Timestamp": "2026-12-06 08:26",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "I-11",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:26 AM, Dec 06 2026 Stalled vehicle on NB I-15 \u00A0at I-11. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884485/attachment_0.png",
+    "Latitude": 36.17415371469631,
+    "Longitude": -115.15506505966188
   }
 ]
