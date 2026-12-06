@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64799,
-    "Timestamp": "2026-12-05 04:05",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:05 AM, Dec 05 2026 Crash on EB Flamingo Rd\u00A0at I-11. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884162/attachment_0.png",
-    "Latitude": 36.114676128133588,
-    "Longitude": -115.17288565635683
-  },
-  {
-    "UniqueId": 64800,
-    "Timestamp": "2026-12-05 04:11",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Fremont St",
-    "Relationship": "at",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:11 AM, Dec 05 2026 Crash on SB Fremont St\u00A0at Eastern Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884175/attachment_0.jpg",
-    "Latitude": 36.159645862905897,
-    "Longitude": -115.1184904575348
-  },
-  {
     "UniqueId": 64801,
     "Timestamp": "2026-12-05 06:40",
     "IncidentType": "Stalled vehicle",
@@ -1090,5 +1062,19 @@
     "ImagePath": "",
     "Latitude": 36.129783199999999,
     "Longitude": -115.29714060000001
+  },
+  {
+    "UniqueId": 64877,
+    "Timestamp": "2026-12-06 04:06",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Horizon Ridge Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Lemongold St",
+    "Impact": "",
+    "Notes": "4:06 AM, Dec 06 2026 Crash on SB Horizon Ridge Pkwy\u00A0at Lemongold St. Right lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.0242918,
+    "Longitude": -115.0058808
   }
 ]
