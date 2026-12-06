@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64796,
-    "Timestamp": "2026-12-05 01:50",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Pecos Rd",
-    "Relationship": "at",
-    "CrossStreet": "Las Vegas Blvd North",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "1:50 AM, Dec 05 2026 Crash on NB Pecos Rd\u00A0at Las Vegas Blvd North. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884149/attachment_0.png",
-    "Latitude": 36.2147164,
-    "Longitude": -115.09863489999999
-  },
-  {
-    "UniqueId": 64797,
-    "Timestamp": "2026-12-05 02:08",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Us-93",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "2:08 AM, Dec 05 2026 Crash on SB I-15\u00A0at US-93. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884150/attachment_0.png",
-    "Latitude": 36.17415371469631,
-    "Longitude": -115.15506505966188
-  },
-  {
     "UniqueId": 64798,
     "Timestamp": "2026-12-05 03:27",
     "IncidentType": "Crash",
@@ -894,5 +866,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884400/attachment_0.png",
     "Latitude": 36.107480600000002,
     "Longitude": -115.2813898
+  },
+  {
+    "UniqueId": 64860,
+    "Timestamp": "2026-12-06 02:11",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Fort Apache Rd",
+    "Relationship": "at",
+    "CrossStreet": "Desert Inn Rd",
+    "Impact": "Multiple lanes blocked.",
+    "Notes": "2:11 AM, Dec 06 2026 Crash on SB Fort Apache Rd\u00A0at Desert Inn Rd. Multiple lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884402/attachment_0.jpg",
+    "Latitude": 36.129783199999999,
+    "Longitude": -115.29714060000001
+  },
+  {
+    "UniqueId": 64861,
+    "Timestamp": "2026-12-06 02:12",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Industrial Rd",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lane blocked Right lane blocked.",
+    "Notes": "2:12 AM, Dec 06 2026 Crash on NB Industrial Rd\u00A0at Charleston Blvd. Left lane blocked Right lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.158865800000001,
+    "Longitude": -115.1586595
   }
 ]
