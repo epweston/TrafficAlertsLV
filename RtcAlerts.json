@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64794,
-    "Timestamp": "2026-12-05 01:11",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Spring Mountain Rd",
-    "Relationship": "at",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:11 AM, Dec 05 2026 Crash on EB Spring Mountain Rd\u00A0at Buffalo Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884147/attachment_0.png",
-    "Latitude": 36.125518011145282,
-    "Longitude": -115.26106595993043
-  },
-  {
     "UniqueId": 64795,
     "Timestamp": "2026-12-05 01:14",
     "IncidentType": "Crash",
@@ -880,5 +866,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884396/attachment_0.png",
     "Latitude": 36.129360200000001,
     "Longitude": -115.269982
+  },
+  {
+    "UniqueId": 64857,
+    "Timestamp": "2026-12-06 01:11",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Industrial Rd",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lane blocked Right lane blocked.",
+    "Notes": "1:11 AM, Dec 06 2026 Crash on NB Industrial Rd\u00A0at Charleston Blvd. Left lane blocked Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884415/attachment_0.png",
+    "Latitude": 36.158865800000001,
+    "Longitude": -115.1586595
   }
 ]
