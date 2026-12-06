@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64769,
-    "Timestamp": "2026-12-04 17:07",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sands Ave",
-    "Relationship": "at",
-    "CrossStreet": "Koval Ln",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:07 PM, Dec 04 2026 Crash on WB Sands Ave\u00A0at Koval Ln. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884041/attachment_0.png",
-    "Latitude": 36.122372221074869,
-    "Longitude": -115.16410411872364
-  },
-  {
-    "UniqueId": 64770,
-    "Timestamp": "2026-12-04 17:21",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Atlantic Ave",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "5:21 PM, Dec 04 2026 Crash on EB Lake Mead Pkwy\u00A0at Atlantic Ave. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884100/attachment_0.png",
-    "Latitude": 36.036195399999997,
-    "Longitude": -114.99249860000001
-  },
-  {
     "UniqueId": 64771,
     "Timestamp": "2026-12-04 17:26",
     "IncidentType": "Crash",
@@ -922,5 +894,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884345/attachment_0.png",
     "Latitude": 36.020207000000013,
     "Longitude": -115.2610983
+  },
+  {
+    "UniqueId": 64835,
+    "Timestamp": "2026-12-05 17:20",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Cheyenne Ave",
+    "Relationship": "at",
+    "CrossStreet": "I-11",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:20 PM, Dec 05 2026 Crash on WB Cheyenne Ave\u00A0at I-11. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884347/attachment_0.png",
+    "Latitude": 36.228234499999999,
+    "Longitude": -115.3060631
+  },
+  {
+    "UniqueId": 64836,
+    "Timestamp": "2026-12-05 17:22",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Krueger Dr",
+    "Relationship": "at",
+    "CrossStreet": "Koval Lane",
+    "Impact": "Left lane blocked.",
+    "Notes": "5:22 PM, Dec 05 2026 Crash on EB Krueger Dr\u00A0at Koval Lane. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884349/attachment_0.png",
+    "Latitude": 36.120102799999998,
+    "Longitude": -115.1641753
   }
 ]
