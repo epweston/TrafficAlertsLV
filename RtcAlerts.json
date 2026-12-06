@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64777,
-    "Timestamp": "2026-12-04 18:00",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:00 PM, Dec 04 2026 Stalled vehicle on SB I-11\u00A0before Craig Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884107/attachment_0.png",
-    "Latitude": 36.24008509526989,
-    "Longitude": -115.10174274444582
-  },
-  {
     "UniqueId": 64778,
     "Timestamp": "2026-12-04 18:40",
     "IncidentType": "Crash",
@@ -922,5 +908,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884359/attachment_0.png",
     "Latitude": 36.108017699999998,
     "Longitude": -115.1504278
+  },
+  {
+    "UniqueId": 64843,
+    "Timestamp": "2026-12-05 18:03",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Fremont St",
+    "Relationship": "after",
+    "CrossStreet": "Atlantic St",
+    "Impact": "",
+    "Notes": "6:03 PM, Dec 05 2026 Crash on SB Fremont St\u00A0after Atlantic St. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884377/attachment_0.jpg",
+    "Latitude": 36.157123499999997,
+    "Longitude": -115.1144393
   }
 ]
