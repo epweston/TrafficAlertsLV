@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64772,
-    "Timestamp": "2026-12-04 17:31",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:31 PM, Dec 04 2026 Crash on EB 215 Southern Beltway\u00A0at I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884047/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 64773,
     "Timestamp": "2026-12-04 17:42",
     "IncidentType": "Stalled vehicle",
@@ -922,5 +908,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884352/attachment_0.png",
     "Latitude": 36.020538700000003,
     "Longitude": -115.29798
+  },
+  {
+    "UniqueId": 64838,
+    "Timestamp": "2026-12-05 17:29",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Washington Ave",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd North",
+    "Impact": "All lanes are blocked.",
+    "Notes": "5:29 PM, Dec 05 2026 Crash on EB Washington Ave\u00A0at Las Vegas Blvd North. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884371/attachment_0.jpg",
+    "Latitude": 36.181269899999997,
+    "Longitude": -115.1342183
+  },
+  {
+    "UniqueId": 64839,
+    "Timestamp": "2026-12-05 17:33",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "2 Center lanes blocked.",
+    "Notes": "5:33 PM, Dec 05 2026 Crash on SB I-15\u00A0at Flamingo Rd. 2 Center lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884354/attachment_0.png",
+    "Latitude": 36.114494117320874,
+    "Longitude": -115.18065333366396
   }
 ]
