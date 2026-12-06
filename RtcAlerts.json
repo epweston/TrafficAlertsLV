@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64774,
-    "Timestamp": "2026-12-04 17:55",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right lanes blocked.",
-    "Notes": "5:55 PM, Dec 04 2026 Crash on SB I-11\u00A0before Jones Blvd. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884102/attachment_0.png",
-    "Latitude": 36.173306500000002,
-    "Longitude": -115.2242504
-  },
-  {
-    "UniqueId": 64775,
-    "Timestamp": "2026-12-04 17:56",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "after",
-    "CrossStreet": "Sands Ave",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "5:56 PM, Dec 04 2026 Crash on SB Paradise Rd\u00A0after Sands Ave. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884104/attachment_0.png",
-    "Latitude": 36.121315799999998,
-    "Longitude": -115.155061
-  },
-  {
-    "UniqueId": 64776,
-    "Timestamp": "2026-12-04 17:59",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Warm Springs Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:59 PM, Dec 04 2026 Stalled vehicle on SB 215 Southern Beltway\u00A0before Warm Springs Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/04/file_attachments/3884106/attachment_0.png",
-    "Latitude": 36.057356226354429,
-    "Longitude": -115.14068558631651
-  },
-  {
     "UniqueId": 64777,
     "Timestamp": "2026-12-04 18:00",
     "IncidentType": "Stalled vehicle",
@@ -950,5 +908,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884374/attachment_0.png",
     "Latitude": 36.167848542478005,
     "Longitude": -115.11594772338869
+  },
+  {
+    "UniqueId": 64842,
+    "Timestamp": "2026-12-05 17:58",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Harmon Ave",
+    "Relationship": "at",
+    "CrossStreet": "University Center Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:58 PM, Dec 05 2026 Crash on EB Harmon Ave\u00A0at University Center Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884359/attachment_0.png",
+    "Latitude": 36.108017699999998,
+    "Longitude": -115.1504278
   }
 ]
