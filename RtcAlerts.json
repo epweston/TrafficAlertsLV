@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64835,
-    "Timestamp": "2026-12-05 17:20",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:20 PM, Dec 05 2026 Crash on WB Cheyenne Ave\u00A0at I-11. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884347/attachment_0.png",
-    "Latitude": 36.228234499999999,
-    "Longitude": -115.3060631
-  },
-  {
-    "UniqueId": 64836,
-    "Timestamp": "2026-12-05 17:22",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Krueger Dr",
-    "Relationship": "at",
-    "CrossStreet": "Koval Lane",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:22 PM, Dec 05 2026 Crash on EB Krueger Dr\u00A0at Koval Lane. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884349/attachment_0.png",
-    "Latitude": 36.120102799999998,
-    "Longitude": -115.1641753
-  },
-  {
-    "UniqueId": 64837,
-    "Timestamp": "2026-12-05 17:24",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Ft Apache Rd",
-    "Relationship": "at",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:24 PM, Dec 05 2026 Crash on SB Ft Apache Rd\u00A0at Blue Diamond Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884352/attachment_0.png",
-    "Latitude": 36.020538700000003,
-    "Longitude": -115.29798
-  },
-  {
     "UniqueId": 64838,
     "Timestamp": "2026-12-05 17:29",
     "IncidentType": "Crash",
@@ -1118,5 +1076,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884687/attachment_0.png",
     "Latitude": 36.115066053957577,
     "Longitude": -115.30244890820951
+  },
+  {
+    "UniqueId": 64916,
+    "Timestamp": "2026-12-06 17:19",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Mile 4",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:19 PM, Dec 06 2026 Crash on SB I-15\u00A0at Mile 4. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884695/attachment_0.png",
+    "Latitude": null,
+    "Longitude": null
+  },
+  {
+    "UniqueId": 64917,
+    "Timestamp": "2026-12-06 17:20",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:20 PM, Dec 06 2026 Stalled vehicle on SB I-11\u00A0after Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884696/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
   }
 ]
