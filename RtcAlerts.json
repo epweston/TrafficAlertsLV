@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64887,
-    "Timestamp": "2026-12-06 08:45",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15 Cd",
-    "Relationship": "over",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:45 AM, Dec 06 2026 Crash on SB I-15 CD over Charleston Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884494/attachment_0.png",
-    "Latitude": 36.159090499999998,
-    "Longitude": -115.2607228
-  },
-  {
     "UniqueId": 64888,
     "Timestamp": "2026-12-06 09:01",
     "IncidentType": "Stalled vehicle",
@@ -1034,5 +1020,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885275/attachment_0.png",
     "Latitude": 41.127296600000001,
     "Longitude": -112.0255346
+  },
+  {
+    "UniqueId": 64962,
+    "Timestamp": "2026-12-07 08:51",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Washington Ave",
+    "Impact": "Left shoulder blocked.",
+    "Notes": "8:51 AM, Dec 07 2026 Stalled vehicle on SB I-15\u00A0after Washington Ave. Left shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885315/attachment_0.jpg",
+    "Latitude": 36.18108189032673,
+    "Longitude": -115.14517307281496
   }
 ]
