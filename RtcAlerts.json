@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64905,
-    "Timestamp": "2026-12-06 13:29",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Saint Rose Pkwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:29 PM, Dec 06 2026 Stalled vehicle on NB I-15\u00A0before Saint Rose Pkwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884648/attachment_0.png",
-    "Latitude": 35.962029259465844,
-    "Longitude": -115.18155555355972
-  },
-  {
-    "UniqueId": 64907,
-    "Timestamp": "2026-12-06 13:33",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:33 PM, Dec 06 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884661/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 64908,
     "Timestamp": "2026-12-06 13:56",
     "IncidentType": "Stalled vehicle",
@@ -1216,5 +1188,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885958/attachment_0.jpg",
     "Latitude": 36.173965099999997,
     "Longitude": -115.2871483
+  },
+  {
+    "UniqueId": 64993,
+    "Timestamp": "2026-12-07 13:29",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Rainbow Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "1:29 PM, Dec 07 2026 Crash on NB Rainbow Blvd\u00A0after Spring Mountain Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885972/attachment_0.png",
+    "Latitude": 36.125772300000001,
+    "Longitude": -115.2428882
+  },
+  {
+    "UniqueId": 64994,
+    "Timestamp": "2026-12-07 13:32",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Rainbow Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Smoke Ranch Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "1:32 PM, Dec 07 2026 Crash on SB Rainbow Blvd\u00A0after Smoke Ranch Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885969/attachment_0.png",
+    "Latitude": 36.2033214,
+    "Longitude": -115.24223550000001
   }
 ]
