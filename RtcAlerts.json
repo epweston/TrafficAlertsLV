@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64911,
-    "Timestamp": "2026-12-06 15:08",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Blue Diamond Rd",
-    "Relationship": "before",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "3 Left lanes blocked. Expect Delays",
-    "Notes": "3:08 PM, Dec 06 2026 Crash on EB Blue Diamond Rd\u00A0before Rainbow Blvd. 3 Left lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884666/attachment_0.png",
-    "Latitude": 36.022412007316184,
-    "Longitude": -115.24351356526064
-  },
-  {
     "UniqueId": 64912,
     "Timestamp": "2026-12-06 15:34",
     "IncidentType": "Crash",
@@ -1230,5 +1216,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886100/attachment_0.jpg",
     "Latitude": 36.262981400000001,
     "Longitude": -115.2697338
+  },
+  {
+    "UniqueId": 65000,
+    "Timestamp": "2026-12-07 15:08",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Green Valley Pkwy",
+    "Impact": "Left lane blocked.",
+    "Notes": "3:08 PM, Dec 07 2026 Crash on EB 215 Southern Beltway\u00A0at Green Valley Pkwy. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886112/attachment_0.jpg",
+    "Latitude": 36.024537892813889,
+    "Longitude": -115.08493065834047
   }
 ]
