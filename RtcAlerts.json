@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64841,
-    "Timestamp": "2026-12-05 17:48",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:48 PM, Dec 05 2026 Crash on NB I-11\u00A0before Eastern Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884374/attachment_0.png",
-    "Latitude": 36.167848542478005,
-    "Longitude": -115.11594772338869
-  },
-  {
     "UniqueId": 64842,
     "Timestamp": "2026-12-05 17:58",
     "IncidentType": "Crash",
@@ -1118,5 +1104,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884703/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 64922,
+    "Timestamp": "2026-12-06 17:48",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "before",
+    "CrossStreet": "Arroyo Grande Blvd",
+    "Impact": "All lanes are blocked.",
+    "Notes": "5:48 PM, Dec 06 2026 Crash on EB Sunset Rd\u00A0before Arroyo Grande Blvd. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884711/attachment_0.jpg",
+    "Latitude": 36.06369230838731,
+    "Longitude": -115.05865035448754
   }
 ]
