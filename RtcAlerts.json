@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64881,
-    "Timestamp": "2026-12-06 06:57",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "St Rose Pkwy",
-    "Impact": "Left lane blocked.",
-    "Notes": "6:57 AM, Dec 06 2026 Crash on NB I-15\u00A0before St Rose Pkwy. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884461/attachment_0.png",
-    "Latitude": 35.962029259465844,
-    "Longitude": -115.18155555355972
-  },
-  {
     "UniqueId": 64882,
     "Timestamp": "2026-12-06 07:12",
     "IncidentType": "Stalled vehicle",
@@ -908,5 +894,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885091/attachment_0.jpg",
     "Latitude": 36.063514658779816,
     "Longitude": -115.1723385276652
+  },
+  {
+    "UniqueId": 64947,
+    "Timestamp": "2026-12-07 06:56",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "over",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "HOV lane blocked.",
+    "Notes": "6:56 AM, Dec 07 2026 Crash on SB I-11\u00A0over Rancho Dr. HOV lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885083/attachment_0.png",
+    "Latitude": 36.17515833813831,
+    "Longitude": -115.17439842224121
   }
 ]
