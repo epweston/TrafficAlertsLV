@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64850,
-    "Timestamp": "2026-12-05 21:41",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Left lane blocked 2 Right lanes blocked.",
-    "Notes": "9:41 PM, Dec 05 2026 Crash on WB Charleston Blvd\u00A0at 215 Western Beltway. Left lane blocked 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884368/attachment_0.png",
-    "Latitude": 36.159048129218675,
-    "Longitude": -115.160685082124
-  },
-  {
-    "UniqueId": 64851,
-    "Timestamp": "2026-12-05 21:59",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:59 PM, Dec 05 2026 Crash on NB I-15\u00A0after Lake Mead Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884386/attachment_0.png",
-    "Latitude": 36.195823874771833,
-    "Longitude": -115.13858020305635
-  },
-  {
-    "UniqueId": 64852,
-    "Timestamp": "2026-12-05 22:02",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Elkhorn Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:02 PM, Dec 05 2026 Crash on NB I-11\u00A0at Elkhorn Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884370/attachment_0.png",
-    "Latitude": 36.291693742081051,
-    "Longitude": -115.2797598374233
-  },
-  {
     "UniqueId": 64853,
     "Timestamp": "2026-12-05 23:03",
     "IncidentType": "Crash",
@@ -1146,5 +1104,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884732/attachment_0.png",
     "Latitude": 36.126198294845885,
     "Longitude": -115.1806533378587
+  },
+  {
+    "UniqueId": 64933,
+    "Timestamp": "2026-12-06 22:53",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Pebble Rd",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "All lanes are blocked.",
+    "Notes": "10:53 PM, Dec 06 2026 Crash on EB Pebble Rd\u00A0at Las Vegas Blvd. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884760/attachment_0.jpg",
+    "Latitude": 36.028411800000001,
+    "Longitude": -115.17227610000001
+  },
+  {
+    "UniqueId": 64934,
+    "Timestamp": "2026-12-06 22:55",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Agate Ave",
+    "Impact": "All lanes are blocked.",
+    "Notes": "10:55 PM, Dec 06 2026 Crash on NB Las Vegas Blvd\u00A0at Agate Ave. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884762/attachment_0.jpg",
+    "Latitude": 36.024692399999999,
+    "Longitude": -115.1724643
   }
 ]
