@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64879,
-    "Timestamp": "2026-12-06 04:40",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Fort Apache Rd",
-    "Relationship": "at",
-    "CrossStreet": "Desert Inn Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "4:40 AM, Dec 06 2026 Crash on SB Fort Apache Rd\u00A0at Desert Inn Rd. Left lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.129783199999999,
-    "Longitude": -115.29714060000001
-  },
-  {
     "UniqueId": 64880,
     "Timestamp": "2026-12-06 05:15",
     "IncidentType": "Crash",
@@ -824,5 +810,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3884857/attachment_0.png",
     "Latitude": 36.18108189032673,
     "Longitude": -115.14517307281496
+  },
+  {
+    "UniqueId": 64939,
+    "Timestamp": "2026-12-07 04:44",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:44 AM, Dec 07 2026 Stalled vehicle on SB I-15\u00A0at Las Vegas Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3884878/attachment_0.png",
+    "Latitude": 36.173668758672179,
+    "Longitude": -115.13793117559058
   }
 ]
