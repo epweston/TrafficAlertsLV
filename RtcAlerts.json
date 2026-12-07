@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64889,
-    "Timestamp": "2026-12-06 09:28",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:28 AM, Dec 06 2026 Stalled vehicle on SB I-11\u00A0after Eastern Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884489/attachment_0.jpg",
-    "Latitude": 36.167848542478005,
-    "Longitude": -115.11594772338869
-  },
-  {
-    "UniqueId": 64890,
-    "Timestamp": "2026-12-06 09:31",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Mile 76",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:31 AM, Dec 06 2026 Stalled vehicle on NB I-15\u00A0after Mile 76. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884511/attachment_0.jpg",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
-    "UniqueId": 64891,
-    "Timestamp": "2026-12-06 09:40",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "I-15",
-    "Impact": "Right lanes blocked.",
-    "Notes": "9:40 AM, Dec 06 2026 Crash on WB 215 Southern Beltway\u00A0before I-15. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884498/attachment_0.jpg",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 64892,
     "Timestamp": "2026-12-06 10:07",
     "IncidentType": "Stalled vehicle",
@@ -1076,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885356/attachment_0.png",
     "Latitude": 36.158978791794347,
     "Longitude": -115.33726757257516
+  },
+  {
+    "UniqueId": 64967,
+    "Timestamp": "2026-12-07 09:42",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Roy Horn Way",
+    "Relationship": "to",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Right turn lane blocked.",
+    "Notes": "9:42 AM, Dec 07 2026 Crash on EB Roy Horn Way\u00A0to Rainbow Blvd. Right turn lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885415/attachment_0.png",
+    "Latitude": 36.0654945,
+    "Longitude": -115.242318
   }
 ]
