@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64902,
-    "Timestamp": "2026-12-06 12:39",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:39 PM, Dec 06 2026 Stalled vehicle on SB I-15 \u00A0after Sahara Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884644/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 64903,
     "Timestamp": "2026-12-06 13:03",
     "IncidentType": "Crash",
@@ -1188,5 +1174,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885830/attachment_0.jpg",
     "Latitude": 36.04604550983511,
     "Longitude": -115.02263862305127
+  },
+  {
+    "UniqueId": 64988,
+    "Timestamp": "2026-12-07 12:43",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Desert Inn Rd",
+    "Relationship": "before",
+    "CrossStreet": "University Ctr Dr",
+    "Impact": "Center lanes blocked.",
+    "Notes": "12:43 PM, Dec 07 2026 Crash on WB Desert Inn Rd\u00A0before University Ctr Dr. Center lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885841/attachment_0.png",
+    "Latitude": 36.129843100000002,
+    "Longitude": -115.14594150000001
   }
 ]
