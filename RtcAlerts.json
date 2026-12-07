@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64900,
-    "Timestamp": "2026-12-06 12:04",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Sunset Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:04 PM, Dec 06 2026 Stalled vehicle on SB I-11\u00A0after Sunset Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884640/attachment_0.png",
-    "Latitude": 36.063788769857624,
-    "Longitude": -115.03192757450051
-  },
-  {
-    "UniqueId": 64901,
-    "Timestamp": "2026-12-06 12:04",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "2 Right lanes blocked. Expect Delays",
-    "Notes": "12:04 PM, Dec 06 2026 Crash on SB Jones Blvd\u00A0at I-11. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884642/attachment_0.png",
-    "Latitude": 36.174089876760839,
-    "Longitude": -115.22410077507317
-  },
-  {
     "UniqueId": 64902,
     "Timestamp": "2026-12-06 12:39",
     "IncidentType": "Stalled vehicle",
@@ -1104,5 +1076,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885714/attachment_0.png",
     "Latitude": 36.129573800000003,
     "Longitude": -115.0654213
+  },
+  {
+    "UniqueId": 64980,
+    "Timestamp": "2026-12-07 11:59",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Desert Inn Rd",
+    "Relationship": "at",
+    "CrossStreet": "Nellis Blvd",
+    "Impact": "All lanes are blocked. Expect Delays Use other routes",
+    "Notes": "11:59 AM, Dec 07 2026 Crash on EB Desert Inn Rd\u00A0at Nellis Blvd. All lanes are blocked. Expect Delays Use other routes",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885733/attachment_0.png",
+    "Latitude": 36.129573800000003,
+    "Longitude": -115.0654213
+  },
+  {
+    "UniqueId": 64981,
+    "Timestamp": "2026-12-07 12:03",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Left lane blocked Expect Delays",
+    "Notes": "12:03 PM, Dec 07 2026 Crash on NB Nellis Blvd\u00A0at Cheyenne Ave. Left lane blocked Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885740/attachment_0.jpg",
+    "Latitude": 36.218383299999999,
+    "Longitude": -115.06225929999999
   }
 ]
