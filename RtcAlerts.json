@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64833,
-    "Timestamp": "2026-12-05 16:56",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Windmill Ln",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:56 PM, Dec 05 2026 Crash on NB Rainbow Blvd\u00A0at Windmill Ln. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884344/attachment_0.png",
-    "Latitude": 36.041321500000002,
-    "Longitude": -115.2433135
-  },
-  {
-    "UniqueId": 64834,
-    "Timestamp": "2026-12-05 17:00",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "at",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "5:00 PM, Dec 05 2026 Crash on SB Buffalo Dr\u00A0at Blue Diamond Rd. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/05/file_attachments/3884345/attachment_0.png",
-    "Latitude": 36.020207000000013,
-    "Longitude": -115.2610983
-  },
-  {
     "UniqueId": 64835,
     "Timestamp": "2026-12-05 17:20",
     "IncidentType": "Crash",
@@ -1132,5 +1104,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884692/attachment_0.jpg",
     "Latitude": 36.158894099999998,
     "Longitude": -115.1250332
+  },
+  {
+    "UniqueId": 64915,
+    "Timestamp": "2026-12-06 17:04",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:04 PM, Dec 06 2026 Stalled vehicle on NB 215 Western Beltway\u00A0after Flamingo Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884687/attachment_0.png",
+    "Latitude": 36.115066053957577,
+    "Longitude": -115.30244890820951
   }
 ]
