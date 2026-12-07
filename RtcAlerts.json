@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64904,
-    "Timestamp": "2026-12-06 13:11",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Boulder Hwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:11 PM, Dec 06 2026 Stalled vehicle on SB I-11\u00A0before Boulder Hwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884658/attachment_0.png",
-    "Latitude": 36.135899162360708,
-    "Longitude": -115.09041309356691
-  },
-  {
     "UniqueId": 64905,
     "Timestamp": "2026-12-06 13:29",
     "IncidentType": "Stalled vehicle",
@@ -1216,5 +1202,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885933/attachment_0.jpg",
     "Latitude": 36.062835170418339,
     "Longitude": -115.14972675273315
+  },
+  {
+    "UniqueId": 64992,
+    "Timestamp": "2026-12-07 13:24",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Rampart Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Canyon Run Dr",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "1:24 PM, Dec 07 2026 Crash on SB Rampart Blvd\u00A0at Canyon Run Dr. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885958/attachment_0.jpg",
+    "Latitude": 36.173965099999997,
+    "Longitude": -115.2871483
   }
 ]
