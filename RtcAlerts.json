@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64880,
-    "Timestamp": "2026-12-06 05:15",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "University Center Dr",
-    "Relationship": "before",
-    "CrossStreet": "University Center Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:15 AM, Dec 06 2026 Crash on NB University Center Dr\u00A0before University Center Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884430/attachment_0.png",
-    "Latitude": 36.103318600000001,
-    "Longitude": -115.1483961
-  },
-  {
     "UniqueId": 64881,
     "Timestamp": "2026-12-06 06:57",
     "IncidentType": "Crash",
@@ -824,5 +810,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3884878/attachment_0.png",
     "Latitude": 36.173668758672179,
     "Longitude": -115.13793117559058
+  },
+  {
+    "UniqueId": 64940,
+    "Timestamp": "2026-12-07 05:36",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15 Collector Distributor",
+    "Relationship": "after",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:36 AM, Dec 07 2026 Stalled vehicle on NB I-15 Collector Distributor\u00A0after 215 Southern Beltway. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3884954/attachment_0.png",
+    "Latitude": 41.127296600000001,
+    "Longitude": -112.0255346
   }
 ]
