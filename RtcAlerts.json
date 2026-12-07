@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64883,
-    "Timestamp": "2026-12-06 07:24",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Pioneer Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:24 AM, Dec 06 2026 Stalled vehicle on SB I-15\u00A0at Pioneer Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884476/attachment_0.png",
-    "Latitude": 36.033755200000002,
-    "Longitude": -114.96794370000001
-  },
-  {
     "UniqueId": 64884,
     "Timestamp": "2026-12-06 07:59",
     "IncidentType": "Stalled vehicle",
@@ -936,5 +922,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885138/attachment_0.jpg",
     "Latitude": 36.033625694401444,
     "Longitude": -115.0147810107534
+  },
+  {
+    "UniqueId": 64951,
+    "Timestamp": "2026-12-07 07:33",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Paradise Rd",
+    "Relationship": "after",
+    "CrossStreet": "Karen Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:33 AM, Dec 07 2026 Crash on NB Paradise Rd\u00A0after Karen Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885149/attachment_0.jpg",
+    "Latitude": 36.1401976,
+    "Longitude": -115.15489270000001
+  },
+  {
+    "UniqueId": 64952,
+    "Timestamp": "2026-12-07 07:37",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "Right lanes blocked.",
+    "Notes": "7:37 AM, Dec 07 2026 Crash on WB Charleston Blvd\u00A0after Rancho Dr. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885191/attachment_0.jpg",
+    "Latitude": 36.158829400000002,
+    "Longitude": -115.1728904
   }
 ]
