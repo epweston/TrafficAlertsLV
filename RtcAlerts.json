@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64918,
-    "Timestamp": "2026-12-06 17:25",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:25 PM, Dec 06 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Decatur Blvd off ramp. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884698/attachment_0.png",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
-    "UniqueId": 64919,
-    "Timestamp": "2026-12-06 17:26",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "5:26 PM, Dec 06 2026 Crash on SB Rainbow Blvd\u00A0before Blue Diamond Rd. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884700/attachment_0.png",
-    "Latitude": 36.022550799999998,
-    "Longitude": -115.2434145
-  },
-  {
-    "UniqueId": 64920,
-    "Timestamp": "2026-12-06 17:26",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:26 PM, Dec 06 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884690/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 64921,
     "Timestamp": "2026-12-06 17:38",
     "IncidentType": "Crash",
@@ -1272,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886211/attachment_0.jpg",
     "Latitude": 36.023789000000001,
     "Longitude": -115.0622602
+  },
+  {
+    "UniqueId": 65011,
+    "Timestamp": "2026-12-07 17:31",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Tropical Pkwy",
+    "Relationship": "after",
+    "CrossStreet": "I-15",
+    "Impact": "Left lane blocked. Expect Delays",
+    "Notes": "5:31 PM, Dec 07 2026 Crash on NB Tropical Pkwy\u00A0after I-15. Left lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886206/attachment_0.png",
+    "Latitude": 36.271334600290096,
+    "Longitude": -115.05659580230714
   }
 ]
