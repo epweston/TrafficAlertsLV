@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64925,
-    "Timestamp": "2026-12-06 18:19",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Bonanza Rd",
-    "Impact": "2 Right lanes blocked. Expect Delays",
-    "Notes": "6:19 PM, Dec 06 2026 Crash on SB Nellis Blvd\u00A0after Bonanza Rd. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884716/attachment_0.png",
-    "Latitude": 36.173988299999998,
-    "Longitude": -115.0622757
-  },
-  {
     "UniqueId": 64926,
     "Timestamp": "2026-12-06 18:21",
     "IncidentType": "UPDATE: Crash",
@@ -1202,5 +1188,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886234/attachment_0.png",
     "Latitude": 36.100677398719725,
     "Longitude": -115.1805353164673
+  },
+  {
+    "UniqueId": 65013,
+    "Timestamp": "2026-12-07 18:15",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:15 PM, Dec 07 2026 Stalled vehicle on NB I-15\u00A0after Lake Mead Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886236/attachment_0.png",
+    "Latitude": 36.195823874771833,
+    "Longitude": -115.13858020305635
+  },
+  {
+    "UniqueId": 65014,
+    "Timestamp": "2026-12-07 18:17",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Nb I-15",
+    "Impact": "Right lanes blocked.",
+    "Notes": "6:17 PM, Dec 07 2026 Crash on SB I-11\u00A0at NB I-15 ramp. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886221/attachment_0.jpg",
+    "Latitude": 36.162990899999997,
+    "Longitude": -115.1604596
   }
 ]
