@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64955,
-    "Timestamp": "2026-12-07 07:53",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "before",
-    "CrossStreet": "Durnago Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:53 AM, Dec 07 2026 Stalled vehicle on WB Summerlin Pkwy\u00A0before Durnago Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885182/attachment_0.jpg",
-    "Latitude": 36.178497,
-    "Longitude": -115.2783268
-  },
-  {
     "UniqueId": 64956,
     "Timestamp": "2026-12-07 08:11",
     "IncidentType": "Stalled vehicle",
@@ -1342,5 +1328,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886629/attachment_0.png",
     "Latitude": 36.043451719876728,
     "Longitude": -115.18080353736879
+  },
+  {
+    "UniqueId": 65054,
+    "Timestamp": "2026-12-08 07:53",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Flamingo Rd",
+    "Relationship": "after",
+    "CrossStreet": "Channel 10 Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:53 AM, Dec 08 2026 Crash on EB Flamingo Rd\u00A0after Channel 10 Dr (before Eastern Ave). Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886636/attachment_0.png",
+    "Latitude": 36.114591099999998,
+    "Longitude": -115.1215531
   }
 ]
