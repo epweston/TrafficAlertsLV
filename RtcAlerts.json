@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65001,
-    "Timestamp": "2026-12-07 15:17",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Lamb Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Center lanes blocked.",
-    "Notes": "3:17 PM, Dec 07 2026 Crash on NB Lamb Blvd\u00A0after Charleston Blvd. Center lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886125/attachment_0.png",
-    "Latitude": 36.158866499999988,
-    "Longitude": -115.08010710000001
-  },
-  {
     "UniqueId": 65002,
     "Timestamp": "2026-12-07 15:29",
     "IncidentType": "Crash",
@@ -1412,5 +1398,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888212/attachment_0.png",
     "Latitude": 36.10072919730861,
     "Longitude": -115.18071603717371
+  },
+  {
+    "UniqueId": 65105,
+    "Timestamp": "2026-12-08 15:13",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "to",
+    "CrossStreet": "Valley View Blvd",
+    "Impact": "",
+    "Notes": "3:13 PM, Dec 08 2026 Stalled vehicle on NB I-11 offramp to Valley View Blvd on right shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888214/attachment_0.png",
+    "Latitude": 36.176171251817379,
+    "Longitude": -115.19257306423404
   }
 ]
