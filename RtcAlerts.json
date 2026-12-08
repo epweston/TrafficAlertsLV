@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64982,
-    "Timestamp": "2026-12-07 12:07",
-    "IncidentType": "Correction: Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "Nellis Blvd",
-    "Impact": "Left lane blocked. Expect Delays",
-    "Notes": "12:07 PM, Dec 07 2026 Correction: Crash on EB Cheyenne Ave\u00A0at Nellis Blvd. Left lane blocked. Expect Delays",
-    "ImagePath": "",
-    "Latitude": 36.218293025093082,
-    "Longitude": -115.06223920636269
-  },
-  {
-    "UniqueId": 64983,
-    "Timestamp": "2026-12-07 12:09",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:09 PM, Dec 07 2026 Stalled vehicle on SB I-15\u00A0after Lake Mead Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885727/attachment_0.png",
-    "Latitude": 36.195823874771833,
-    "Longitude": -115.13858020305635
-  },
-  {
     "UniqueId": 64984,
     "Timestamp": "2026-12-07 12:12",
     "IncidentType": "Crash",
@@ -1356,5 +1328,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3887422/attachment_0.png",
     "Latitude": 36.174201411171254,
     "Longitude": -115.1549688891995
+  },
+  {
+    "UniqueId": 65082,
+    "Timestamp": "2026-12-08 12:03",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Washington Ave",
+    "Relationship": "at",
+    "CrossStreet": "Michael Way",
+    "Impact": "Right lanes blocked.",
+    "Notes": "12:03 PM, Dec 08 2026 Crash on WB Washington Ave\u00A0at Michael Way. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3887468/attachment_0.png",
+    "Latitude": 36.180966699999999,
+    "Longitude": -115.2150599
+  },
+  {
+    "UniqueId": 65083,
+    "Timestamp": "2026-12-08 12:05",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Rainbow Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Warm Springs Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:05 PM, Dec 08 2026 Crash on SB Rainbow Blvd\u00A0at Warm Springs Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3887484/attachment_0.png",
+    "Latitude": 36.0558555,
+    "Longitude": -115.24294310000001
+  },
+  {
+    "UniqueId": 65084,
+    "Timestamp": "2026-12-08 12:07",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:07 PM, Dec 08 2026 Stalled vehicle on NB 215 Western Beltway\u00A0after Charleston Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3887470/attachment_0.png",
+    "Latitude": 36.158978791794347,
+    "Longitude": -115.33726757257516
   }
 ]
