@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64956,
-    "Timestamp": "2026-12-07 08:11",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Hualapai Way",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "8:11 AM, Dec 07 2026 Stalled vehicle on SB 215 Western Beltway\u00A0after Hualapai Way. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885220/attachment_0.png",
-    "Latitude": 36.262568600000002,
-    "Longitude": -115.3149602
-  },
-  {
     "UniqueId": 64957,
     "Timestamp": "2026-12-07 08:17",
     "IncidentType": "Crash",
@@ -1370,5 +1356,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886641/attachment_0.png",
     "Latitude": 36.166804848968461,
     "Longitude": -115.28802752494813
+  },
+  {
+    "UniqueId": 65057,
+    "Timestamp": "2026-12-08 08:07",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Left shoulder",
+    "Notes": "8:07 AM, Dec 08 2026 Crash on NB I-11\u00A0at Las Vegas Blvd . Left shoulder",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886665/attachment_0.png",
+    "Latitude": 36.173755550244252,
+    "Longitude": -115.13794856955228
   }
 ]
