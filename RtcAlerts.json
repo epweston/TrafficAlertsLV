@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64970,
-    "Timestamp": "2026-12-07 10:31",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Mile 21",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:31 AM, Dec 07 2026 Stalled vehicle on SB I-15\u00A0before Mile 21. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885553/attachment_0.jpg",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 64971,
     "Timestamp": "2026-12-07 10:40",
     "IncidentType": "Crash",
@@ -1440,5 +1426,19 @@
     "ImagePath": "",
     "Latitude": 36.092535499999997,
     "Longitude": -115.2333527
+  },
+  {
+    "UniqueId": 65076,
+    "Timestamp": "2026-12-08 10:29",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "Left lane blocked. Expect Delays",
+    "Notes": "10:29 AM, Dec 08 2026 Crash on NB I-11\u00A0at I-15. Left lane blocked. Expect Delays",
+    "ImagePath": "",
+    "Latitude": 36.174201411171254,
+    "Longitude": -115.1549688891995
   }
 ]
