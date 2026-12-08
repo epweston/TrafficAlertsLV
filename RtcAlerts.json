@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64914,
-    "Timestamp": "2026-12-06 16:34",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Bruce St",
-    "Impact": "",
-    "Notes": "4:34 PM, Dec 06 2026 Crash on WB Charleston Blvd\u00A0at Bruce St. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884692/attachment_0.jpg",
-    "Latitude": 36.158894099999998,
-    "Longitude": -115.1250332
-  },
-  {
     "UniqueId": 64915,
     "Timestamp": "2026-12-06 17:04",
     "IncidentType": "Stalled vehicle",
@@ -1286,5 +1272,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886173/attachment_0.jpg",
     "Latitude": 36.177830221918377,
     "Longitude": -115.27826429671812
+  },
+  {
+    "UniqueId": 65008,
+    "Timestamp": "2026-12-07 16:55",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Jones Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right lanes blocked. Expect Delays",
+    "Notes": "4:55 PM, Dec 07 2026 Crash on NB Jones Blvd\u00A0after Tropicana Ave. Right lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886185/attachment_0.png",
+    "Latitude": 36.099959300000002,
+    "Longitude": -115.22498229999999
   }
 ]
