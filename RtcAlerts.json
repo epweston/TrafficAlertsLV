@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64952,
-    "Timestamp": "2026-12-07 07:37",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Rancho Dr",
-    "Impact": "Right lanes blocked.",
-    "Notes": "7:37 AM, Dec 07 2026 Crash on WB Charleston Blvd\u00A0after Rancho Dr. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885191/attachment_0.jpg",
-    "Latitude": 36.158829400000002,
-    "Longitude": -115.1728904
-  },
-  {
     "UniqueId": 64953,
     "Timestamp": "2026-12-07 07:45",
     "IncidentType": "Crash",
@@ -1342,5 +1328,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886595/attachment_0.png",
     "Latitude": 36.15899619479174,
     "Longitude": -115.16101956367494
+  },
+  {
+    "UniqueId": 65050,
+    "Timestamp": "2026-12-08 07:36",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:36 AM, Dec 08 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0before Eastern Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886613/attachment_0.png",
+    "Latitude": 36.167891848962327,
+    "Longitude": -115.11588871479036
   }
 ]
