@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64927,
-    "Timestamp": "2026-12-06 19:11",
-    "IncidentType": "UPDATE: Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Starr Ave",
-    "Relationship": "at",
-    "CrossStreet": "Haven St All Lanes Are Now Open",
-    "Impact": "",
-    "Notes": "7:11 PM, Dec 06 2026 UPDATE: Crash on EB Starr Ave\u00A0at Haven St. All lanes are now open.",
-    "ImagePath": "",
-    "Latitude": 35.984802500000001,
-    "Longitude": -115.1682113
-  },
-  {
-    "UniqueId": 64928,
-    "Timestamp": "2026-12-06 19:14",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:14 PM, Dec 06 2026 Crash on EB 215 Southern Beltway\u00A0at Eastern Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884720/attachment_0.jpg",
-    "Latitude": 36.167891848962327,
-    "Longitude": -115.11588871479036
-  },
-  {
-    "UniqueId": 64929,
-    "Timestamp": "2026-12-06 19:26",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Left lane blocked.",
-    "Notes": "7:26 PM, Dec 06 2026 Crash on WB Flamingo Rd\u00A0at I-15. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884724/attachment_0.png",
-    "Latitude": 36.114442114154052,
-    "Longitude": -115.18066236782498
-  },
-  {
     "UniqueId": 64930,
     "Timestamp": "2026-12-06 20:04",
     "IncidentType": "Crash",
@@ -1272,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886244/attachment_0.jpg",
     "Latitude": 36.1701914,
     "Longitude": -115.1926759
+  },
+  {
+    "UniqueId": 65020,
+    "Timestamp": "2026-12-07 19:48",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "SB Nellis is closed before of Lake Mead Blvd.",
+    "Notes": "7:48 PM, Dec 07 2026 Crash on SB Nellis Blvd\u00A0at Lake Mead Blvd. SB Nellis is closed before of Lake Mead Blvd.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886228/attachment_0.jpg",
+    "Latitude": 36.196209164023024,
+    "Longitude": -115.06218552589418
   }
 ]
