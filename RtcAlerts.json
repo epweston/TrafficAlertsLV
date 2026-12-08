@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64967,
-    "Timestamp": "2026-12-07 09:42",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Roy Horn Way",
-    "Relationship": "to",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Right turn lane blocked.",
-    "Notes": "9:42 AM, Dec 07 2026 Crash on EB Roy Horn Way\u00A0to Rainbow Blvd. Right turn lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885415/attachment_0.png",
-    "Latitude": 36.0654945,
-    "Longitude": -115.242318
-  },
-  {
     "UniqueId": 64968,
     "Timestamp": "2026-12-07 09:47",
     "IncidentType": "Police activity",
@@ -1398,5 +1384,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886824/attachment_0.jpg",
     "Latitude": 36.070990500000001,
     "Longitude": -115.22424030000001
+  },
+  {
+    "UniqueId": 65070,
+    "Timestamp": "2026-12-08 09:41",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Center lane blocked.",
+    "Notes": "9:41 AM, Dec 08 2026 Stalled vehicle on NB I-11\u00A0before Eastern Ave. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886839/attachment_0.jpg",
+    "Latitude": 36.167848542478005,
+    "Longitude": -115.11594772338869
+  },
+  {
+    "UniqueId": 65071,
+    "Timestamp": "2026-12-08 09:44",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Hacienda Ave",
+    "Relationship": "at",
+    "CrossStreet": "Great Pine Dr",
+    "Impact": "All lanes are blocked. Expect Delays Use other routes",
+    "Notes": "9:44 AM, Dec 08 2026 Crash on EB Hacienda Ave\u00A0at Great Pine Dr. All lanes are blocked. Expect Delays Use other routes",
+    "ImagePath": "",
+    "Latitude": 36.092535499999997,
+    "Longitude": -115.2333527
   }
 ]
