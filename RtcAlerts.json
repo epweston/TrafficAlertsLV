@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 64975,
-    "Timestamp": "2026-12-07 11:25",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "I-11",
-    "Impact": "Gore blocked.",
-    "Notes": "11:25 AM, Dec 07 2026 Stalled vehicle on SB I-15\u00A0after I-11. Gore blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885663/attachment_0.png",
-    "Latitude": 36.17415371469631,
-    "Longitude": -115.15506505966188
-  },
-  {
     "UniqueId": 64976,
     "Timestamp": "2026-12-07 11:38",
     "IncidentType": "Crash",
@@ -1426,5 +1412,19 @@
     "ImagePath": "",
     "Latitude": 36.092535499999997,
     "Longitude": -115.2333527
+  },
+  {
+    "UniqueId": 65080,
+    "Timestamp": "2026-12-08 11:24",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Tenaya Ave",
+    "Relationship": "at",
+    "CrossStreet": "Tropical Pkwy",
+    "Impact": "Right lane blocked.",
+    "Notes": "11:24 AM, Dec 08 2026 Crash on SB Tenaya Ave\u00A0at Tropical Pkwy. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3887224/attachment_0.png",
+    "Latitude": 36.269944500000001,
+    "Longitude": -115.2515859
   }
 ]
