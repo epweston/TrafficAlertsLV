@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64933,
-    "Timestamp": "2026-12-06 22:53",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Pebble Rd",
-    "Relationship": "at",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "All lanes are blocked.",
-    "Notes": "10:53 PM, Dec 06 2026 Crash on EB Pebble Rd\u00A0at Las Vegas Blvd. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884760/attachment_0.jpg",
-    "Latitude": 36.028411800000001,
-    "Longitude": -115.17227610000001
-  },
-  {
-    "UniqueId": 64934,
-    "Timestamp": "2026-12-06 22:55",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Agate Ave",
-    "Impact": "All lanes are blocked.",
-    "Notes": "10:55 PM, Dec 06 2026 Crash on NB Las Vegas Blvd\u00A0at Agate Ave. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884762/attachment_0.jpg",
-    "Latitude": 36.024692399999999,
-    "Longitude": -115.1724643
-  },
-  {
-    "UniqueId": 64935,
-    "Timestamp": "2026-12-06 23:08",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Bonanza Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:08 PM, Dec 06 2026 Crash on NB Eastern Ave\u00A0at Bonanza Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884764/attachment_0.png",
-    "Latitude": 36.174010299999999,
-    "Longitude": -115.1161199
-  },
-  {
-    "UniqueId": 64936,
-    "Timestamp": "2026-12-06 23:29",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Joe W Brown Dr",
-    "Relationship": "at",
-    "CrossStreet": "Karen Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:29 PM, Dec 06 2026 Crash on NB Joe W Brown Dr\u00A0at Karen Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884736/attachment_0.png",
-    "Latitude": 36.1402894,
-    "Longitude": -115.1518124
-  },
-  {
     "UniqueId": 64937,
     "Timestamp": "2026-12-07 02:19",
     "IncidentType": "Crash",
@@ -1258,5 +1202,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886252/attachment_0.png",
     "Latitude": 36.100850795749203,
     "Longitude": -115.17295000315606
+  },
+  {
+    "UniqueId": 65025,
+    "Timestamp": "2026-12-07 23:32",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Warm Springs Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:32 PM, Dec 07 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at Warm Springs Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886255/attachment_0.png",
+    "Latitude": 36.057356226354429,
+    "Longitude": -115.14068558631651
   }
 ]
