@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 64943,
-    "Timestamp": "2026-12-07 06:27",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "before",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Center lane blocked.",
-    "Notes": "6:27 AM, Dec 07 2026 Crash on WB Flamingo Rd\u00A0before Buffalo Dr. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885051/attachment_0.png",
-    "Latitude": 36.114756399999997,
-    "Longitude": -115.2610767
-  },
-  {
-    "UniqueId": 64944,
-    "Timestamp": "2026-12-07 06:29",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "after",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:29 AM, Dec 07 2026 Crash on WB Flamingo Rd\u00A0after Buffalo Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885056/attachment_0.jpg",
-    "Latitude": 36.114756399999997,
-    "Longitude": -115.2610767
-  },
-  {
-    "UniqueId": 64945,
-    "Timestamp": "2026-12-07 06:33",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:33 AM, Dec 07 2026 Stalled vehicle on NB I-15 (CD Rd) \u00A0at Blue Diamond Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885039/attachment_0.jpg",
-    "Latitude": 36.043451719876728,
-    "Longitude": -115.18080353736879
-  },
-  {
-    "UniqueId": 64946,
-    "Timestamp": "2026-12-07 06:40",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:40 AM, Dec 07 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0after Las Vegas Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885091/attachment_0.jpg",
-    "Latitude": 36.063514658779816,
-    "Longitude": -115.1723385276652
-  },
-  {
     "UniqueId": 64947,
     "Timestamp": "2026-12-07 06:56",
     "IncidentType": "Crash",
@@ -1314,5 +1258,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886488/attachment_0.png",
     "Latitude": 36.17415371469631,
     "Longitude": -115.15506505966188
+  },
+  {
+    "UniqueId": 65039,
+    "Timestamp": "2026-12-08 06:42",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Russell Rd",
+    "Relationship": "at",
+    "CrossStreet": "Galleria Dr",
+    "Impact": "2 Right lanes blocked. Expect Delays",
+    "Notes": "6:42 AM, Dec 08 2026 Crash on EB Russell Rd\u00A0at Galleria Dr. 2 Right lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886470/attachment_0.png",
+    "Latitude": 36.084378200000003,
+    "Longitude": -115.0579177
   }
 ]
