@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 64930,
-    "Timestamp": "2026-12-06 20:04",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "before",
-    "CrossStreet": "Valley View Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:04 PM, Dec 06 2026 Crash on WB Sahara Ave\u00A0before Valley View Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884731/attachment_0.jpg",
-    "Latitude": 36.144334299999997,
-    "Longitude": -115.1908894
-  },
-  {
-    "UniqueId": 64931,
-    "Timestamp": "2026-12-06 20:44",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Sloan Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:44 PM, Dec 06 2026 Stalled vehicle on SB I-15\u00A0at Sloan Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884751/attachment_0.png",
-    "Latitude": 35.930534841935703,
-    "Longitude": -115.193088054657
-  },
-  {
-    "UniqueId": 64932,
-    "Timestamp": "2026-12-06 20:54",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Spring Mountain Rd",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:54 PM, Dec 06 2026 Crash on EB Spring Mountain Rd\u00A0at I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/06/file_attachments/3884732/attachment_0.png",
-    "Latitude": 36.126198294845885,
-    "Longitude": -115.1806533378587
-  },
-  {
     "UniqueId": 64933,
     "Timestamp": "2026-12-06 22:53",
     "IncidentType": "Crash",
@@ -1242,6 +1200,20 @@
     "Impact": "SB Nellis is closed before of Lake Mead Blvd.",
     "Notes": "7:48 PM, Dec 07 2026 Crash on SB Nellis Blvd\u00A0at Lake Mead Blvd. SB Nellis is closed before of Lake Mead Blvd.",
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886228/attachment_0.jpg",
+    "Latitude": 36.196209164023024,
+    "Longitude": -115.06218552589418
+  },
+  {
+    "UniqueId": 65021,
+    "Timestamp": "2026-12-07 20:59",
+    "IncidentType": "UPDATE: Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "All lanes are now open.",
+    "Notes": "8:59 PM, Dec 07 2026 UPDATE: Crash on SB Nellis Blvd\u00A0at Lake Mead Blvd. All lanes are now open.",
+    "ImagePath": "",
     "Latitude": 36.196209164023024,
     "Longitude": -115.06218552589418
   }
