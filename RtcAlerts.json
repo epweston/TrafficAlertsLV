@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 64959,
-    "Timestamp": "2026-12-07 08:27",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:27 AM, Dec 07 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0before I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885243/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
-    "UniqueId": 64960,
-    "Timestamp": "2026-12-07 08:33",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "at",
-    "CrossStreet": "O\u0027bannon Dr",
-    "Impact": "Right lanes blocked.",
-    "Notes": "8:33 AM, Dec 07 2026 Crash on SB Decatur Blvd\u00A0at O\u0027Bannon Dr. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3885271/attachment_0.png",
-    "Latitude": 36.148146400000002,
-    "Longitude": -115.20805060000001
-  },
-  {
     "UniqueId": 64961,
     "Timestamp": "2026-12-07 08:35",
     "IncidentType": "Crash",
@@ -1398,5 +1370,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886685/attachment_0.png",
     "Latitude": 36.078835617458502,
     "Longitude": -115.18136633150022
+  },
+  {
+    "UniqueId": 65062,
+    "Timestamp": "2026-12-08 08:30",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "before",
+    "CrossStreet": "215 Western Beltway",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:30 AM, Dec 08 2026 Crash on WB Sunset Rd\u00A0before 215 Western Beltway. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886714/attachment_0.png",
+    "Latitude": 36.070283269266724,
+    "Longitude": -115.28855873027267
   }
 ]
