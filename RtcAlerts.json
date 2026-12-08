@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65006,
-    "Timestamp": "2026-12-07 15:54",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Pebble Rd",
-    "Relationship": "before",
-    "CrossStreet": "Spencer St",
-    "Impact": "",
-    "Notes": "3:54 PM, Dec 07 2026 Crash on WB Pebble Rd\u00A0before Spencer St. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886163/attachment_0.png",
-    "Latitude": 36.027872100000003,
-    "Longitude": -115.1272948
-  },
-  {
     "UniqueId": 65007,
     "Timestamp": "2026-12-07 16:26",
     "IncidentType": "Stalled vehicle",
@@ -1412,5 +1398,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888248/attachment_0.png",
     "Latitude": 36.007212170000003,
     "Longitude": -115.11431157
+  },
+  {
+    "UniqueId": 65109,
+    "Timestamp": "2026-12-08 15:53",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Grand Canyon Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:53 PM, Dec 08 2026 Crash on EB Sahara Ave\u00A0at Grand Canyon Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888238/attachment_0.png",
+    "Latitude": 36.144313599999997,
+    "Longitude": -115.30662770000001
   }
 ]
