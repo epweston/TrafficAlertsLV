@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65021,
-    "Timestamp": "2026-12-07 20:59",
-    "IncidentType": "UPDATE: Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "All lanes are now open.",
-    "Notes": "8:59 PM, Dec 07 2026 UPDATE: Crash on SB Nellis Blvd\u00A0at Lake Mead Blvd. All lanes are now open.",
-    "ImagePath": "",
-    "Latitude": 36.196209164023024,
-    "Longitude": -115.06218552589418
-  },
-  {
-    "UniqueId": 65022,
-    "Timestamp": "2026-12-07 21:31",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "9:31 PM, Dec 07 2026 Crash on NB I-15\u00A0before Cheyenne Ave. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886247/attachment_0.png",
-    "Latitude": 36.217617875912651,
-    "Longitude": -115.12388861409171
-  },
-  {
     "UniqueId": 65023,
     "Timestamp": "2026-12-07 22:33",
     "IncidentType": "Crash",
@@ -1678,5 +1650,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888375/attachment_0.jpg",
     "Latitude": 36.108017699999998,
     "Longitude": -115.1504278
+  },
+  {
+    "UniqueId": 65144,
+    "Timestamp": "2026-12-08 21:33",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Simmons St",
+    "Relationship": "at",
+    "CrossStreet": "Carey Ave",
+    "Impact": "3 Right lanes blocked.",
+    "Notes": "9:33 PM, Dec 08 2026 Crash on SB Simmons St\u00A0at Carey Ave. 3 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888398/attachment_0.jpg",
+    "Latitude": 36.202838300000003,
+    "Longitude": -115.178769
   }
 ]
