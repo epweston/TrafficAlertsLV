@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65062,
-    "Timestamp": "2026-12-08 08:30",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "before",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:30 AM, Dec 08 2026 Crash on WB Sunset Rd\u00A0before 215 Western Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886714/attachment_0.png",
-    "Latitude": 36.070283269266724,
-    "Longitude": -115.28855873027267
-  },
-  {
     "UniqueId": 65063,
     "Timestamp": "2026-12-08 09:06",
     "IncidentType": "Crash",
@@ -1398,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888832/attachment_0.png",
     "Latitude": 36.043451719876728,
     "Longitude": -115.18080353736879
+  },
+  {
+    "UniqueId": 65165,
+    "Timestamp": "2026-12-09 08:29",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Speedway Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Hollywood Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:29 AM, Dec 09 2026 Crash on EB Speedway Blvd\u00A0at Hollywood Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888861/attachment_0.png",
+    "Latitude": 36.280972287941758,
+    "Longitude": -115.02403859335672
   }
 ]
