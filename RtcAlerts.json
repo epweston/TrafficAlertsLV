@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65101,
-    "Timestamp": "2026-12-08 15:00",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Owens Ave",
-    "Relationship": "at",
-    "CrossStreet": "Christy Ln",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:00 PM, Dec 08 2026 Crash on WB Owens Ave\u00A0at Christy Ln. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888201/attachment_0.png",
-    "Latitude": 36.188954199999998,
-    "Longitude": -115.05273769999999
-  },
-  {
     "UniqueId": 65102,
     "Timestamp": "2026-12-08 15:07",
     "IncidentType": "Crash",
@@ -1174,5 +1160,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890151/attachment_0.png",
     "Latitude": 36.068104400000003,
     "Longitude": -115.0681214
+  },
+  {
+    "UniqueId": 65187,
+    "Timestamp": "2026-12-09 14:58",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Russell Rd",
+    "Relationship": "before",
+    "CrossStreet": "Stephanie St",
+    "Impact": "",
+    "Notes": "2:58 PM, Dec 09 2026 Crash on WB Russell Rd\u00A0before Stephanie St. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890188/attachment_0.png",
+    "Latitude": 36.083983199999999,
+    "Longitude": -115.04395289999999
   }
 ]
