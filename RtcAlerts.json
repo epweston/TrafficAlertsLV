@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65020,
-    "Timestamp": "2026-12-07 19:48",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "SB Nellis is closed before of Lake Mead Blvd.",
-    "Notes": "7:48 PM, Dec 07 2026 Crash on SB Nellis Blvd\u00A0at Lake Mead Blvd. SB Nellis is closed before of Lake Mead Blvd.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886228/attachment_0.jpg",
-    "Latitude": 36.196209164023024,
-    "Longitude": -115.06218552589418
-  },
-  {
     "UniqueId": 65021,
     "Timestamp": "2026-12-07 20:59",
     "IncidentType": "UPDATE: Crash",
@@ -1664,5 +1650,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888394/attachment_0.png",
     "Latitude": 36.166412899999997,
     "Longitude": -115.2330317
+  },
+  {
+    "UniqueId": 65141,
+    "Timestamp": "2026-12-08 19:55",
+    "IncidentType": "UPDATE: Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Green Valley Pkwy",
+    "Relationship": "before",
+    "CrossStreet": "Warm Springs Rd",
+    "Impact": "All lanes are now open.",
+    "Notes": "7:55 PM, Dec 08 2026 UPDATE: Crash on SB Green Valley Pkwy\u00A0before Warm Springs Rd. All lanes are now open.",
+    "ImagePath": "",
+    "Latitude": 36.056545700000001,
+    "Longitude": -115.0843165
   }
 ]
