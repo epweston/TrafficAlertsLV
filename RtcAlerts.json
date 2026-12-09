@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65011,
-    "Timestamp": "2026-12-07 17:31",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Tropical Pkwy",
-    "Relationship": "after",
-    "CrossStreet": "I-15",
-    "Impact": "Left lane blocked. Expect Delays",
-    "Notes": "5:31 PM, Dec 07 2026 Crash on NB Tropical Pkwy\u00A0after I-15. Left lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886206/attachment_0.png",
-    "Latitude": 36.271334600290096,
-    "Longitude": -115.05659580230714
-  },
-  {
     "UniqueId": 65012,
     "Timestamp": "2026-12-07 18:12",
     "IncidentType": "Crash",
@@ -1482,5 +1468,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888316/attachment_0.png",
     "Latitude": 36.024537892813889,
     "Longitude": -115.08493065834047
+  },
+  {
+    "UniqueId": 65119,
+    "Timestamp": "2026-12-08 17:30",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:30 PM, Dec 08 2026 Crash on NB I-15\u00A0at Spring Mountain Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888324/attachment_0.png",
+    "Latitude": 36.126141958848514,
+    "Longitude": -115.18059230343664
   }
 ]
