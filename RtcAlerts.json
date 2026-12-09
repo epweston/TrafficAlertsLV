@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65010,
-    "Timestamp": "2026-12-07 17:19",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Valle Verde Dr",
-    "Relationship": "at",
-    "CrossStreet": "Paseo Verde Pkwy",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:19 PM, Dec 07 2026 Crash on SB Valle Verde Dr\u00A0at Paseo Verde Pkwy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886211/attachment_0.jpg",
-    "Latitude": 36.023789000000001,
-    "Longitude": -115.0622602
-  },
-  {
     "UniqueId": 65011,
     "Timestamp": "2026-12-07 17:31",
     "IncidentType": "Crash",
@@ -1468,5 +1454,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888294/attachment_0.png",
     "Latitude": 36.023410016643204,
     "Longitude": -115.10067737781434
+  },
+  {
+    "UniqueId": 65117,
+    "Timestamp": "2026-12-08 17:24",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Desert Inn Rd",
+    "Relationship": "after",
+    "CrossStreet": "Paradise Rd",
+    "Impact": "Right lane blocked. Expect Delays",
+    "Notes": "5:24 PM, Dec 08 2026 Crash on EB Desert Inn Rd\u00A0after Paradise Rd. Right lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888321/attachment_0.png",
+    "Latitude": 36.129609100000003,
+    "Longitude": -115.1547559
+  },
+  {
+    "UniqueId": 65118,
+    "Timestamp": "2026-12-08 17:25",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Green Valley Pkwy",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:25 PM, Dec 08 2026 Crash on EB 215 Southern Beltway\u00A0after Green Valley Pkwy. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888316/attachment_0.png",
+    "Latitude": 36.024537892813889,
+    "Longitude": -115.08493065834047
   }
 ]
