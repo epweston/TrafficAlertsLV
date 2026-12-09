@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65008,
-    "Timestamp": "2026-12-07 16:55",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right lanes blocked. Expect Delays",
-    "Notes": "4:55 PM, Dec 07 2026 Crash on NB Jones Blvd\u00A0after Tropicana Ave. Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886185/attachment_0.png",
-    "Latitude": 36.099959300000002,
-    "Longitude": -115.22498229999999
-  },
-  {
-    "UniqueId": 65009,
-    "Timestamp": "2026-12-07 17:01",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "to",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "5:01 PM, Dec 07 2026 Crash on EB Summerlin Pkwy\u00A0to I-11. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/07/file_attachments/3886186/attachment_0.jpg",
-    "Latitude": 36.176691302008486,
-    "Longitude": -115.24369620296332
-  },
-  {
     "UniqueId": 65010,
     "Timestamp": "2026-12-07 17:19",
     "IncidentType": "Crash",
@@ -1482,5 +1454,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888302/attachment_0.png",
     "Latitude": 36.167848542478005,
     "Longitude": -115.11594772338869
+  },
+  {
+    "UniqueId": 65116,
+    "Timestamp": "2026-12-08 17:12",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "St Rose Pkwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:12 PM, Dec 08 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at St Rose Pkwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888294/attachment_0.png",
+    "Latitude": 36.023410016643204,
+    "Longitude": -115.10067737781434
   }
 ]
