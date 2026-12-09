@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65091,
-    "Timestamp": "2026-12-08 13:16",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Silverado Ranch Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "1:16 PM, Dec 08 2026 Crash on NB Las Vegas Blvd\u00A0at Silverado Ranch Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888049/attachment_0.png",
-    "Latitude": 36.013793100000001,
-    "Longitude": -115.1722729
-  },
-  {
-    "UniqueId": 65092,
-    "Timestamp": "2026-12-08 13:18",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Desert Inn Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:18 PM, Dec 08 2026 Crash on SB Rainbow Blvd\u00A0before Desert Inn Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888034/attachment_0.png",
-    "Latitude": 36.12947394310789,
-    "Longitude": -115.24300934562113
-  },
-  {
     "UniqueId": 65093,
     "Timestamp": "2026-12-08 13:32",
     "IncidentType": "Crash",
@@ -1244,5 +1216,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3889373/attachment_0.png",
     "Latitude": 36.083251347122911,
     "Longitude": -115.04975616931917
+  },
+  {
+    "UniqueId": 65182,
+    "Timestamp": "2026-12-09 13:24",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Eastern Ave On Left",
+    "Impact": "",
+    "Notes": "1:24 PM, Dec 09 2026 Stalled vehicle on NB I-11\u00A0after Eastern Ave on left shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3889663/attachment_0.png",
+    "Latitude": 36.159959499999999,
+    "Longitude": -115.1183401
   }
 ]
