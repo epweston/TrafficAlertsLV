@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65047,
-    "Timestamp": "2026-12-08 07:22",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane partially blocked.",
-    "Notes": "7:22 AM, Dec 08 2026 Stalled vehicle on WB 215 Northern Beltway\u00A0before I-11. Right lane partially blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3886565/attachment_0.png",
-    "Latitude": 36.277752524515982,
-    "Longitude": -115.26709556579591
-  },
-  {
     "UniqueId": 65048,
     "Timestamp": "2026-12-08 07:29",
     "IncidentType": "Stalled vehicle",
@@ -1524,5 +1510,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888734/attachment_0.png",
     "Latitude": 35.962029259465844,
     "Longitude": -115.18155555355972
+  },
+  {
+    "UniqueId": 65160,
+    "Timestamp": "2026-12-09 07:21",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "after",
+    "CrossStreet": "Patrick Ln",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:21 AM, Dec 09 2026 Crash on SB Eastern Ave\u00A0after Patrick Ln. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888715/attachment_0.png",
+    "Latitude": 36.078885564886015,
+    "Longitude": -115.11877475491141
+  },
+  {
+    "UniqueId": 65161,
+    "Timestamp": "2026-12-09 07:21",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "7:21 AM, Dec 09 2026 Crash on NB I-11\u00A0before Tropicana Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888743/attachment_0.png",
+    "Latitude": 36.100573374055692,
+    "Longitude": -115.18049240112306
   }
 ]
