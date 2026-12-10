@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65188,
-    "Timestamp": "2026-12-09 15:12",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "left lane blocked.",
-    "Notes": "3:12 PM, Dec 09 2026 Crash on NB I-15 \u00A0at I-11. left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890177/attachment_0.png",
-    "Latitude": 36.17415371469631,
-    "Longitude": -115.15506505966188
-  },
-  {
     "UniqueId": 65189,
     "Timestamp": "2026-12-09 15:29",
     "IncidentType": "Crash",
@@ -1188,5 +1174,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892705/attachment_0.png",
     "Latitude": 36.217617875912651,
     "Longitude": -115.12388861409171
+  },
+  {
+    "UniqueId": 65274,
+    "Timestamp": "2026-12-10 15:16",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Flamingo Rd",
+    "Relationship": "after",
+    "CrossStreet": "Durango Dr",
+    "Impact": "Left lane blocked.",
+    "Notes": "3:16 PM, Dec 10 2026 Crash on EB Flamingo Rd\u00A0after Durango Dr. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892707/attachment_0.png",
+    "Latitude": 36.115006600000001,
+    "Longitude": -115.2791146
+  },
+  {
+    "UniqueId": 65275,
+    "Timestamp": "2026-12-10 15:18",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Left and right lanes closed.",
+    "Notes": "3:18 PM, Dec 10 2026 Crash on NB I-11\u00A0before 215 Southern BeltWay. Left and right lanes closed.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892795/attachment_0.png",
+    "Latitude": 36.033763127706131,
+    "Longitude": -115.01569752958496
   }
 ]
