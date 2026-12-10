@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65163,
-    "Timestamp": "2026-12-09 08:00",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Craig Rd",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:00 AM, Dec 09 2026 Crash on WB Craig Rd\u00A0at I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888803/attachment_0.png",
-    "Latitude": 36.240214888276881,
-    "Longitude": -115.10188763197212
-  },
-  {
     "UniqueId": 65164,
     "Timestamp": "2026-12-09 08:24",
     "IncidentType": "Stalled vehicle",
@@ -1090,5 +1076,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890765/attachment_0.png",
     "Latitude": 36.17462138583204,
     "Longitude": -115.1416003704071
+  },
+  {
+    "UniqueId": 65242,
+    "Timestamp": "2026-12-10 07:57",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Rancho Dr",
+    "Relationship": "at",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:57 AM, Dec 10 2026 Crash on SB Rancho Dr\u00A0at Lake Mead Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890770/attachment_0.jpg",
+    "Latitude": 36.200338999381579,
+    "Longitude": -115.19667148590089
   }
 ]
