@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65116,
-    "Timestamp": "2026-12-08 17:12",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "St Rose Pkwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:12 PM, Dec 08 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at St Rose Pkwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/08/file_attachments/3888294/attachment_0.png",
-    "Latitude": 36.023410016643204,
-    "Longitude": -115.10067737781434
-  },
-  {
     "UniqueId": 65117,
     "Timestamp": "2026-12-08 17:24",
     "IncidentType": "Crash",
@@ -1230,5 +1216,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890305/attachment_0.png",
     "Latitude": 36.1665572,
     "Longitude": -115.26004070000001
+  },
+  {
+    "UniqueId": 65206,
+    "Timestamp": "2026-12-09 17:12",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:12 PM, Dec 09 2026 Crash on NB Las Vegas Blvd\u00A0at Spring Mountain Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890312/attachment_0.png",
+    "Latitude": 36.1255715,
+    "Longitude": -115.1693689
+  },
+  {
+    "UniqueId": 65207,
+    "Timestamp": "2026-12-09 17:15",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Craig Rd",
+    "Relationship": "before",
+    "CrossStreet": "Commerce St",
+    "Impact": "",
+    "Notes": "5:15 PM, Dec 09 2026 Crash on EB Craig Rd\u00A0before Commerce St. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890290/attachment_0.png",
+    "Latitude": 36.239392827432852,
+    "Longitude": -115.14375686645509
   }
 ]
