@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65164,
-    "Timestamp": "2026-12-09 08:24",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:24 AM, Dec 09 2026 Stalled vehicle on SB I-15\u00A0at Blue Diamond Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888832/attachment_0.png",
-    "Latitude": 36.043451719876728,
-    "Longitude": -115.18080353736879
-  },
-  {
     "UniqueId": 65165,
     "Timestamp": "2026-12-09 08:29",
     "IncidentType": "Crash",
@@ -1104,5 +1090,61 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890789/attachment_0.png",
     "Latitude": 35.780752004513424,
     "Longitude": -115.32833047101389
+  },
+  {
+    "UniqueId": 65244,
+    "Timestamp": "2026-12-10 08:20",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "College Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:20 AM, Dec 10 2026 Stalled vehicle on SB I-11\u00A0before College Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890813/attachment_0.png",
+    "Latitude": 36.000027078919814,
+    "Longitude": -114.96325289321217
+  },
+  {
+    "UniqueId": 65245,
+    "Timestamp": "2026-12-10 08:21",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Richfield Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:21 AM, Dec 10 2026 Crash on EB Sahara Ave\u00A0at Richfield Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890832/attachment_0.png",
+    "Latitude": 36.144454899999999,
+    "Longitude": -115.1820584
+  },
+  {
+    "UniqueId": 65246,
+    "Timestamp": "2026-12-10 08:23",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:23 AM, Dec 10 2026 Stalled vehicle on SB I-11\u00A0before Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890818/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
+  },
+  {
+    "UniqueId": 65247,
+    "Timestamp": "2026-12-10 08:23",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Richfield Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:23 AM, Dec 10 2026 Crash on EB Sahara Ave\u00A0at Richfield Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890840/attachment_0.png",
+    "Latitude": 36.144454899999999,
+    "Longitude": -115.1820584
   }
 ]
