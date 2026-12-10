@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65178,
-    "Timestamp": "2026-12-09 12:13",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Green Valley Pkwy",
-    "Impact": "Right lanes blocked.",
-    "Notes": "12:13 PM, Dec 09 2026 Crash on WB 215 Southern Beltway\u00A0at Green Valley Pkwy. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3889251/attachment_0.png",
-    "Latitude": 36.024537892813889,
-    "Longitude": -115.08493065834047
-  },
-  {
-    "UniqueId": 65179,
-    "Timestamp": "2026-12-09 12:13",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:13 PM, Dec 09 2026 Stalled vehicle on WB 215 Northern Beltway\u00A0at Jones Blvd Onramp. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3889254/attachment_0.png",
-    "Latitude": 36.174080704632161,
-    "Longitude": -115.22413728104496
-  },
-  {
-    "UniqueId": 65180,
-    "Timestamp": "2026-12-09 12:18",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Warm Springs Rd",
-    "Relationship": "before",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Left lanes blocked.",
-    "Notes": "12:18 PM, Dec 09 2026 Crash on WB Warm Springs Rd\u00A0before Durango Dr. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3889257/attachment_0.png",
-    "Latitude": 36.055635199999998,
-    "Longitude": -115.2792584
-  },
-  {
     "UniqueId": 65181,
     "Timestamp": "2026-12-09 13:07",
     "IncidentType": "Stalled vehicle",
@@ -1174,5 +1132,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3891505/attachment_0.png",
     "Latitude": 36.174089876760839,
     "Longitude": -115.22410077507317
+  },
+  {
+    "UniqueId": 65263,
+    "Timestamp": "2026-12-10 12:24",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "12:24 PM, Dec 10 2026 Crash on NB Nellis Blvd\u00A0at Lake Mead Blvd. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892131/attachment_0.jpg",
+    "Latitude": 36.196209164023024,
+    "Longitude": -115.06218552589418
+  },
+  {
+    "UniqueId": 65264,
+    "Timestamp": "2026-12-10 12:27",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Stephanie St",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:27 PM, Dec 10 2026 Crash on WB 215 Southern Beltway\u00A0at Stephanie St Offramp. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892047/attachment_0.png",
+    "Latitude": 36.029344864632797,
+    "Longitude": -115.04717588424684
   }
 ]
