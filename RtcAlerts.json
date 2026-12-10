@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65156,
-    "Timestamp": "2026-12-09 07:00",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Blue Diamond Rd",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "3 Left lanes blocked.",
-    "Notes": "7:00 AM, Dec 09 2026 Crash on EB Blue Diamond Rd\u00A0at I-15. 3 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888724/attachment_0.png",
-    "Latitude": 36.043447336539366,
-    "Longitude": -115.18079292179071
-  },
-  {
-    "UniqueId": 65157,
-    "Timestamp": "2026-12-09 07:01",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Us-95",
-    "Relationship": "after",
-    "CrossStreet": "Mile 65",
-    "Impact": "US-95 closed 4 miles north of Beatty, NV Use other routes",
-    "Notes": "7:01 AM, Dec 09 2026 Crash on NB US-95\u00A0after Mile 65. US-95 closed 4 miles north of Beatty, NV Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888707/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
-    "UniqueId": 65158,
-    "Timestamp": "2026-12-09 07:04",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Left lane blocked.",
-    "Notes": "7:04 AM, Dec 09 2026 Crash on SB I-15\u00A0at I-11. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3888726/attachment_0.png",
-    "Latitude": 36.17415371469631,
-    "Longitude": -115.15506505966188
-  },
-  {
     "UniqueId": 65159,
     "Timestamp": "2026-12-09 07:15",
     "IncidentType": "Stalled vehicle",
@@ -1146,5 +1104,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890629/attachment_0.png",
     "Latitude": 36.217617875912651,
     "Longitude": -115.12388861409171
+  },
+  {
+    "UniqueId": 65239,
+    "Timestamp": "2026-12-10 07:05",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:05 AM, Dec 10 2026 Crash on NB I-11\u00A0at I-15. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890677/attachment_0.png",
+    "Latitude": 36.174201411171254,
+    "Longitude": -115.1549688891995
   }
 ]
