@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65198,
-    "Timestamp": "2026-12-09 16:18",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Twain Ave",
-    "Relationship": "after",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:18 PM, Dec 09 2026 Crash on WB Twain Ave\u00A0after Decatur Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890239/attachment_0.png",
-    "Latitude": 36.122551399999999,
-    "Longitude": -115.2080967
-  },
-  {
-    "UniqueId": 65199,
-    "Timestamp": "2026-12-09 16:18",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Warm Springs Rd",
-    "Relationship": "before",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "4:18 PM, Dec 09 2026 Crash on EB Warm Springs Rd\u00A0before Eastern Ave. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890241/attachment_0.png",
-    "Latitude": 36.056949000000003,
-    "Longitude": -115.1184136
-  },
-  {
-    "UniqueId": 65200,
-    "Timestamp": "2026-12-09 16:28",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Rancho Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:28 PM, Dec 09 2026 Stalled vehicle on NB I-11\u00A0after Rancho Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890245/attachment_0.png",
-    "Latitude": 36.17515833813831,
-    "Longitude": -115.17439842224121
-  },
-  {
     "UniqueId": 65201,
     "Timestamp": "2026-12-09 16:37",
     "IncidentType": "Stalled vehicle",
@@ -1188,5 +1146,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892819/attachment_0.png",
     "Latitude": 36.034325041044013,
     "Longitude": -115.0078868949862
+  },
+  {
+    "UniqueId": 65284,
+    "Timestamp": "2026-12-10 16:28",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Pecos Rd",
+    "Relationship": "before",
+    "CrossStreet": "Bonanza Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "4:28 PM, Dec 10 2026 Crash on NB Pecos Rd\u00A0before Bonanza Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892726/attachment_0.png",
+    "Latitude": 36.173489500000002,
+    "Longitude": -115.0981745
+  },
+  {
+    "UniqueId": 65285,
+    "Timestamp": "2026-12-10 16:30",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Town Center Dr",
+    "Impact": "",
+    "Notes": "4:30 PM, Dec 10 2026 Crash on NB 215 Western Beltway\u00A0after Town Center Dr on right shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892728/attachment_0.png",
+    "Latitude": 36.186849129215581,
+    "Longitude": -115.30670642852785
   }
 ]
