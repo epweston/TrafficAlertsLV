@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65235,
-    "Timestamp": "2026-12-10 05:32",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Sacramento Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:32 AM, Dec 10 2026 Crash on WB Charleston Blvd\u00A0before Sacramento Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890548/attachment_0.png",
-    "Latitude": 36.158839899999997,
-    "Longitude": -115.0873266
-  },
-  {
     "UniqueId": 65236,
     "Timestamp": "2026-12-10 05:46",
     "IncidentType": "Stalled vehicle",
@@ -1300,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893056/attachment_0.png",
     "Latitude": 36.100018540000001,
     "Longitude": -115.29390152000001
+  },
+  {
+    "UniqueId": 65328,
+    "Timestamp": "2026-12-11 05:29",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:29 AM, Dec 11 2026 Stalled vehicle on SB I-15 \u00A0at Spring Mountain Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893039/attachment_0.png",
+    "Latitude": 36.126141958848514,
+    "Longitude": -115.18059230343664
   }
 ]
