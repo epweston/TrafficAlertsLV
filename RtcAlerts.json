@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65210,
-    "Timestamp": "2026-12-09 17:53",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Craig Rd",
-    "Relationship": "after",
-    "CrossStreet": "Losee Rd",
-    "Impact": "Multiple lanes blocked.",
-    "Notes": "5:53 PM, Dec 09 2026 Crash on WB Craig Rd\u00A0after Losee Rd. Multiple lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890294/attachment_0.jpg",
-    "Latitude": 36.239773575501886,
-    "Longitude": -115.11682743770037
-  },
-  {
-    "UniqueId": 65211,
-    "Timestamp": "2026-12-09 17:59",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Valley View Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:59 PM, Dec 09 2026 Crash on NB I-11\u00A0before Valley View Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890327/attachment_0.png",
-    "Latitude": 36.176171251817379,
-    "Longitude": -115.19257306423404
-  },
-  {
     "UniqueId": 65212,
     "Timestamp": "2026-12-09 18:12",
     "IncidentType": "Crash",
@@ -1286,5 +1258,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892868/attachment_0.png",
     "Latitude": 36.114511499999999,
     "Longitude": -115.2248991
+  },
+  {
+    "UniqueId": 65303,
+    "Timestamp": "2026-12-10 18:04",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Kyle Canyon Rd",
+    "Relationship": "at",
+    "CrossStreet": "Oso Blanca Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "6:04 PM, Dec 10 2026 Crash on WB Kyle Canyon Rd\u00A0at Oso Blanca Rd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892888/attachment_0.png",
+    "Latitude": 36.326495800000004,
+    "Longitude": -115.316103
+  },
+  {
+    "UniqueId": 65304,
+    "Timestamp": "2026-12-10 18:06",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "6:06 PM, Dec 10 2026 Crash on NB Decatur Blvd\u00A0before Sahara Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892878/attachment_0.png",
+    "Latitude": 36.144511529274723,
+    "Longitude": -115.2082051186522
   }
 ]
