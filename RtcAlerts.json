@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65274,
-    "Timestamp": "2026-12-10 15:16",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "after",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Left lane blocked.",
-    "Notes": "3:16 PM, Dec 10 2026 Crash on EB Flamingo Rd\u00A0after Durango Dr. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892707/attachment_0.png",
-    "Latitude": 36.115006600000001,
-    "Longitude": -115.2791146
-  },
-  {
-    "UniqueId": 65275,
-    "Timestamp": "2026-12-10 15:18",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Left and right lanes closed.",
-    "Notes": "3:18 PM, Dec 10 2026 Crash on NB I-11\u00A0before 215 Southern BeltWay. Left and right lanes closed.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892795/attachment_0.png",
-    "Latitude": 36.033763127706131,
-    "Longitude": -115.01569752958496
-  },
-  {
-    "UniqueId": 65276,
-    "Timestamp": "2026-12-10 15:24",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Range Rd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "3:24 PM, Dec 10 2026 Stalled vehicle on WB 215 Northern Beltway\u00A0at Range Rd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892711/attachment_0.png",
-    "Latitude": 36.290274699999998,
-    "Longitude": -115.0615847
-  },
-  {
-    "UniqueId": 65277,
-    "Timestamp": "2026-12-10 15:24",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Mile 114",
-    "Impact": "Right lane partially blocked.",
-    "Notes": "3:24 PM, Dec 10 2026 Stalled vehicle on SB I-15\u00A0at Mile 114. Right lane partially blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892798/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 65278,
     "Timestamp": "2026-12-10 15:28",
     "IncidentType": "Crash",
@@ -1524,5 +1468,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894740/attachment_0.png",
     "Latitude": 36.275066093673964,
     "Longitude": -115.20667091211907
+  },
+  {
+    "UniqueId": 65383,
+    "Timestamp": "2026-12-11 15:19",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Fort Apache Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:19 PM, Dec 11 2026 Crash on WB Sahara Ave\u00A0at Fort Apache Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894742/attachment_0.png",
+    "Latitude": 36.144507300000001,
+    "Longitude": -115.29779379999999
   }
 ]
