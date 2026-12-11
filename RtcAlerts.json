@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65205,
-    "Timestamp": "2026-12-09 17:05",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "at",
-    "CrossStreet": "Alta Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:05 PM, Dec 09 2026 Crash on SB Buffalo Dr\u00A0at Alta Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890305/attachment_0.png",
-    "Latitude": 36.1665572,
-    "Longitude": -115.26004070000001
-  },
-  {
     "UniqueId": 65206,
     "Timestamp": "2026-12-09 17:12",
     "IncidentType": "Crash",
@@ -1244,5 +1230,19 @@
     "ImagePath": "",
     "Latitude": 36.277337699999997,
     "Longitude": -115.28777220000001
+  },
+  {
+    "UniqueId": 65295,
+    "Timestamp": "2026-12-10 17:07",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:07 PM, Dec 10 2026 Stalled vehicle on NB I-15\u00A0after Craig Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892850/attachment_0.png",
+    "Latitude": 36.240197551211345,
+    "Longitude": -115.10190368118145
   }
 ]
