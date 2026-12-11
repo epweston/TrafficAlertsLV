@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65234,
-    "Timestamp": "2026-12-10 05:04",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "to",
-    "CrossStreet": "I-11 Nb Transiti",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:04 AM, Dec 10 2026 Stalled vehicle on EB 215 Southern Beltway to I-11 NB Transition Ramp. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890501/attachment_0.png",
-    "Latitude": 36.2480239,
-    "Longitude": -115.24655850000001
-  },
-  {
     "UniqueId": 65235,
     "Timestamp": "2026-12-10 05:32",
     "IncidentType": "Crash",
@@ -1300,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893031/attachment_0.png",
     "Latitude": 36.011871323210563,
     "Longitude": -114.99005374546798
+  },
+  {
+    "UniqueId": 65327,
+    "Timestamp": "2026-12-11 05:21",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "at",
+    "CrossStreet": "215 Western Beltway",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "5:21 AM, Dec 11 2026 Crash on WB Tropicana Ave\u00A0at 215 Western Beltway. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893056/attachment_0.png",
+    "Latitude": 36.100018540000001,
+    "Longitude": -115.29390152000001
   }
 ]
