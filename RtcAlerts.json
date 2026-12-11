@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65237,
-    "Timestamp": "2026-12-10 06:03",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:03 AM, Dec 10 2026 Crash on SB I-15\u00A0at Charleston Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890583/attachment_0.png",
-    "Latitude": 36.15899619479174,
-    "Longitude": -115.16101956367494
-  },
-  {
     "UniqueId": 65238,
     "Timestamp": "2026-12-10 06:33",
     "IncidentType": "Stalled vehicle",
@@ -1300,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893090/attachment_0.png",
     "Latitude": 36.174083889581247,
     "Longitude": -115.15534412685216
+  },
+  {
+    "UniqueId": 65330,
+    "Timestamp": "2026-12-11 06:11",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:11 AM, Dec 11 2026 Crash on SB I-15\u00A0after Cheyenne Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893101/attachment_0.png",
+    "Latitude": 36.217617875912651,
+    "Longitude": -115.12388861409171
   }
 ]
