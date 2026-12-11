@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65212,
-    "Timestamp": "2026-12-09 18:12",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "6:12 PM, Dec 09 2026 Crash on SB I-15 \u00A0at Sahara Ave. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890336/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 65213,
     "Timestamp": "2026-12-09 18:26",
     "IncidentType": "Stalled vehicle",
@@ -1286,5 +1272,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892878/attachment_0.png",
     "Latitude": 36.144511529274723,
     "Longitude": -115.2082051186522
+  },
+  {
+    "UniqueId": 65305,
+    "Timestamp": "2026-12-10 18:18",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Mile 56",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:18 PM, Dec 10 2026 Stalled vehicle on NB I-15\u00A0at Mile 56. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892890/attachment_0.png",
+    "Latitude": null,
+    "Longitude": null
   }
 ]
