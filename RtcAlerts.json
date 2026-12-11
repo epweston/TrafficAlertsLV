@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65219,
-    "Timestamp": "2026-12-09 19:06",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "after",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "7:06 PM, Dec 09 2026 Crash on NB Paradise Rd\u00A0after Flamingo Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890345/attachment_0.png",
-    "Latitude": 36.114312130000002,
-    "Longitude": -115.15402971
-  },
-  {
-    "UniqueId": 65220,
-    "Timestamp": "2026-12-09 19:08",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "after",
-    "CrossStreet": "Dean Martin Dr",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "7:08 PM, Dec 09 2026 Crash on EB Tropicana Ave\u00A0after Dean Martin Dr. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890347/attachment_0.png",
-    "Latitude": 36.1008578,
-    "Longitude": -115.1827169
-  },
-  {
-    "UniqueId": 65221,
-    "Timestamp": "2026-12-09 19:12",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "",
-    "Notes": "7:12 PM, Dec 09 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0before Jones Blvd on right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890364/attachment_0.png",
-    "Latitude": 36.173872897631313,
-    "Longitude": -115.2240943740902
-  },
-  {
     "UniqueId": 65222,
     "Timestamp": "2026-12-09 20:37",
     "IncidentType": "Crash",
@@ -1272,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892904/attachment_0.png",
     "Latitude": 36.070912589999999,
     "Longitude": -115.14622432
+  },
+  {
+    "UniqueId": 65311,
+    "Timestamp": "2026-12-10 19:26",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Atlantic St",
+    "Impact": "",
+    "Notes": "7:26 PM, Dec 10 2026 Crash on EB Sahara Ave\u00A0at Atlantic St. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892906/attachment_0.png",
+    "Latitude": 36.1442519,
+    "Longitude": -115.1143773
   }
 ]
