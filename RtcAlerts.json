@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65242,
-    "Timestamp": "2026-12-10 07:57",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rancho Dr",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:57 AM, Dec 10 2026 Crash on SB Rancho Dr\u00A0at Lake Mead Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890770/attachment_0.jpg",
-    "Latitude": 36.200338999381579,
-    "Longitude": -115.19667148590089
-  },
-  {
-    "UniqueId": 65243,
-    "Timestamp": "2026-12-10 08:01",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Goodsprings Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:01 AM, Dec 10 2026 Stalled vehicle on SB I-15\u00A0at Goodsprings Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890789/attachment_0.png",
-    "Latitude": 35.780752004513424,
-    "Longitude": -115.32833047101389
-  },
-  {
     "UniqueId": 65244,
     "Timestamp": "2026-12-10 08:20",
     "IncidentType": "Stalled vehicle",
@@ -1426,5 +1398,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893234/attachment_0.png",
     "Latitude": 36.129711,
     "Longitude": -115.13700900000001
+  },
+  {
+    "UniqueId": 65344,
+    "Timestamp": "2026-12-11 08:08",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Gilespie St",
+    "Relationship": "at",
+    "CrossStreet": "Shelbourne Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:08 AM, Dec 11 2026 Crash on SB Gilespie St\u00A0at Shelbourne Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893273/attachment_0.png",
+    "Latitude": 36.038770200000002,
+    "Longitude": -115.163388
+  },
+  {
+    "UniqueId": 65345,
+    "Timestamp": "2026-12-11 08:10",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:10 AM, Dec 11 2026 Stalled vehicle on SB I-15\u00A0at Tropicana Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893275/attachment_0.png",
+    "Latitude": 36.100677398719725,
+    "Longitude": -115.1805353164673
+  },
+  {
+    "UniqueId": 65346,
+    "Timestamp": "2026-12-11 08:10",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:10 AM, Dec 11 2026 Stalled vehicle on SB I-15\u00A0before Tropicana Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893276/attachment_0.jpg",
+    "Latitude": 36.100677398719725,
+    "Longitude": -115.1805353164673
   }
 ]
