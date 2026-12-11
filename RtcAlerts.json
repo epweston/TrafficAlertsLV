@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65262,
-    "Timestamp": "2026-12-10 11:55",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Intersection partially blocked Expect Delays",
-    "Notes": "11:55 AM, Dec 10 2026 Crash on SB Jones Blvd\u00A0at I-11. Intersection partially blocked Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3891505/attachment_0.png",
-    "Latitude": 36.174089876760839,
-    "Longitude": -115.22410077507317
-  },
-  {
     "UniqueId": 65263,
     "Timestamp": "2026-12-10 12:24",
     "IncidentType": "Crash",
@@ -1412,5 +1398,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893747/attachment_0.png",
     "Latitude": 36.100677398719725,
     "Longitude": -115.1805353164673
+  },
+  {
+    "UniqueId": 65363,
+    "Timestamp": "2026-12-11 12:00",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:00 PM, Dec 11 2026 Stalled vehicle on NB I-11\u00A0at Rainbow Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893756/attachment_0.png",
+    "Latitude": 36.176699158494841,
+    "Longitude": -115.24366395563143
   }
 ]
