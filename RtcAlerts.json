@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65269,
-    "Timestamp": "2026-12-10 13:53",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "after",
-    "CrossStreet": "Warm Springs Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "1:53 PM, Dec 10 2026 Crash on NB Eastern Ave\u00A0after Warm Springs Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892356/attachment_0.png",
-    "Latitude": 36.056949000000003,
-    "Longitude": -115.1184136
-  },
-  {
-    "UniqueId": 65270,
-    "Timestamp": "2026-12-10 13:55",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Desert Ln",
-    "Relationship": "after",
-    "CrossStreet": "Pinto Ln",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:55 PM, Dec 10 2026 Crash on NB Desert Ln\u00A0after Pinto Ln. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892358/attachment_0.png",
-    "Latitude": 36.164326000000003,
-    "Longitude": -115.1620782
-  },
-  {
     "UniqueId": 65271,
     "Timestamp": "2026-12-10 14:47",
     "IncidentType": "Crash",
@@ -1426,5 +1398,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894624/attachment_0.png",
     "Latitude": 36.159090499999998,
     "Longitude": -115.2607228
+  },
+  {
+    "UniqueId": 65371,
+    "Timestamp": "2026-12-11 14:05",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "over",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:05 PM, Dec 11 2026 Stalled vehicle on SB I-11\u00A0over Tropicana Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894687/attachment_0.png",
+    "Latitude": 36.100573374055692,
+    "Longitude": -115.18049240112306
   }
 ]
