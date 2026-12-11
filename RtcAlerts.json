@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65231,
-    "Timestamp": "2026-12-10 02:29",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Ann Rd",
-    "Relationship": "at",
-    "CrossStreet": "Fifth St",
-    "Impact": "",
-    "Notes": "2:29 AM, Dec 10 2026 Crash on WB Ann Rd\u00A0at Fifth St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890415/attachment_0.png",
-    "Latitude": 36.261300400000003,
-    "Longitude": -115.13479719999999
-  },
-  {
-    "UniqueId": 65232,
-    "Timestamp": "2026-12-10 02:48",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "2:48 AM, Dec 10 2026 Crash on EB Cheyenne Ave\u00A0at I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3890435/attachment_0.png",
-    "Latitude": 36.217665489308381,
-    "Longitude": -115.12400501844569
-  },
-  {
     "UniqueId": 65233,
     "Timestamp": "2026-12-10 04:39",
     "IncidentType": "Crash",
@@ -1300,5 +1272,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3892953/attachment_0.png",
     "Latitude": 36.10072919730861,
     "Longitude": -115.18071603717371
+  },
+  {
+    "UniqueId": 65324,
+    "Timestamp": "2026-12-11 03:58",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Northern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "I-15",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:58 AM, Dec 11 2026 Crash on EB 215 Northern Beltway\u00A0before I-15. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3892987/attachment_0.png",
+    "Latitude": 36.271455539999998,
+    "Longitude": -115.05661742
   }
 ]
