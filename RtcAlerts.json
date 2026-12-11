@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65214,
-    "Timestamp": "2026-12-09 18:42",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Blue Diamond Rd",
-    "Relationship": "at",
-    "CrossStreet": "Red Rock Canyon Rd",
-    "Impact": "All lanes EB and WB are blocked. Use other routes",
-    "Notes": "6:42 PM, Dec 09 2026 Crash on EB Blue Diamond Rd\u00A0at Red Rock Canyon Rd. All lanes EB and WB are blocked. Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.050974500000002,
-    "Longitude": -115.4055517
-  },
-  {
-    "UniqueId": 65215,
-    "Timestamp": "2026-12-09 18:45",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "after",
-    "CrossStreet": "Civic Center Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:45 PM, Dec 09 2026 Crash on WB Cheyenne Ave\u00A0after Civic Center Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890340/attachment_0.png",
-    "Latitude": 36.217594200000001,
-    "Longitude": -115.12107260000001
-  },
-  {
-    "UniqueId": 65216,
-    "Timestamp": "2026-12-09 18:48",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "after",
-    "CrossStreet": "I-11",
-    "Impact": "Left lanes blocked.",
-    "Notes": "6:48 PM, Dec 09 2026 Crash on NB Eastern Ave\u00A0after I-11. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/09/file_attachments/3890301/attachment_0.jpg",
-    "Latitude": 36.167915800000003,
-    "Longitude": -115.11588380000001
-  },
-  {
     "UniqueId": 65217,
     "Timestamp": "2026-12-09 18:54",
     "IncidentType": "Stalled vehicle",
@@ -1286,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892892/attachment_0.png",
     "Latitude": 36.218340499999996,
     "Longitude": -115.2466541
+  },
+  {
+    "UniqueId": 65307,
+    "Timestamp": "2026-12-10 18:46",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Spring Mountain Rd",
+    "Impact": "Left lanes blocked.",
+    "Notes": "6:46 PM, Dec 10 2026 Crash on NB I-15\u00A0at Spring Mountain Rd. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892893/attachment_0.png",
+    "Latitude": 36.126141958848514,
+    "Longitude": -115.18059230343664
   }
 ]
