@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65371,
-    "Timestamp": "2026-12-11 14:05",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "over",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "2:05 PM, Dec 11 2026 Stalled vehicle on SB I-11\u00A0over Tropicana Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894687/attachment_0.png",
-    "Latitude": 36.100573374055692,
-    "Longitude": -115.18049240112306
-  },
-  {
     "UniqueId": 65372,
     "Timestamp": "2026-12-11 14:18",
     "IncidentType": "Crash",
@@ -1552,5 +1538,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895301/attachment_0.jpg",
     "Latitude": 36.273864595552169,
     "Longitude": -115.26153804130128
+  },
+  {
+    "UniqueId": 65488,
+    "Timestamp": "2026-12-12 14:08",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Grand Central Pkwy",
+    "Impact": "Intersection partially blocked",
+    "Notes": "2:08 PM, Dec 12 2026 Crash on EB Charleston Blvd\u00A0before Grand Central Pkwy. Intersection partially blocked",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895674/attachment_0.png",
+    "Latitude": 36.158865800000001,
+    "Longitude": -115.1586595
   }
 ]
