@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65381,
-    "Timestamp": "2026-12-11 15:07",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "over",
-    "CrossStreet": "Cc-215",
-    "Impact": "Center lane blocked.",
-    "Notes": "3:07 PM, Dec 11 2026 Crash on SB Jones Blvd\u00A0over CC-215. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894754/attachment_0.png",
-    "Latitude": 36.082843500000003,
-    "Longitude": -115.2250847
-  },
-  {
-    "UniqueId": 65382,
-    "Timestamp": "2026-12-11 15:12",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:12 PM, Dec 11 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894740/attachment_0.png",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
     "UniqueId": 65383,
     "Timestamp": "2026-12-11 15:19",
     "IncidentType": "Crash",
@@ -1538,5 +1510,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895718/attachment_0.png",
     "Latitude": 36.114940498221152,
     "Longitude": -115.29703436184644
+  },
+  {
+    "UniqueId": 65497,
+    "Timestamp": "2026-12-12 15:13",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Boulder Hwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:13 PM, Dec 12 2026 Crash on SB I-11\u00A0after Boulder Hwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895687/attachment_0.png",
+    "Latitude": 36.135899162360708,
+    "Longitude": -115.09041309356691
   }
 ]
