@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65372,
-    "Timestamp": "2026-12-11 14:18",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Craig Rd",
-    "Relationship": "after",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right lanes blocked.",
-    "Notes": "2:18 PM, Dec 11 2026 Crash on WB Craig Rd\u00A0after Decatur Blvd. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894692/attachment_0.jpg",
-    "Latitude": 36.238838299999998,
-    "Longitude": -115.2077288
-  },
-  {
-    "UniqueId": 65373,
-    "Timestamp": "2026-12-11 14:23",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Campbell Dr",
-    "Relationship": "after",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "2:23 PM, Dec 11 2026 Crash on NB Campbell Dr\u00A0after Charleston Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894723/attachment_0.jpg",
-    "Latitude": 36.158887800000002,
-    "Longitude": -115.18344070000001
-  },
-  {
     "UniqueId": 65374,
     "Timestamp": "2026-12-11 14:42",
     "IncidentType": "Crash",
@@ -1566,5 +1538,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895676/attachment_0.png",
     "Latitude": 36.177835743591984,
     "Longitude": -115.28722561818798
+  },
+  {
+    "UniqueId": 65490,
+    "Timestamp": "2026-12-12 14:16",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "I-11",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:16 PM, Dec 12 2026 Stalled vehicle on SB I-15\u00A0after I-11. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895714/attachment_0.png",
+    "Latitude": 36.17415371469631,
+    "Longitude": -115.15506505966188
+  },
+  {
+    "UniqueId": 65491,
+    "Timestamp": "2026-12-12 14:17",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Buffalo Dr",
+    "Relationship": "after",
+    "CrossStreet": "Westcliff Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "2:17 PM, Dec 12 2026 Crash on NB Buffalo Dr\u00A0after Westcliff Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895677/attachment_0.jpg",
+    "Latitude": 36.174088699999999,
+    "Longitude": -115.25966940000001
+  },
+  {
+    "UniqueId": 65492,
+    "Timestamp": "2026-12-12 14:18",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:18 PM, Dec 12 2026 Crash on SB I-15\u00A0after Charleston Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895716/attachment_0.png",
+    "Latitude": 36.15899619479174,
+    "Longitude": -115.16101956367494
   }
 ]
