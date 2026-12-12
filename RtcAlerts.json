@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65366,
-    "Timestamp": "2026-12-11 12:10",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Blue Diamond Rd",
-    "Relationship": "before",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "12:10 PM, Dec 11 2026 Crash on WB Blue Diamond Rd\u00A0before Rainbow Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893805/attachment_0.png",
-    "Latitude": 36.022412007316184,
-    "Longitude": -115.24351356526064
-  },
-  {
-    "UniqueId": 65367,
-    "Timestamp": "2026-12-11 12:11",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "after",
-    "CrossStreet": "Pecos Rd",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "12:11 PM, Dec 11 2026 Crash on WB Cheyenne Ave\u00A0after Pecos Rd. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893808/attachment_0.png",
-    "Latitude": 36.217590399999999,
-    "Longitude": -115.0986585
-  },
-  {
-    "UniqueId": 65368,
-    "Timestamp": "2026-12-11 12:13",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Park Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:13 PM, Dec 11 2026 Crash on SB Las Vegas Blvd\u00A0at Park Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893812/attachment_0.png",
-    "Latitude": 36.171562999999999,
-    "Longitude": -115.1391009
-  },
-  {
     "UniqueId": 65369,
     "Timestamp": "2026-12-11 12:40",
     "IncidentType": "Stalled vehicle",
@@ -1454,5 +1412,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895049/attachment_0.png",
     "Latitude": 36.173668758672179,
     "Longitude": -115.13793117559058
+  },
+  {
+    "UniqueId": 65475,
+    "Timestamp": "2026-12-12 12:10",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Horizon Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:10 PM, Dec 12 2026 Stalled vehicle on SB I-11\u00A0after Horizon Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895077/attachment_0.png",
+    "Latitude": 36.011871323210563,
+    "Longitude": -114.99005374546798
+  },
+  {
+    "UniqueId": 65476,
+    "Timestamp": "2026-12-12 12:12",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Stephanie St",
+    "Relationship": "before",
+    "CrossStreet": "Sunset Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:12 PM, Dec 12 2026 Crash on NB Stephanie St\u00A0before Sunset Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895051/attachment_0.png",
+    "Latitude": 36.063631899999997,
+    "Longitude": -115.046273
   }
 ]
