@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65369,
-    "Timestamp": "2026-12-11 12:40",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Gore blocked.",
-    "Notes": "12:40 PM, Dec 11 2026 Stalled vehicle on SB I-11\u00A0at Eastern Ave. Gore blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893875/attachment_0.jpg",
-    "Latitude": 36.167848542478005,
-    "Longitude": -115.11594772338869
-  },
-  {
     "UniqueId": 65370,
     "Timestamp": "2026-12-11 13:42",
     "IncidentType": "Stalled vehicle",
@@ -1454,5 +1440,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895052/attachment_0.png",
     "Latitude": 36.108041800000002,
     "Longitude": -115.15202669999999
+  },
+  {
+    "UniqueId": 65478,
+    "Timestamp": "2026-12-12 12:42",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Spring Mtn Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:42 PM, Dec 12 2026 Stalled vehicle on NB I-15\u00A0before Spring Mtn Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895054/attachment_0.jpg",
+    "Latitude": 36.125444299999998,
+    "Longitude": -115.1701368
   }
 ]
