@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65370,
-    "Timestamp": "2026-12-11 13:42",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15 Nb",
-    "Relationship": "after",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "1:42 PM, Dec 11 2026 Stalled vehicle on NB I-15 NB\u00A0after Charleston Blvd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894624/attachment_0.png",
-    "Latitude": 36.159090499999998,
-    "Longitude": -115.2607228
-  },
-  {
     "UniqueId": 65371,
     "Timestamp": "2026-12-11 14:05",
     "IncidentType": "Stalled vehicle",
@@ -1538,5 +1524,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895085/attachment_0.jpg",
     "Latitude": 36.298504299999998,
     "Longitude": -115.26943350000001
+  },
+  {
+    "UniqueId": 65486,
+    "Timestamp": "2026-12-12 13:48",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "to",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:48 PM, Dec 12 2026 Stalled vehicle on NB I-15\u00A0to Craig Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895164/attachment_0.jpg",
+    "Latitude": 36.240197551211345,
+    "Longitude": -115.10190368118145
   }
 ]
