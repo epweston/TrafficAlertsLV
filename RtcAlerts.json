@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65364,
-    "Timestamp": "2026-12-11 12:06",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Green Valley Pkwy",
-    "Impact": "Left lane blocked.",
-    "Notes": "12:06 PM, Dec 11 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Green Valley Pkwy Offramp. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893788/attachment_0.png",
-    "Latitude": 36.024537892813889,
-    "Longitude": -115.08493065834047
-  },
-  {
-    "UniqueId": 65365,
-    "Timestamp": "2026-12-11 12:09",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "at",
-    "CrossStreet": "Arby Ave",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "12:09 PM, Dec 11 2026 Crash on SB Durango Dr\u00A0at Arby Ave. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3893793/attachment_0.png",
-    "Latitude": 36.0594629,
-    "Longitude": -115.2793265
-  },
-  {
     "UniqueId": 65366,
     "Timestamp": "2026-12-11 12:10",
     "IncidentType": "Crash",
@@ -1468,5 +1440,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895074/attachment_0.png",
     "Latitude": 36.121397100000003,
     "Longitude": -115.0831993
+  },
+  {
+    "UniqueId": 65474,
+    "Timestamp": "2026-12-12 12:05",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:05 PM, Dec 12 2026 Stalled vehicle on SB I-15\u00A0at Las Vegas Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895049/attachment_0.png",
+    "Latitude": 36.173668758672179,
+    "Longitude": -115.13793117559058
   }
 ]
