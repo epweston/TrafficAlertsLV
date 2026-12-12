@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65312,
-    "Timestamp": "2026-12-10 20:00",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "after",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Left lane blocked.",
-    "Notes": "8:00 PM, Dec 10 2026 Crash on EB Flamingo Rd\u00A0after Durango Dr. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892898/attachment_0.png",
-    "Latitude": 36.115006600000001,
-    "Longitude": -115.2791146
-  },
-  {
     "UniqueId": 65313,
     "Timestamp": "2026-12-10 20:17",
     "IncidentType": "Crash",
@@ -1412,5 +1398,19 @@
     "ImagePath": "",
     "Latitude": 36.172063299999998,
     "Longitude": -115.3519999
+  },
+  {
+    "UniqueId": 65418,
+    "Timestamp": "2026-12-11 20:02",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "at",
+    "CrossStreet": "Cedar Ave",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "8:02 PM, Dec 11 2026 Crash on SB Eastern Ave\u00A0at Cedar Ave. 2 Left lanes blocked.",
+    "ImagePath": "",
+    "Latitude": 36.170193900000001,
+    "Longitude": -115.11608270000001
   }
 ]
