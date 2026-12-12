@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65289,
-    "Timestamp": "2026-12-10 16:44",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "",
-    "Notes": "4:44 PM, Dec 10 2026 Stalled vehicle on NB 215 Western Beltway\u00A0at Sahara Ave on right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892734/attachment_0.png",
-    "Latitude": 36.144563512522332,
-    "Longitude": -115.33671498298646
-  },
-  {
     "UniqueId": 65290,
     "Timestamp": "2026-12-10 16:51",
     "IncidentType": "Crash",
@@ -1454,5 +1440,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894806/attachment_0.png",
     "Latitude": 36.195823874771833,
     "Longitude": -115.13858020305635
+  },
+  {
+    "UniqueId": 65393,
+    "Timestamp": "2026-12-11 16:43",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "2 Center lanes blocked.",
+    "Notes": "4:43 PM, Dec 11 2026 Crash on WB Tropicana Ave\u00A0at I-15. 2 Center lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894783/attachment_0.jpg",
+    "Latitude": 36.100703197714246,
+    "Longitude": -115.18067308407682
+  },
+  {
+    "UniqueId": 65394,
+    "Timestamp": "2026-12-11 16:45",
+    "IncidentType": "Police activity",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Left lanes blocked.",
+    "Notes": "4:45 PM, Dec 11 2026 Police activity on SB I-15\u00A0at Tropicana Ave. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894825/attachment_0.jpg",
+    "Latitude": 36.100677398719725,
+    "Longitude": -115.1805353164673
   }
 ]
