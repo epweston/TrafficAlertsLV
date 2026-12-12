@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65322,
-    "Timestamp": "2026-12-11 01:17",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Silverado Ranch Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Bermuda Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "1:17 AM, Dec 11 2026 Crash on WB Silverado Ranch Blvd\u00A0at Bermuda Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3892931/attachment_0.png",
-    "Latitude": 35.977797807041192,
-    "Longitude": -115.15525817871095
-  },
-  {
     "UniqueId": 65323,
     "Timestamp": "2026-12-11 01:47",
     "IncidentType": "Crash",
@@ -1594,5 +1580,19 @@
     "ImagePath": "",
     "Latitude": 36.173486845471338,
     "Longitude": -115.20597436933767
+  },
+  {
+    "UniqueId": 65441,
+    "Timestamp": "2026-12-12 01:12",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sands Ave",
+    "Relationship": "after",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "1:12 AM, Dec 12 2026 Crash on EB Sands Ave\u00A0after Las Vegas Blvd. 2 Left lanes blocked.",
+    "ImagePath": "",
+    "Latitude": 36.125536599999997,
+    "Longitude": -115.16914730000001
   }
 ]
