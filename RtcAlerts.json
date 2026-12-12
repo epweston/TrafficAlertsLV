@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65287,
-    "Timestamp": "2026-12-10 16:38",
-    "IncidentType": "Police activity",
-    "Direction": "SB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "4:38 PM, Dec 10 2026 Police activity on SB Eastern Ave\u00A0at I-11. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892731/attachment_0.jpg",
-    "Latitude": 36.167915800000003,
-    "Longitude": -115.11588380000001
-  },
-  {
-    "UniqueId": 65288,
-    "Timestamp": "2026-12-10 16:42",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "from",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "4:42 PM, Dec 10 2026 Crash on SB I-15\u00A0from Craig Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/10/file_attachments/3892733/attachment_0.png",
-    "Latitude": 36.240197551211345,
-    "Longitude": -115.10190368118145
-  },
-  {
     "UniqueId": 65289,
     "Timestamp": "2026-12-10 16:44",
     "IncidentType": "Stalled vehicle",
@@ -1454,5 +1426,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894803/attachment_0.png",
     "Latitude": 36.145842600000002,
     "Longitude": -115.10139150000001
+  },
+  {
+    "UniqueId": 65391,
+    "Timestamp": "2026-12-11 16:37",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Ducharme Ave",
+    "Relationship": "at",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:37 PM, Dec 11 2026 Crash on NB Ducharme Ave\u00A0at Buffalo Dr. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.170253899999999,
+    "Longitude": -115.2597878
+  },
+  {
+    "UniqueId": 65392,
+    "Timestamp": "2026-12-11 16:40",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:40 PM, Dec 11 2026 Crash on SB I-15\u00A0after Lake Mead Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894806/attachment_0.png",
+    "Latitude": 36.195823874771833,
+    "Longitude": -115.13858020305635
   }
 ]
