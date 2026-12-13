@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65463,
-    "Timestamp": "2026-12-12 08:08",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:08 AM, Dec 12 2026 Crash on SB I-15\u00A0after Sahara Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3894984/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 65464,
     "Timestamp": "2026-12-12 08:14",
     "IncidentType": "Crash",
@@ -1258,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895849/attachment_0.png",
     "Latitude": 36.240197551211345,
     "Longitude": -115.10190368118145
+  },
+  {
+    "UniqueId": 65554,
+    "Timestamp": "2026-12-13 08:07",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Centennial Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Grand Montecito Pkwy",
+    "Impact": "Intersection partially blocked",
+    "Notes": "8:07 AM, Dec 13 2026 Crash on WB Centennial Pkwy\u00A0at Grand Montecito Pkwy. Intersection partially blocked",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895834/attachment_0.png",
+    "Latitude": 36.277287800000003,
+    "Longitude": -115.2787958
   }
 ]
