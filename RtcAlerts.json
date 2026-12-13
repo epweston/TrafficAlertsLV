@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65402,
-    "Timestamp": "2026-12-11 17:15",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "5:15 PM, Dec 11 2026 Stalled vehicle on NB 215 Southern Beltway\u00A0at I-15. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894813/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 65403,
     "Timestamp": "2026-12-11 17:37",
     "IncidentType": "Crash",
@@ -1496,5 +1482,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895700/attachment_0.jpg",
     "Latitude": 36.037045300000003,
     "Longitude": -115.2077692
+  },
+  {
+    "UniqueId": 65510,
+    "Timestamp": "2026-12-12 17:23",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "at",
+    "CrossStreet": "Via Romantico St",
+    "Impact": "",
+    "Notes": "5:23 PM, Dec 12 2026 Crash on NB Eastern Ave\u00A0at Via Romantico St. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895735/attachment_0.png",
+    "Latitude": 36.047849800000002,
+    "Longitude": -115.1182027
   }
 ]
