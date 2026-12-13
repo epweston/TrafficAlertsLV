@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65414,
-    "Timestamp": "2026-12-11 18:59",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Harmon Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "6:59 PM, Dec 11 2026 Crash on NB Eastern Ave\u00A0at Harmon Ave. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894874/attachment_0.png",
-    "Latitude": 36.107308699999997,
-    "Longitude": -115.11909540000001
-  },
-  {
-    "UniqueId": 65415,
-    "Timestamp": "2026-12-11 19:14",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Cedar Ave",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "7:14 PM, Dec 11 2026 Crash on SB Eastern Ave\u00A0at Cedar Ave. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894853/attachment_0.png",
-    "Latitude": 36.170193900000001,
-    "Longitude": -115.11608270000001
-  },
-  {
-    "UniqueId": 65416,
-    "Timestamp": "2026-12-11 19:33",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:33 PM, Dec 11 2026 Crash on SB Rainbow Blvd\u00A0at Lake Mead Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894858/attachment_0.png",
-    "Latitude": 36.195871494894334,
-    "Longitude": -115.24199008941652
-  },
-  {
     "UniqueId": 65417,
     "Timestamp": "2026-12-11 19:36",
     "IncidentType": "Crash",
@@ -1398,5 +1356,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895739/attachment_0.png",
     "Latitude": 36.086214300000002,
     "Longitude": -115.1730815
+  },
+  {
+    "UniqueId": 65515,
+    "Timestamp": "2026-12-12 19:27",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Flamingo Rd",
+    "Relationship": "at",
+    "CrossStreet": "Paradise Rd",
+    "Impact": "Center lane blocked.",
+    "Notes": "7:27 PM, Dec 12 2026 Crash on WB Flamingo Rd\u00A0at Paradise Rd. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895740/attachment_0.jpg",
+    "Latitude": 36.114320797279156,
+    "Longitude": -115.15402971020316
+  },
+  {
+    "UniqueId": 65516,
+    "Timestamp": "2026-12-12 19:31",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:31 PM, Dec 12 2026 Stalled vehicle on NB I-15\u00A0before Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895742/attachment_0.jpg",
+    "Latitude": 36.085973850000002,
+    "Longitude": -115.18076596
   }
 ]
