@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65456,
-    "Timestamp": "2026-12-12 06:22",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Desert Inn Rd",
-    "Relationship": "at",
-    "CrossStreet": "Vaquero Way",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "6:22 AM, Dec 12 2026 Crash on WB Desert Inn Rd\u00A0at Vaquero Way. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3894987/attachment_0.png",
-    "Latitude": 36.131093800000002,
-    "Longitude": -115.1344649
-  },
-  {
     "UniqueId": 65457,
     "Timestamp": "2026-12-12 07:13",
     "IncidentType": "Crash",
@@ -1314,5 +1300,19 @@
     "ImagePath": "",
     "Latitude": 36.033625694401444,
     "Longitude": -115.0147810107534
+  },
+  {
+    "UniqueId": 65551,
+    "Timestamp": "2026-12-13 06:22",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:22 AM, Dec 13 2026 Stalled vehicle on NB I-15\u00A0after Sahara Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895828/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
   }
 ]
