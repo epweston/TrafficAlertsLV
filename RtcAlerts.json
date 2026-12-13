@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65393,
-    "Timestamp": "2026-12-11 16:43",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "2 Center lanes blocked.",
-    "Notes": "4:43 PM, Dec 11 2026 Crash on WB Tropicana Ave\u00A0at I-15. 2 Center lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894783/attachment_0.jpg",
-    "Latitude": 36.100703197714246,
-    "Longitude": -115.18067308407682
-  },
-  {
-    "UniqueId": 65394,
-    "Timestamp": "2026-12-11 16:45",
-    "IncidentType": "Police activity",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Left lanes blocked.",
-    "Notes": "4:45 PM, Dec 11 2026 Police activity on SB I-15\u00A0at Tropicana Ave. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894825/attachment_0.jpg",
-    "Latitude": 36.100677398719725,
-    "Longitude": -115.1805353164673
-  },
-  {
     "UniqueId": 65400,
     "Timestamp": "2026-12-11 17:03",
     "IncidentType": "Crash",
@@ -1454,5 +1426,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895726/attachment_0.jpg",
     "Latitude": 36.2397049,
     "Longitude": -115.13429979999999
+  },
+  {
+    "UniqueId": 65503,
+    "Timestamp": "2026-12-12 16:42",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "I-11",
+    "Impact": "Right lane blocked. Expect Delays",
+    "Notes": "4:42 PM, Dec 12 2026 Crash on NB I-15\u00A0at I-11. Right lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895695/attachment_0.jpg",
+    "Latitude": 36.17415371469631,
+    "Longitude": -115.15506505966188
+  },
+  {
+    "UniqueId": 65504,
+    "Timestamp": "2026-12-12 16:44",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Sammy Davis Junior Dr",
+    "Relationship": "before",
+    "CrossStreet": "Mel Torme Way",
+    "Impact": "Left lane blocked.",
+    "Notes": "4:44 PM, Dec 12 2026 Crash on NB Sammy Davis Junior Dr\u00A0before Mel Torme Way. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895729/attachment_0.jpg",
+    "Latitude": 36.126505926051713,
+    "Longitude": -115.17623305320741
   }
 ]
