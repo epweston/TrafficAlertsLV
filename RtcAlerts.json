@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65469,
-    "Timestamp": "2026-12-12 10:37",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Boulder Hwy",
-    "Relationship": "at",
-    "CrossStreet": "Desert Inn Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "10:37 AM, Dec 12 2026 Crash on NB Boulder Hwy\u00A0at Desert Inn Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895021/attachment_0.png",
-    "Latitude": 36.130076181521673,
-    "Longitude": -115.08395114089632
-  },
-  {
-    "UniqueId": 65470,
-    "Timestamp": "2026-12-12 10:39",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Boulder Hwy",
-    "Relationship": "before",
-    "CrossStreet": "Lamb Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "10:39 AM, Dec 12 2026 Crash on NB Boulder Hwy\u00A0before Lamb Blvd. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.130158504547886,
-    "Longitude": -115.08389529420016
-  },
-  {
     "UniqueId": 65471,
     "Timestamp": "2026-12-12 10:51",
     "IncidentType": "Stalled vehicle",
@@ -1384,5 +1356,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895946/attachment_0.png",
     "Latitude": 36.043451719876728,
     "Longitude": -115.18080353736879
+  },
+  {
+    "UniqueId": 65578,
+    "Timestamp": "2026-12-13 10:36",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:36 AM, Dec 13 2026 Stalled vehicle on NB I-11\u00A0at Eastern Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895947/attachment_0.png",
+    "Latitude": 36.167848542478005,
+    "Longitude": -115.11594772338869
+  },
+  {
+    "UniqueId": 65579,
+    "Timestamp": "2026-12-13 10:40",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Decatur Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:40 AM, Dec 13 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0after Decatur Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895949/attachment_0.png",
+    "Latitude": 36.275066093673964,
+    "Longitude": -115.20667091211907
   }
 ]
