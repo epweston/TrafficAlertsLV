@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65455,
-    "Timestamp": "2026-12-12 06:06",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "6:06 AM, Dec 12 2026 Crash on SB I-11\u00A0after Craig Rd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3894961/attachment_0.png",
-    "Latitude": 36.24008509526989,
-    "Longitude": -115.10174274444582
-  },
-  {
     "UniqueId": 65456,
     "Timestamp": "2026-12-12 06:22",
     "IncidentType": "Crash",
@@ -1286,5 +1272,33 @@
     "ImagePath": "",
     "Latitude": 36.136819000000003,
     "Longitude": -115.16177190000001
+  },
+  {
+    "UniqueId": 65548,
+    "Timestamp": "2026-12-13 06:13",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Far Hills Ave",
+    "Impact": "All lanes are blocked. Expect Delays Use other routes",
+    "Notes": "6:13 AM, Dec 13 2026 Crash on NB 215 Western Beltway\u00A0at Far Hills Ave. All lanes are blocked. Expect Delays Use other routes",
+    "ImagePath": "",
+    "Latitude": 36.181486768045396,
+    "Longitude": -115.34132270562058
+  },
+  {
+    "UniqueId": 65549,
+    "Timestamp": "2026-12-13 06:14",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Moapa Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:14 AM, Dec 13 2026 Crash on NB I-15\u00A0at Moapa Rd. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.045907399999997,
+    "Longitude": -115.07242720000001
   }
 ]
