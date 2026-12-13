@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65400,
-    "Timestamp": "2026-12-11 17:03",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:03 PM, Dec 11 2026 Crash on NB I-15\u00A0at Cheyenne Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894831/attachment_0.png",
-    "Latitude": 36.217617875912651,
-    "Longitude": -115.12388861409171
-  },
-  {
-    "UniqueId": 65401,
-    "Timestamp": "2026-12-11 17:06",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:06 PM, Dec 11 2026 Stalled vehicle on NB I-11\u00A0at Charleston Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894812/attachment_0.png",
-    "Latitude": 36.158801293307732,
-    "Longitude": -115.09162008762361
-  },
-  {
     "UniqueId": 65402,
     "Timestamp": "2026-12-11 17:15",
     "IncidentType": "Stalled vehicle",
@@ -1482,5 +1454,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895731/attachment_0.png",
     "Latitude": 36.144563512522332,
     "Longitude": -115.33671498298646
+  },
+  {
+    "UniqueId": 65507,
+    "Timestamp": "2026-12-12 17:03",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "All lanes are blocked. Use other routes",
+    "Notes": "5:03 PM, Dec 12 2026 Crash on SB Nellis Blvd\u00A0after Charleston Blvd. All lanes are blocked. Use other routes",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895732/attachment_0.jpg",
+    "Latitude": 36.158926896541821,
+    "Longitude": -115.06236791610719
+  },
+  {
+    "UniqueId": 65508,
+    "Timestamp": "2026-12-12 17:05",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:05 PM, Dec 12 2026 Stalled vehicle on WB 215 Southern Beltway \u00A0at Jones Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895699/attachment_0.jpg",
+    "Latitude": 36.173872897631313,
+    "Longitude": -115.2240943740902
+  },
+  {
+    "UniqueId": 65509,
+    "Timestamp": "2026-12-12 17:07",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Camero Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "5:07 PM, Dec 12 2026 Crash on NB Decatur Blvd\u00A0at Camero Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895700/attachment_0.jpg",
+    "Latitude": 36.037045300000003,
+    "Longitude": -115.2077692
   }
 ]
