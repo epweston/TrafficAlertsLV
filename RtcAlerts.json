@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65464,
-    "Timestamp": "2026-12-12 08:14",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Boulder Hwy",
-    "Relationship": "at",
-    "CrossStreet": "Indios Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:14 AM, Dec 12 2026 Crash on SB Boulder Hwy\u00A0at Indios Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3894997/attachment_0.png",
-    "Latitude": 36.121496922029827,
-    "Longitude": -115.07415889225509
-  },
-  {
     "UniqueId": 65465,
     "Timestamp": "2026-12-12 09:51",
     "IncidentType": "Crash",
@@ -1258,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895834/attachment_0.png",
     "Latitude": 36.277287800000003,
     "Longitude": -115.2787958
+  },
+  {
+    "UniqueId": 65555,
+    "Timestamp": "2026-12-13 08:30",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Sunset Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:30 AM, Dec 13 2026 Stalled vehicle on NB I-11\u00A0before Sunset Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895851/attachment_0.png",
+    "Latitude": 36.063788769857624,
+    "Longitude": -115.03192757450051
   }
 ]
