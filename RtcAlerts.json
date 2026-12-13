@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65499,
-    "Timestamp": "2026-12-12 15:51",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:51 PM, Dec 12 2026 Stalled vehicle on NB I-11\u00A0at 215 Southern BeltWay. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895721/attachment_0.png",
-    "Latitude": 36.033763127706131,
-    "Longitude": -115.01569752958496
-  },
-  {
     "UniqueId": 65500,
     "Timestamp": "2026-12-12 15:58",
     "IncidentType": "Stalled vehicle",
@@ -1230,5 +1216,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896568/attachment_0.jpg",
     "Latitude": 36.135899162360708,
     "Longitude": -115.09041309356691
+  },
+  {
+    "UniqueId": 65596,
+    "Timestamp": "2026-12-13 15:49",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "before",
+    "CrossStreet": "215 Northern Beltway",
+    "Impact": "Left lane blocked.",
+    "Notes": "3:49 PM, Dec 13 2026 Crash on NB Decatur Blvd\u00A0before 215 Northern Beltway. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896638/attachment_0.jpg",
+    "Latitude": 36.274993402897479,
+    "Longitude": -115.20656351050049
   }
 ]
