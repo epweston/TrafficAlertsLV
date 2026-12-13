@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65474,
-    "Timestamp": "2026-12-12 12:05",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:05 PM, Dec 12 2026 Stalled vehicle on SB I-15\u00A0at Las Vegas Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895049/attachment_0.png",
-    "Latitude": 36.173668758672179,
-    "Longitude": -115.13793117559058
-  },
-  {
-    "UniqueId": 65475,
-    "Timestamp": "2026-12-12 12:10",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Horizon Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:10 PM, Dec 12 2026 Stalled vehicle on SB I-11\u00A0after Horizon Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895077/attachment_0.png",
-    "Latitude": 36.011871323210563,
-    "Longitude": -114.99005374546798
-  },
-  {
-    "UniqueId": 65476,
-    "Timestamp": "2026-12-12 12:12",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Stephanie St",
-    "Relationship": "before",
-    "CrossStreet": "Sunset Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:12 PM, Dec 12 2026 Crash on NB Stephanie St\u00A0before Sunset Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895051/attachment_0.png",
-    "Latitude": 36.063631899999997,
-    "Longitude": -115.046273
-  },
-  {
     "UniqueId": 65477,
     "Timestamp": "2026-12-12 12:21",
     "IncidentType": "Crash",
@@ -1398,5 +1356,19 @@
     "ImagePath": "",
     "Latitude": 36.246848100000001,
     "Longitude": -115.16016639999999
+  },
+  {
+    "UniqueId": 65584,
+    "Timestamp": "2026-12-13 12:19",
+    "IncidentType": "Vehicle on fire",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:19 PM, Dec 13 2026 Vehicle on fire on SB I-15\u00A0at Charleston Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895956/attachment_0.png",
+    "Latitude": 36.15899619479174,
+    "Longitude": -115.16101956367494
   }
 ]
