@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65432,
-    "Timestamp": "2026-12-11 23:40",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Sands Ave",
-    "Relationship": "after",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "2 Left lanes blocked. Expect Delays",
-    "Notes": "11:40 PM, Dec 11 2026 Crash on EB Sands Ave\u00A0after Las Vegas Blvd. 2 Left lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/11/file_attachments/3894909/attachment_0.png",
-    "Latitude": 36.125536599999997,
-    "Longitude": -115.16914730000001
-  },
-  {
     "UniqueId": 65433,
     "Timestamp": "2026-12-11 23:48",
     "IncidentType": "Crash",
@@ -1272,5 +1258,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895757/attachment_0.png",
     "Latitude": 36.1255715,
     "Longitude": -115.1693689
+  },
+  {
+    "UniqueId": 65524,
+    "Timestamp": "2026-12-12 23:36",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "2 Center lanes blocked.",
+    "Notes": "11:36 PM, Dec 12 2026 Crash on SB I-15\u00A0after Flamingo Rd. 2 Center lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895759/attachment_0.png",
+    "Latitude": 36.114494117320874,
+    "Longitude": -115.18065333366396
   }
 ]
