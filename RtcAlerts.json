@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65421,
-    "Timestamp": "2026-12-11 20:40",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Vista Run Dr",
-    "Relationship": "at",
-    "CrossStreet": "Alta Dr",
-    "Impact": "Left lane blocked.",
-    "Notes": "8:40 PM, Dec 11 2026 Crash on SB Vista Run Dr\u00A0at Alta Dr. Left lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.172063299999998,
-    "Longitude": -115.3519999
-  },
-  {
     "UniqueId": 65422,
     "Timestamp": "2026-12-11 21:11",
     "IncidentType": "Crash",
@@ -1342,5 +1328,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895749/attachment_0.jpg",
     "Latitude": 36.269200300000001,
     "Longitude": -115.2071053
+  },
+  {
+    "UniqueId": 65518,
+    "Timestamp": "2026-12-12 21:03",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Center lane blocked.",
+    "Notes": "9:03 PM, Dec 12 2026 Stalled vehicle on NB I-11\u00A0at Cheyenne Ave Off Ramp. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895751/attachment_0.png",
+    "Latitude": 36.218340499999996,
+    "Longitude": -115.2466541
+  },
+  {
+    "UniqueId": 65519,
+    "Timestamp": "2026-12-12 21:05",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Flamingo Rd",
+    "Relationship": "after",
+    "CrossStreet": "Arville St 2",
+    "Impact": "",
+    "Notes": "9:05 PM, Dec 12 2026 Crash on WB Flamingo Rd\u00A0after Arville St. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895743/attachment_0.png",
+    "Latitude": 36.115612499999997,
+    "Longitude": -115.1994991
   }
 ]
