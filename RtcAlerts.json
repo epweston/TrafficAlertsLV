@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65580,
-    "Timestamp": "2026-12-13 10:56",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Exit 76 B- Ramp to I-15 North Closed",
-    "Notes": "10:56 AM, Dec 13 2026 Crash on NB I-11\u00A0at I-15. Exit 76 B- Ramp to I-15 North Closed",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895951/attachment_0.jpg",
-    "Latitude": 36.174201411171254,
-    "Longitude": -115.1549688891995
-  },
-  {
     "UniqueId": 65581,
     "Timestamp": "2026-12-13 11:20",
     "IncidentType": "Crash",
@@ -1244,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897482/attachment_0.png",
     "Latitude": 36.085973850000002,
     "Longitude": -115.18076596
+  },
+  {
+    "UniqueId": 65671,
+    "Timestamp": "2026-12-14 10:56",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Craig Rd",
+    "Relationship": "before",
+    "CrossStreet": "I-11",
+    "Impact": "Center lane blocked.",
+    "Notes": "10:56 AM, Dec 14 2026 Crash on EB Craig Rd\u00A0before I-11. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897474/attachment_0.jpg",
+    "Latitude": 36.240389716124611,
+    "Longitude": -115.24673541911851
   }
 ]
