@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65581,
-    "Timestamp": "2026-12-13 11:20",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Lone Mountain Rd",
-    "Relationship": "at",
-    "CrossStreet": "Camino Ranch Parkway",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "11:20 AM, Dec 13 2026 Crash on WB Lone Mountain Rd\u00A0at Camino Ranch Parkway. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895955/attachment_0.png",
-    "Latitude": 36.246848100000001,
-    "Longitude": -115.16016639999999
-  },
-  {
     "UniqueId": 65582,
     "Timestamp": "2026-12-13 11:46",
     "IncidentType": "Stalled vehicle",
@@ -1258,5 +1244,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897512/attachment_0.png",
     "Latitude": 35.780638833212116,
     "Longitude": -115.32829409722736
+  },
+  {
+    "UniqueId": 65673,
+    "Timestamp": "2026-12-14 11:31",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Stewart Ave",
+    "Relationship": "after",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "11:31 AM, Dec 14 2026 Crash on EB Stewart Ave\u00A0after Eastern Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897551/attachment_0.png",
+    "Latitude": 36.1665621,
+    "Longitude": -115.11585959999999
+  },
+  {
+    "UniqueId": 65674,
+    "Timestamp": "2026-12-14 11:32",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Us-95",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:32 AM, Dec 14 2026 Stalled vehicle on SB I-11\u00A0after US-95. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897556/attachment_0.jpg",
+    "Latitude": 36.121397100000003,
+    "Longitude": -115.0831993
   }
 ]
