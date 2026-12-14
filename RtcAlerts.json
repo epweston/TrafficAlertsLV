@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65589,
-    "Timestamp": "2026-12-13 14:33",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "2:33 PM, Dec 13 2026 Stalled vehicle on NB I-11\u00A0before Decatur Blvd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896632/attachment_0.png",
-    "Latitude": 36.173486845471338,
-    "Longitude": -115.20597436933767
-  },
-  {
     "UniqueId": 65590,
     "Timestamp": "2026-12-13 15:31",
     "IncidentType": "Crash",
@@ -1398,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898456/attachment_0.png",
     "Latitude": 36.056949000000003,
     "Longitude": -115.1184136
+  },
+  {
+    "UniqueId": 65691,
+    "Timestamp": "2026-12-14 14:42",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "2:42 PM, Dec 14 2026 Crash on SB Decatur Blvd\u00A0after Rancho Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898494/attachment_0.png",
+    "Latitude": 36.209657399999998,
+    "Longitude": -115.2053971
   }
 ]
