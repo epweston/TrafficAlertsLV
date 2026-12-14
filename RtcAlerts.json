@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65582,
-    "Timestamp": "2026-12-13 11:46",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Washington Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:46 AM, Dec 13 2026 Stalled vehicle on SB I-15\u00A0at Washington Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895942/attachment_0.png",
-    "Latitude": 36.18108189032673,
-    "Longitude": -115.14517307281496
-  },
-  {
     "UniqueId": 65583,
     "Timestamp": "2026-12-13 11:54",
     "IncidentType": "Crash",
@@ -1286,5 +1272,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897621/attachment_0.jpg",
     "Latitude": 36.248034799999999,
     "Longitude": -115.30620089999999
+  },
+  {
+    "UniqueId": 65676,
+    "Timestamp": "2026-12-14 11:46",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15 On Transiti",
+    "Relationship": "from",
+    "CrossStreet": "215 Beltway At Russell Rd",
+    "Impact": "Left lanes blocked.",
+    "Notes": "11:46 AM, Dec 14 2026 Crash on NB I-15 on Transition ramp from 215 Beltway at Russell Rd. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897575/attachment_0.jpg",
+    "Latitude": 36.162990899999997,
+    "Longitude": -115.1604596
+  },
+  {
+    "UniqueId": 65677,
+    "Timestamp": "2026-12-14 11:48",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Washington Ave",
+    "Relationship": "before",
+    "CrossStreet": "Bruce St",
+    "Impact": "",
+    "Notes": "11:48 AM, Dec 14 2026 Crash on EB Washington Ave\u00A0before Bruce St. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897629/attachment_0.jpg",
+    "Latitude": 36.181257299999999,
+    "Longitude": -115.1250246
   }
 ]
