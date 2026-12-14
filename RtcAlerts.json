@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65554,
-    "Timestamp": "2026-12-13 08:07",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Centennial Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Grand Montecito Pkwy",
-    "Impact": "Intersection partially blocked",
-    "Notes": "8:07 AM, Dec 13 2026 Crash on WB Centennial Pkwy\u00A0at Grand Montecito Pkwy. Intersection partially blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895834/attachment_0.png",
-    "Latitude": 36.277287800000003,
-    "Longitude": -115.2787958
-  },
-  {
     "UniqueId": 65555,
     "Timestamp": "2026-12-13 08:30",
     "IncidentType": "Stalled vehicle",
@@ -1300,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897145/attachment_0.png",
     "Latitude": 36.100677398719725,
     "Longitude": -115.1805353164673
+  },
+  {
+    "UniqueId": 65657,
+    "Timestamp": "2026-12-14 08:15",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Reno Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:15 AM, Dec 14 2026 Crash on NB Las Vegas Blvd\u00A0before Reno Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897170/attachment_0.jpg",
+    "Latitude": 36.0973884,
+    "Longitude": -115.17282059999999
   }
 ]
