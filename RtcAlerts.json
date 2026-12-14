@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65547,
-    "Timestamp": "2026-12-13 06:02",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Circus Circus Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:02 AM, Dec 13 2026 Crash on SB Las Vegas Blvd\u00A0before Circus Circus Dr. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.136819000000003,
-    "Longitude": -115.16177190000001
-  },
-  {
     "UniqueId": 65548,
     "Timestamp": "2026-12-13 06:13",
     "IncidentType": "Crash",
@@ -1160,5 +1146,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896869/attachment_0.png",
     "Latitude": 36.04604550983511,
     "Longitude": -115.02263862305127
+  },
+  {
+    "UniqueId": 65639,
+    "Timestamp": "2026-12-14 05:59",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Decatur Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:59 AM, Dec 14 2026 Crash on WB 215 Southern Beltway\u00A0at Decatur Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896892/attachment_0.png",
+    "Latitude": 36.275066093673964,
+    "Longitude": -115.20667091211907
   }
 ]
