@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65588,
-    "Timestamp": "2026-12-13 13:58",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Rome Blvd",
-    "Impact": "Right lanes blocked.",
-    "Notes": "1:58 PM, Dec 13 2026 Crash on SB Decatur Blvd\u00A0after Rome Blvd. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896629/attachment_0.png",
-    "Latitude": 36.2801373,
-    "Longitude": -115.2066833
-  },
-  {
     "UniqueId": 65589,
     "Timestamp": "2026-12-13 14:33",
     "IncidentType": "Stalled vehicle",
@@ -1384,5 +1370,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898393/attachment_0.png",
     "Latitude": 36.057356226354429,
     "Longitude": -115.14068558631651
+  },
+  {
+    "UniqueId": 65689,
+    "Timestamp": "2026-12-14 14:04",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Buffalo Dr",
+    "Relationship": "at",
+    "CrossStreet": "Pirates Cove Rd",
+    "Impact": "Left-turn lane blocked.",
+    "Notes": "2:04 PM, Dec 14 2026 Crash on NB Buffalo Dr\u00A0at Pirates Cove Rd. Left-turn lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898420/attachment_0.jpg",
+    "Latitude": 36.175862899999998,
+    "Longitude": -115.2596829
   }
 ]
