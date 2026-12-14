@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65530,
-    "Timestamp": "2026-12-13 03:13",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Hacienda Ave",
-    "Relationship": "at",
-    "CrossStreet": "Lindell Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:13 AM, Dec 13 2026 Crash on WB Hacienda Ave\u00A0at Lindell Rd. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.093176300000003,
-    "Longitude": -115.2165763
-  },
-  {
     "UniqueId": 65531,
     "Timestamp": "2026-12-13 03:21",
     "IncidentType": "Crash",
@@ -1272,5 +1258,19 @@
     "ImagePath": "",
     "Latitude": 36.020210300000002,
     "Longitude": -115.2657016
+  },
+  {
+    "UniqueId": 65630,
+    "Timestamp": "2026-12-14 03:15",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Craig Rd",
+    "Relationship": "at",
+    "CrossStreet": "Fifth St All Lanes Are",
+    "Impact": "Expect Delays Use other routes",
+    "Notes": "3:15 AM, Dec 14 2026 Crash on EB Craig Rd\u00A0at Fifth St. All lanes are blocked. Expect Delays Use other routes",
+    "ImagePath": "",
+    "Latitude": 36.2397049,
+    "Longitude": -115.13429979999999
   }
 ]
