@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65502,
-    "Timestamp": "2026-12-12 16:39",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "5Th St",
-    "Relationship": "at",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:39 PM, Dec 12 2026 Crash on NB 5th St\u00A0at Craig Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895726/attachment_0.jpg",
-    "Latitude": 36.2397049,
-    "Longitude": -115.13429979999999
-  },
-  {
     "UniqueId": 65503,
     "Timestamp": "2026-12-12 16:42",
     "IncidentType": "Crash",
@@ -1230,5 +1216,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896573/attachment_0.png",
     "Latitude": 36.15899619479174,
     "Longitude": -115.16101956367494
+  },
+  {
+    "UniqueId": 65599,
+    "Timestamp": "2026-12-13 16:35",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Horizon Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:35 PM, Dec 13 2026 Stalled vehicle on SB I-11\u00A0after Horizon Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896641/attachment_0.png",
+    "Latitude": 36.011871323210563,
+    "Longitude": -114.99005374546798
   }
 ]
