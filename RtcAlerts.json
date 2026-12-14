@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65517,
-    "Timestamp": "2026-12-12 20:27",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:27 PM, Dec 12 2026 Crash on SB Decatur Blvd\u00A0at 215 Southern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895749/attachment_0.jpg",
-    "Latitude": 36.269200300000001,
-    "Longitude": -115.2071053
-  },
-  {
     "UniqueId": 65518,
     "Timestamp": "2026-12-12 21:03",
     "IncidentType": "Stalled vehicle",
@@ -1188,5 +1174,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896591/attachment_0.png",
     "Latitude": 36.085973850000002,
     "Longitude": -115.18076596
+  },
+  {
+    "UniqueId": 65611,
+    "Timestamp": "2026-12-13 20:29",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Sunset Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:29 PM, Dec 13 2026 Stalled vehicle on SB 215 Western Beltway\u00A0before Sunset Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896659/attachment_0.png",
+    "Latitude": 36.070274645187922,
+    "Longitude": -115.28855877956086
   }
 ]
