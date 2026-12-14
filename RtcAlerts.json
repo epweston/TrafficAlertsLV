@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65543,
-    "Timestamp": "2026-12-13 05:11",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Moapa Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:11 AM, Dec 13 2026 Crash on NB I-15\u00A0at Moapa Rd. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": 36.045907399999997,
-    "Longitude": -115.07242720000001
-  },
-  {
-    "UniqueId": 65544,
-    "Timestamp": "2026-12-13 05:11",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "Martin L King Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:11 AM, Dec 13 2026 Crash on EB Cheyenne Ave\u00A0at Martin L King Blvd. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.217751300000003,
-    "Longitude": -115.1611446
-  },
-  {
-    "UniqueId": 65545,
-    "Timestamp": "2026-12-13 05:27",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Bruce Woodbury Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Far Hills Ave",
-    "Impact": "All lanes are blocked. Expect Delays",
-    "Notes": "5:27 AM, Dec 13 2026 Crash on SB Bruce Woodbury Beltway\u00A0at Far Hills Ave. All lanes are blocked. Expect Delays",
-    "ImagePath": "",
-    "Latitude": 36.181462872111474,
-    "Longitude": -115.34131955177595
-  },
-  {
-    "UniqueId": 65546,
-    "Timestamp": "2026-12-13 05:44",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "Lake Mead Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:44 AM, Dec 13 2026 Stalled vehicle on SB Lake Mead Pkwy\u00A0at I-11. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895844/attachment_0.png",
-    "Latitude": 36.033625694401444,
-    "Longitude": -115.0147810107534
-  },
-  {
     "UniqueId": 65547,
     "Timestamp": "2026-12-13 06:02",
     "IncidentType": "Crash",
@@ -1188,5 +1132,19 @@
     "ImagePath": "",
     "Latitude": 36.2397049,
     "Longitude": -115.13429979999999
+  },
+  {
+    "UniqueId": 65637,
+    "Timestamp": "2026-12-14 05:45",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:45 AM, Dec 14 2026 Stalled vehicle on SB I-11\u00A0after Flamingo Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896863/attachment_0.png",
+    "Latitude": 36.11502744006151,
+    "Longitude": -115.08282365906119
   }
 ]
