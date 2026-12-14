@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65548,
-    "Timestamp": "2026-12-13 06:13",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Far Hills Ave",
-    "Impact": "All lanes are blocked. Expect Delays Use other routes",
-    "Notes": "6:13 AM, Dec 13 2026 Crash on NB 215 Western Beltway\u00A0at Far Hills Ave. All lanes are blocked. Expect Delays Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.181486768045396,
-    "Longitude": -115.34132270562058
-  },
-  {
-    "UniqueId": 65549,
-    "Timestamp": "2026-12-13 06:14",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Moapa Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:14 AM, Dec 13 2026 Crash on NB I-15\u00A0at Moapa Rd. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": 36.045907399999997,
-    "Longitude": -115.07242720000001
-  },
-  {
-    "UniqueId": 65550,
-    "Timestamp": "2026-12-13 06:15",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Pkwy",
-    "Relationship": "after",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:15 AM, Dec 13 2026 Stalled vehicle on EB Lake Mead Pkwy\u00A0after I-11. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.033625694401444,
-    "Longitude": -115.0147810107534
-  },
-  {
     "UniqueId": 65551,
     "Timestamp": "2026-12-13 06:22",
     "IncidentType": "Stalled vehicle",
@@ -1188,5 +1146,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896925/attachment_0.jpg",
     "Latitude": 36.056949000000003,
     "Longitude": -115.1184136
+  },
+  {
+    "UniqueId": 65642,
+    "Timestamp": "2026-12-14 06:09",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "I-15",
+    "Impact": "Gore blocked.",
+    "Notes": "6:09 AM, Dec 14 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0before I-15. Gore blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896911/attachment_0.jpg",
+    "Latitude": 36.063556878517637,
+    "Longitude": -115.18083173887375
+  },
+  {
+    "UniqueId": 65643,
+    "Timestamp": "2026-12-14 06:12",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Paradise Rd",
+    "Impact": "2 Right lanes blocked.",
+    "Notes": "6:12 AM, Dec 14 2026 Crash on SB Sahara Ave\u00A0at Paradise Rd. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896931/attachment_0.png",
+    "Latitude": 36.143606130000002,
+    "Longitude": -115.15479685
   }
 ]
