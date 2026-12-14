@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65562,
-    "Timestamp": "2026-12-13 09:13",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right lanes blocked.",
-    "Notes": "9:13 AM, Dec 13 2026 Crash on SB I-15\u00A0after Flamingo Rd. Right lanes blocked.",
-    "ImagePath": "",
-    "Latitude": 36.114494117320874,
-    "Longitude": -115.18065333366396
-  },
-  {
-    "UniqueId": 65572,
-    "Timestamp": "2026-12-13 09:34",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:34 AM, Dec 13 2026 Stalled vehicle on SB I-11\u00A0at Tropicana Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3895876/attachment_0.png",
-    "Latitude": 36.100573374055692,
-    "Longitude": -115.18049240112306
-  },
-  {
     "UniqueId": 65573,
     "Timestamp": "2026-12-13 09:44",
     "IncidentType": "Crash",
@@ -1230,5 +1202,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897254/attachment_0.jpg",
     "Latitude": 36.217340299999996,
     "Longitude": -115.2073862
+  },
+  {
+    "UniqueId": 65661,
+    "Timestamp": "2026-12-14 09:32",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Bonneville Ave",
+    "Relationship": "after",
+    "CrossStreet": "6Th St",
+    "Impact": "",
+    "Notes": "9:32 AM, Dec 14 2026 Crash on EB Bonneville Ave\u00A0after 6th St. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897308/attachment_0.png",
+    "Latitude": 36.162938099999998,
+    "Longitude": -115.1433423
   }
 ]
