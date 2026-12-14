@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65510,
-    "Timestamp": "2026-12-12 17:23",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Via Romantico St",
-    "Impact": "",
-    "Notes": "5:23 PM, Dec 12 2026 Crash on NB Eastern Ave\u00A0at Via Romantico St. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895735/attachment_0.png",
-    "Latitude": 36.047849800000002,
-    "Longitude": -115.1182027
-  },
-  {
-    "UniqueId": 65511,
-    "Timestamp": "2026-12-12 17:26",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "on-ramp. Right lane blocked.",
-    "Notes": "5:26 PM, Dec 12 2026 Crash on NB I-11\u00A0at Tropicana Ave. on-ramp. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/12/file_attachments/3895744/attachment_0.jpg",
-    "Latitude": 36.100573374055692,
-    "Longitude": -115.18049240112306
-  },
-  {
     "UniqueId": 65512,
     "Timestamp": "2026-12-12 18:16",
     "IncidentType": "Crash",
@@ -1160,5 +1132,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896642/attachment_0.png",
     "Latitude": 36.1812288,
     "Longitude": -115.1879995
+  },
+  {
+    "UniqueId": 65602,
+    "Timestamp": "2026-12-13 17:23",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:23 PM, Dec 13 2026 Stalled vehicle on SB I-15\u00A0at Craig Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896580/attachment_0.png",
+    "Latitude": 36.240197551211345,
+    "Longitude": -115.10190368118145
+  },
+  {
+    "UniqueId": 65603,
+    "Timestamp": "2026-12-13 17:26",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:26 PM, Dec 13 2026 Stalled vehicle on NB I-11\u00A0after Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896645/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
   }
 ]
