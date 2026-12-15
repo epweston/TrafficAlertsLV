@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65643,
-    "Timestamp": "2026-12-14 06:12",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "at",
-    "CrossStreet": "Paradise Rd",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "6:12 AM, Dec 14 2026 Crash on SB Sahara Ave\u00A0at Paradise Rd. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896931/attachment_0.png",
-    "Latitude": 36.143606130000002,
-    "Longitude": -115.15479685
-  },
-  {
     "UniqueId": 65644,
     "Timestamp": "2026-12-14 06:16",
     "IncidentType": "Crash",
@@ -1496,5 +1482,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898891/attachment_0.jpg",
     "Latitude": 36.174201411171254,
     "Longitude": -115.1549688891995
+  },
+  {
+    "UniqueId": 65753,
+    "Timestamp": "2026-12-15 06:09",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Boulder Hwy",
+    "Relationship": "before",
+    "CrossStreet": "Horizon Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:09 AM, Dec 15 2026 Crash on SB Boulder Hwy\u00A0before Horizon Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898894/attachment_0.png",
+    "Latitude": 36.014086499999998,
+    "Longitude": -114.9536061
   }
 ]
