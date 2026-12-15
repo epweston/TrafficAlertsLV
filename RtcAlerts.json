@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65602,
-    "Timestamp": "2026-12-13 17:23",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:23 PM, Dec 13 2026 Stalled vehicle on SB I-15\u00A0at Craig Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896580/attachment_0.png",
-    "Latitude": 36.240197551211345,
-    "Longitude": -115.10190368118145
-  },
-  {
     "UniqueId": 65603,
     "Timestamp": "2026-12-13 17:26",
     "IncidentType": "Stalled vehicle",
@@ -1524,5 +1510,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898618/attachment_0.png",
     "Latitude": 36.063514658779816,
     "Longitude": -115.1723385276652
+  },
+  {
+    "UniqueId": 65713,
+    "Timestamp": "2026-12-14 17:19",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "at",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Center lane blocked. Expect Delays",
+    "Notes": "5:19 PM, Dec 14 2026 Crash on SB Sunset Rd\u00A0at Rainbow Blvd. Center lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898627/attachment_0.png",
+    "Latitude": 36.070575699999999,
+    "Longitude": -115.24242940000001
+  },
+  {
+    "UniqueId": 65714,
+    "Timestamp": "2026-12-14 17:20",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:20 PM, Dec 14 2026 Stalled vehicle on SB I-11\u00A0before Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898628/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
+  },
+  {
+    "UniqueId": 65715,
+    "Timestamp": "2026-12-14 17:22",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Summerlin Pkwy",
+    "Relationship": "before",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:22 PM, Dec 14 2026 Crash on EB Summerlin Pkwy\u00A0before Buffalo Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898630/attachment_0.png",
+    "Latitude": 36.178483896259188,
+    "Longitude": -115.25997161865236
   }
 ]
