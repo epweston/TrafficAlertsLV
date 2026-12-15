@@ -1,75 +1,5 @@
 [
   {
-    "UniqueId": 65636,
-    "Timestamp": "2026-12-14 05:01",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Craig Rd",
-    "Relationship": "at",
-    "CrossStreet": "Fifth St All Lanes Are",
-    "Impact": "Expect Delays Use other routes",
-    "Notes": "5:01 AM, Dec 14 2026 Crash on EB Craig Rd\u00A0at Fifth St. All lanes are blocked. Expect Delays Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.2397049,
-    "Longitude": -115.13429979999999
-  },
-  {
-    "UniqueId": 65637,
-    "Timestamp": "2026-12-14 05:45",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:45 AM, Dec 14 2026 Stalled vehicle on SB I-11\u00A0after Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896863/attachment_0.png",
-    "Latitude": 36.11502744006151,
-    "Longitude": -115.08282365906119
-  },
-  {
-    "UniqueId": 65638,
-    "Timestamp": "2026-12-14 05:48",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Auto Show Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:48 AM, Dec 14 2026 Stalled vehicle on SB I-11\u00A0before Auto Show Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896869/attachment_0.png",
-    "Latitude": 36.04604550983511,
-    "Longitude": -115.02263862305127
-  },
-  {
-    "UniqueId": 65639,
-    "Timestamp": "2026-12-14 05:59",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:59 AM, Dec 14 2026 Crash on WB 215 Southern Beltway\u00A0at Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896892/attachment_0.png",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
-    "UniqueId": 65640,
-    "Timestamp": "2026-12-14 06:04",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "St Rose Pkwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:04 AM, Dec 14 2026 Crash on SB Las Vegas Blvd\u00A0at St Rose Pkwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896906/attachment_0.jpg",
-    "Latitude": 35.965910958046543,
-    "Longitude": -115.17285344363151
-  },
-  {
     "UniqueId": 65641,
     "Timestamp": "2026-12-14 06:07",
     "IncidentType": "Crash",
@@ -1566,5 +1496,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898800/attachment_0.png",
     "Latitude": 36.18108189032673,
     "Longitude": -115.14517307281496
+  },
+  {
+    "UniqueId": 65751,
+    "Timestamp": "2026-12-15 05:57",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "5:57 AM, Dec 15 2026 Crash on NB Eastern Ave\u00A0at Russell Rd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898879/attachment_0.jpg",
+    "Latitude": 36.086265099999999,
+    "Longitude": -115.11888639999999
   }
 ]
