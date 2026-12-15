@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65600,
-    "Timestamp": "2026-12-13 17:08",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "3 Right lanes blocked. Expect Delays",
-    "Notes": "5:08 PM, Dec 13 2026 Crash on NB Decatur Blvd\u00A0before Sahara Ave. 3 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896578/attachment_0.png",
-    "Latitude": 36.144511529274723,
-    "Longitude": -115.2082051186522
-  },
-  {
     "UniqueId": 65601,
     "Timestamp": "2026-12-13 17:10",
     "IncidentType": "Crash",
@@ -1482,5 +1468,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898594/attachment_0.jpg",
     "Latitude": 36.158945099999997,
     "Longitude": -115.29135580000001
+  },
+  {
+    "UniqueId": 65708,
+    "Timestamp": "2026-12-14 17:04",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Center lane blocked. Expect Delays",
+    "Notes": "5:04 PM, Dec 14 2026 Crash on NB I-15\u00A0after Sahara Ave. Center lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898599/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 65709,
+    "Timestamp": "2026-12-14 17:08",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Center lane blocked. Expect Delays",
+    "Notes": "5:08 PM, Dec 14 2026 Crash on NB I-15\u00A0at Sahara Ave. Center lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898621/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
   }
 ]
