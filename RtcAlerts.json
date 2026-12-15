@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65651,
-    "Timestamp": "2026-12-14 07:11",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rock Springs Dr",
-    "Relationship": "after",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:11 AM, Dec 14 2026 Crash on SB Rock Springs Dr\u00A0after Lake Mead Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897045/attachment_0.png",
-    "Latitude": 36.196109700000001,
-    "Longitude": -115.2470922
-  },
-  {
-    "UniqueId": 65652,
-    "Timestamp": "2026-12-14 07:16",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "after",
-    "CrossStreet": "I-11",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:16 AM, Dec 14 2026 Stalled vehicle on WB Summerlin Pkwy\u00A0after I-11. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897050/attachment_0.png",
-    "Latitude": 36.176691302008486,
-    "Longitude": -115.24369620296332
-  },
-  {
     "UniqueId": 65653,
     "Timestamp": "2026-12-14 07:32",
     "IncidentType": "Crash",
@@ -1524,5 +1496,33 @@
     "ImagePath": "",
     "Latitude": 36.014086499999998,
     "Longitude": -114.9536061
+  },
+  {
+    "UniqueId": 65762,
+    "Timestamp": "2026-12-15 07:20",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:20 AM, Dec 15 2026 Crash on NB I-15\u00A0at Sahara Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899020/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 65763,
+    "Timestamp": "2026-12-15 07:21",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Craig Rd",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "2 Right lanes blocked. Expect Delays",
+    "Notes": "7:21 AM, Dec 15 2026 Crash on WB Craig Rd\u00A0at I-15. 2 Right lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899044/attachment_0.jpg",
+    "Latitude": 36.240214888276881,
+    "Longitude": -115.10188763197212
   }
 ]
