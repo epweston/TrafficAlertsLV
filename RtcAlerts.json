@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65666,
-    "Timestamp": "2026-12-14 10:13",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "at",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Left lanes blocked.",
-    "Notes": "10:13 AM, Dec 14 2026 Crash on EB Flamingo Rd\u00A0at 215 Western Beltway. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897384/attachment_0.png",
-    "Latitude": 36.115079025217497,
-    "Longitude": -115.30254383728953
-  },
-  {
     "UniqueId": 65667,
     "Timestamp": "2026-12-14 10:26",
     "IncidentType": "Stalled vehicle",
@@ -1608,5 +1594,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899370/attachment_0.jpg",
     "Latitude": 36.193165999999998,
     "Longitude": -115.32371600000001
+  },
+  {
+    "UniqueId": 65784,
+    "Timestamp": "2026-12-15 10:15",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:15 AM, Dec 15 2026 Stalled vehicle on SB I-15\u00A0at Cheyenne Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899373/attachment_0.png",
+    "Latitude": 36.217617875912651,
+    "Longitude": -115.12388861409171
   }
 ]
