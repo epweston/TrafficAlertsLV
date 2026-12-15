@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65657,
-    "Timestamp": "2026-12-14 08:15",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Reno Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:15 AM, Dec 14 2026 Crash on NB Las Vegas Blvd\u00A0before Reno Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897170/attachment_0.jpg",
-    "Latitude": 36.0973884,
-    "Longitude": -115.17282059999999
-  },
-  {
     "UniqueId": 65658,
     "Timestamp": "2026-12-14 08:58",
     "IncidentType": "Stalled vehicle",
@@ -1566,5 +1552,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899118/attachment_0.jpg",
     "Latitude": 36.158926896541821,
     "Longitude": -115.06236791610719
+  },
+  {
+    "UniqueId": 65772,
+    "Timestamp": "2026-12-15 08:42",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:42 AM, Dec 15 2026 Stalled vehicle on SB I-15\u00A0at Sahara Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899138/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
   }
 ]
