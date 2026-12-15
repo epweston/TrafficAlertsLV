@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65615,
-    "Timestamp": "2026-12-13 21:03",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Nellis Blvd",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "9:03 PM, Dec 13 2026 Crash on EB Charleston Blvd\u00A0after Nellis Blvd. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896665/attachment_0.jpg",
-    "Latitude": 36.159022199050931,
-    "Longitude": -115.06231964997782
-  },
-  {
-    "UniqueId": 65616,
-    "Timestamp": "2026-12-13 21:06",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15 Cd Rd",
-    "Relationship": "before",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:06 PM, Dec 13 2026 Stalled vehicle on SB I-15 CD Rd before Charleston Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896666/attachment_0.png",
-    "Latitude": 36.159090499999998,
-    "Longitude": -115.2607228
-  },
-  {
     "UniqueId": 65617,
     "Timestamp": "2026-12-13 21:33",
     "IncidentType": "Crash",
@@ -1650,5 +1622,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898696/attachment_0.png",
     "Latitude": 36.196054784798598,
     "Longitude": -115.24447712475862
+  },
+  {
+    "UniqueId": 65735,
+    "Timestamp": "2026-12-14 21:12",
+    "IncidentType": "Structure fire",
+    "Direction": "SB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "at",
+    "CrossStreet": "4Th St All Lanes Are",
+    "Impact": "Use other routes",
+    "Notes": "9:12 PM, Dec 14 2026 Structure fire on SB Las Vegas Blvd\u00A0at 4th St. All lanes are blocked. Use other routes",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898715/attachment_0.png",
+    "Latitude": 36.153303700000002,
+    "Longitude": -115.1510431
   }
 ]
