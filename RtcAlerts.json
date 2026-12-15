@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65623,
-    "Timestamp": "2026-12-13 23:45",
-    "IncidentType": "UPDATE: Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Lamb Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "All lanes are now open.",
-    "Notes": "11:45 PM, Dec 13 2026 UPDATE: Crash on NB Lamb Blvd\u00A0after Lake Mead Blvd. All lanes are now open.",
-    "ImagePath": "",
-    "Latitude": 36.195577399999998,
-    "Longitude": -115.0800359
-  },
-  {
-    "UniqueId": 65624,
-    "Timestamp": "2026-12-13 23:45",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:45 PM, Dec 13 2026 Stalled vehicle on SB I-15\u00A0at Tropicana Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896702/attachment_0.png",
-    "Latitude": 36.100677398719725,
-    "Longitude": -115.1805353164673
-  },
-  {
     "UniqueId": 65625,
     "Timestamp": "2026-12-14 02:09",
     "IncidentType": "Crash",
@@ -1622,5 +1594,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898744/attachment_0.png",
     "Latitude": 36.100703197714246,
     "Longitude": -115.18067308407682
+  },
+  {
+    "UniqueId": 65741,
+    "Timestamp": "2026-12-15 01:19",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Craig Rd",
+    "Relationship": "at",
+    "CrossStreet": "Revere St",
+    "Impact": "Expect Delays",
+    "Notes": "1:19 AM, Dec 15 2026 Crash on EB Craig Rd\u00A0at Revere St. Right lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898753/attachment_0.png",
+    "Latitude": 36.239314499999999,
+    "Longitude": -115.15298180000001
   }
 ]
