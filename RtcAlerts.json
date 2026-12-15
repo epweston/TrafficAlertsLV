@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65683,
-    "Timestamp": "2026-12-14 12:32",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "to",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:32 PM, Dec 14 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0to I-15. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 65684,
     "Timestamp": "2026-12-14 12:45",
     "IncidentType": "Crash",
@@ -1468,5 +1454,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899704/attachment_0.png",
     "Latitude": 35.977797807041192,
     "Longitude": -115.15525817871095
+  },
+  {
+    "UniqueId": 65791,
+    "Timestamp": "2026-12-15 12:36",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Washington Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:36 PM, Dec 15 2026 Stalled vehicle on SB I-15\u00A0before Washington Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899792/attachment_0.png",
+    "Latitude": 36.18108189032673,
+    "Longitude": -115.14517307281496
   }
 ]
