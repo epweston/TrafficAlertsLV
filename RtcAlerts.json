@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65653,
-    "Timestamp": "2026-12-14 07:32",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Boulder Hwy",
-    "Impact": "Left lanes blocked.",
-    "Notes": "7:32 AM, Dec 14 2026 Crash on NB I-11\u00A0after Boulder Hwy. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897058/attachment_0.jpg",
-    "Latitude": 36.135899162360708,
-    "Longitude": -115.09041309356691
-  },
-  {
     "UniqueId": 65654,
     "Timestamp": "2026-12-14 07:58",
     "IncidentType": "Crash",
@@ -1524,5 +1510,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899044/attachment_0.jpg",
     "Latitude": 36.240214888276881,
     "Longitude": -115.10188763197212
+  },
+  {
+    "UniqueId": 65764,
+    "Timestamp": "2026-12-15 07:32",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Las Vegas Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Bruner Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "7:32 AM, Dec 15 2026 Crash on SB Las Vegas Blvd\u00A0at Bruner Ave. Left lane blocked.",
+    "ImagePath": "",
+    "Latitude": 35.9698347,
+    "Longitude": -115.1727491
   }
 ]
