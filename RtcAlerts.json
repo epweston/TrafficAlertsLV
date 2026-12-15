@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65649,
-    "Timestamp": "2026-12-14 06:42",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:42 AM, Dec 14 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0after Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896989/attachment_0.jpg",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
     "UniqueId": 65650,
     "Timestamp": "2026-12-14 06:46",
     "IncidentType": "Stalled vehicle",
@@ -1496,5 +1482,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898945/attachment_0.png",
     "Latitude": 36.042627600123957,
     "Longitude": -115.13402582473329
+  },
+  {
+    "UniqueId": 65758,
+    "Timestamp": "2026-12-15 06:37",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Boulder Hwy",
+    "Relationship": "before",
+    "CrossStreet": "Horizon Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:37 AM, Dec 15 2026 Crash on SB Boulder Hwy\u00A0before Horizon Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898961/attachment_0.png",
+    "Latitude": 36.014086499999998,
+    "Longitude": -114.9536061
   }
 ]
