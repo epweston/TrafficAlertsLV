@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65658,
-    "Timestamp": "2026-12-14 08:58",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Mile 59",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "8:58 AM, Dec 14 2026 Stalled vehicle on NB I-15\u00A0after Mile 59. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897246/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
-    "UniqueId": 65659,
-    "Timestamp": "2026-12-14 09:03",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:03 AM, Dec 14 2026 Crash on SB Decatur Blvd\u00A0at Cheyenne Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897254/attachment_0.jpg",
-    "Latitude": 36.217340299999996,
-    "Longitude": -115.2073862
-  },
-  {
-    "UniqueId": 65661,
-    "Timestamp": "2026-12-14 09:32",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Bonneville Ave",
-    "Relationship": "after",
-    "CrossStreet": "6Th St",
-    "Impact": "",
-    "Notes": "9:32 AM, Dec 14 2026 Crash on EB Bonneville Ave\u00A0after 6th St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897308/attachment_0.png",
-    "Latitude": 36.162938099999998,
-    "Longitude": -115.1433423
-  },
-  {
-    "UniqueId": 65662,
-    "Timestamp": "2026-12-14 09:40",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Lamb Blvd",
-    "Impact": "3 Left lanes blocked. Expect Delays",
-    "Notes": "9:40 AM, Dec 14 2026 Crash on EB Charleston Blvd\u00A0at Lamb Blvd. 3 Left lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3897311/attachment_0.png",
-    "Latitude": 36.158944221110033,
-    "Longitude": -115.08028507232667
-  },
-  {
     "UniqueId": 65663,
     "Timestamp": "2026-12-14 09:42",
     "IncidentType": "Stalled vehicle",
@@ -1594,5 +1538,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899206/attachment_0.png",
     "Latitude": 36.115066053957577,
     "Longitude": -115.30244890820951
+  },
+  {
+    "UniqueId": 65776,
+    "Timestamp": "2026-12-15 09:37",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "Center lane blocked. Expect Delays",
+    "Notes": "9:37 AM, Dec 15 2026 Crash on NB I-11\u00A0at Rancho Dr. Center lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899285/attachment_0.jpg",
+    "Latitude": 36.17515833813831,
+    "Longitude": -115.17439842224121
   }
 ]
