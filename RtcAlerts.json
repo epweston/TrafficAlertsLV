@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65631,
-    "Timestamp": "2026-12-14 03:31",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Christy Ln",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "3:31 AM, Dec 14 2026 Crash on NB Christy Ln\u00A0at Charleston Blvd. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3896738/attachment_0.jpg",
-    "Latitude": 36.159452299999998,
-    "Longitude": -115.0533544
-  },
-  {
-    "UniqueId": 65632,
-    "Timestamp": "2026-12-14 03:45",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Craig Rd",
-    "Relationship": "at",
-    "CrossStreet": "Fifth St All Lanes Are",
-    "Impact": "Expect Delays Use other routes",
-    "Notes": "3:45 AM, Dec 14 2026 Crash on EB Craig Rd\u00A0at Fifth St. All lanes are blocked. Expect Delays Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.2397049,
-    "Longitude": -115.13429979999999
-  },
-  {
     "UniqueId": 65633,
     "Timestamp": "2026-12-14 04:33",
     "IncidentType": "Crash",
@@ -1566,5 +1538,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898770/attachment_0.png",
     "Latitude": 36.167309400000001,
     "Longitude": -115.1361237
+  },
+  {
+    "UniqueId": 65745,
+    "Timestamp": "2026-12-15 03:43",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:43 AM, Dec 15 2026 Stalled vehicle on WB Sahara Ave\u00A0at Jones Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898801/attachment_0.png",
+    "Latitude": 36.14420827554261,
+    "Longitude": -115.22528530949943
   }
 ]
