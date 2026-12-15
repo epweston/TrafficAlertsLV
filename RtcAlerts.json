@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65603,
-    "Timestamp": "2026-12-13 17:26",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:26 PM, Dec 13 2026 Stalled vehicle on NB I-11\u00A0after Russell Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896645/attachment_0.png",
-    "Latitude": 36.083251347122911,
-    "Longitude": -115.04975616931917
-  },
-  {
-    "UniqueId": 65604,
-    "Timestamp": "2026-12-13 17:33",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Left lane blocked. Expect Delays",
-    "Notes": "5:33 PM, Dec 13 2026 Crash on NB I-15\u00A0after Russell Rd. Left lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896647/attachment_0.png",
-    "Latitude": 36.085973850000002,
-    "Longitude": -115.18076596
-  },
-  {
-    "UniqueId": 65605,
-    "Timestamp": "2026-12-13 17:36",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Cactus Ave",
-    "Impact": "2 Right lanes blocked. Expect Delays",
-    "Notes": "5:36 PM, Dec 13 2026 Crash on NB Las Vegas Blvd\u00A0at Cactus Ave. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896582/attachment_0.png",
-    "Latitude": 35.999254200000003,
-    "Longitude": -115.1726451
-  },
-  {
     "UniqueId": 65606,
     "Timestamp": "2026-12-13 18:09",
     "IncidentType": "Crash",
@@ -1552,5 +1510,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898630/attachment_0.png",
     "Latitude": 36.178483896259188,
     "Longitude": -115.25997161865236
+  },
+  {
+    "UniqueId": 65716,
+    "Timestamp": "2026-12-14 17:30",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Rainbow Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Twain Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:30 PM, Dec 14 2026 Crash on SB Rainbow Blvd\u00A0before Twain Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898635/attachment_0.png",
+    "Latitude": 36.121982199999998,
+    "Longitude": -115.2430895
   }
 ]
