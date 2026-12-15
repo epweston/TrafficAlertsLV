@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65601,
-    "Timestamp": "2026-12-13 17:10",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Washington Ave",
-    "Relationship": "at",
-    "CrossStreet": "Twin Lakes Dr",
-    "Impact": "2 Right lanes blocked. Expect Delays",
-    "Notes": "5:10 PM, Dec 13 2026 Crash on EB Washington Ave\u00A0at Twin Lakes Dr. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/13/file_attachments/3896642/attachment_0.png",
-    "Latitude": 36.1812288,
-    "Longitude": -115.1879995
-  },
-  {
     "UniqueId": 65602,
     "Timestamp": "2026-12-13 17:23",
     "IncidentType": "Stalled vehicle",
@@ -1496,5 +1482,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898621/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 65710,
+    "Timestamp": "2026-12-14 17:10",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "after",
+    "CrossStreet": "Koval Ln",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:10 PM, Dec 14 2026 Crash on EB Tropicana Ave\u00A0after Koval Ln. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898624/attachment_0.png",
+    "Latitude": 36.100859441550384,
+    "Longitude": -115.16388414057163
+  },
+  {
+    "UniqueId": 65711,
+    "Timestamp": "2026-12-14 17:12",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Northern Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Right shoulder blocked. Expect Delays",
+    "Notes": "5:12 PM, Dec 14 2026 Stalled vehicle on WB 215 Northern Beltway\u00A0after Jones Blvd. Right shoulder blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898620/attachment_0.png",
+    "Latitude": 36.174080704632161,
+    "Longitude": -115.22413728104496
+  },
+  {
+    "UniqueId": 65712,
+    "Timestamp": "2026-12-14 17:12",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:12 PM, Dec 14 2026 Crash on WB 215 Southern Beltway\u00A0before Las Vegas Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898618/attachment_0.png",
+    "Latitude": 36.063514658779816,
+    "Longitude": -115.1723385276652
   }
 ]
