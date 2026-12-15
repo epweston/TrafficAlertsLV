@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65697,
-    "Timestamp": "2026-12-14 15:45",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Tropical Pkwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:45 PM, Dec 14 2026 Stalled vehicle on SB I-15\u00A0before Tropical Pkwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898540/attachment_0.jpg",
-    "Latitude": 36.272856280056651,
-    "Longitude": -115.26267889281597
-  },
-  {
-    "UniqueId": 65698,
-    "Timestamp": "2026-12-14 15:48",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:48 PM, Dec 14 2026 Crash on NB Nellis Blvd\u00A0before Sahara Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898566/attachment_0.jpg",
-    "Latitude": 36.144246600000002,
-    "Longitude": -115.0655266
-  },
-  {
-    "UniqueId": 65699,
-    "Timestamp": "2026-12-14 15:49",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:49 PM, Dec 14 2026 Crash on NB I-15\u00A0at Tropicana Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898568/attachment_0.png",
-    "Latitude": 36.100677398719725,
-    "Longitude": -115.1805353164673
-  },
-  {
-    "UniqueId": 65700,
-    "Timestamp": "2026-12-14 15:51",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Galleria Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:51 PM, Dec 14 2026 Stalled vehicle on NB I-11\u00A0after Galleria Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898570/attachment_0.png",
-    "Latitude": 36.071512268486451,
-    "Longitude": -115.03666022156237
-  },
-  {
     "UniqueId": 65701,
     "Timestamp": "2026-12-14 16:05",
     "IncidentType": "Crash",
@@ -1426,5 +1370,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900140/attachment_0.png",
     "Latitude": 36.274993366998793,
     "Longitude": -115.20657961738746
+  },
+  {
+    "UniqueId": 65802,
+    "Timestamp": "2026-12-15 15:53",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Sandhill Rd",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:53 PM, Dec 15 2026 Crash on NB Sandhill Rd\u00A0at Russell Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900155/attachment_0.png",
+    "Latitude": 36.085619800000003,
+    "Longitude": -115.09131979999999
+  },
+  {
+    "UniqueId": 65803,
+    "Timestamp": "2026-12-15 15:53",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Sandhill Rd",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:53 PM, Dec 15 2026 Crash on NB Sandhill Rd\u00A0at Russell Rd. Right lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.085619800000003,
+    "Longitude": -115.09131979999999
   }
 ]
