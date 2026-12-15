@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65621,
-    "Timestamp": "2026-12-13 22:17",
-    "IncidentType": "UPDATE: Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "All lanes are blocked. Use other routes",
-    "Notes": "10:17 PM, Dec 13 2026 UPDATE: Crash on WB Sahara Ave\u00A0at I-15. All lanes are blocked. Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.144043678496175,
-    "Longitude": -115.17114596721193
-  },
-  {
-    "UniqueId": 65622,
-    "Timestamp": "2026-12-13 22:31",
-    "IncidentType": "UPDATE: Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Left lane now open. Expect Delays",
-    "Notes": "10:31 PM, Dec 13 2026 UPDATE: Crash on WB Sahara Ave\u00A0at I-15. Left lane now open. Expect Delays",
-    "ImagePath": "",
-    "Latitude": 36.144043678496175,
-    "Longitude": -115.17114596721193
-  },
-  {
     "UniqueId": 65623,
     "Timestamp": "2026-12-13 23:45",
     "IncidentType": "UPDATE: Crash",
@@ -1622,5 +1594,19 @@
     "ImagePath": "",
     "Latitude": 36.153303700000002,
     "Longitude": -115.1510431
+  },
+  {
+    "UniqueId": 65739,
+    "Timestamp": "2026-12-14 22:42",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Desert Inn Rd",
+    "Relationship": "at",
+    "CrossStreet": "Maryland Pkwy",
+    "Impact": "Right lane blocked. Expect Delays",
+    "Notes": "10:42 PM, Dec 14 2026 Crash on EB Desert Inn Rd\u00A0at Maryland Pkwy. Right lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898700/attachment_0.png",
+    "Latitude": 36.129711,
+    "Longitude": -115.13700900000001
   }
 ]
