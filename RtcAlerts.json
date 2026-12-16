@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65713,
-    "Timestamp": "2026-12-14 17:19",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "at",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Center lane blocked. Expect Delays",
-    "Notes": "5:19 PM, Dec 14 2026 Crash on SB Sunset Rd\u00A0at Rainbow Blvd. Center lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898627/attachment_0.png",
-    "Latitude": 36.070575699999999,
-    "Longitude": -115.24242940000001
-  },
-  {
-    "UniqueId": 65714,
-    "Timestamp": "2026-12-14 17:20",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:20 PM, Dec 14 2026 Stalled vehicle on SB I-11\u00A0before Russell Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898628/attachment_0.png",
-    "Latitude": 36.083251347122911,
-    "Longitude": -115.04975616931917
-  },
-  {
-    "UniqueId": 65715,
-    "Timestamp": "2026-12-14 17:22",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "before",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:22 PM, Dec 14 2026 Crash on EB Summerlin Pkwy\u00A0before Buffalo Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898630/attachment_0.png",
-    "Latitude": 36.178483896259188,
-    "Longitude": -115.25997161865236
-  },
-  {
     "UniqueId": 65716,
     "Timestamp": "2026-12-14 17:30",
     "IncidentType": "Crash",
@@ -1356,5 +1314,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900213/attachment_0.png",
     "Latitude": 36.298464445139153,
     "Longitude": -115.28598403888641
+  },
+  {
+    "UniqueId": 65813,
+    "Timestamp": "2026-12-15 17:20",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "Center lane blocked.",
+    "Notes": "5:20 PM, Dec 15 2026 Crash on NB I-11\u00A0at Rancho Dr. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900195/attachment_0.png",
+    "Latitude": 36.17515833813831,
+    "Longitude": -115.17439842224121
+  },
+  {
+    "UniqueId": 65814,
+    "Timestamp": "2026-12-15 17:23",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Paradise Rd",
+    "Relationship": "before",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Center lane blocked.",
+    "Notes": "5:23 PM, Dec 15 2026 Crash on SB Paradise Rd\u00A0before Tropicana Ave. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900221/attachment_0.png",
+    "Latitude": 36.101024170590854,
+    "Longitude": -115.14982939081087
   }
 ]
