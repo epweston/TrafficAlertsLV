@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65746,
-    "Timestamp": "2026-12-15 04:03",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Stewart Ave",
-    "Relationship": "at",
-    "CrossStreet": "9Th St 2",
-    "Impact": "",
-    "Notes": "4:03 AM, Dec 15 2026 Crash on EB Stewart Ave\u00A0at 9th St. 2 Left lanes blocked.",
-    "ImagePath": "",
-    "Latitude": 36.167309400000001,
-    "Longitude": -115.1361237
-  },
-  {
-    "UniqueId": 65747,
-    "Timestamp": "2026-12-15 04:38",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Stewart Ave",
-    "Relationship": "at",
-    "CrossStreet": "9Th St 2",
-    "Impact": "",
-    "Notes": "4:38 AM, Dec 15 2026 Crash on EB Stewart Ave\u00A0at 9th St. 2 Left lanes blocked.",
-    "ImagePath": "",
-    "Latitude": 36.167309400000001,
-    "Longitude": -115.1361237
-  },
-  {
     "UniqueId": 65748,
     "Timestamp": "2026-12-15 04:45",
     "IncidentType": "Crash",
@@ -1272,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900354/attachment_0.png",
     "Latitude": 36.282633238759672,
     "Longitude": -115.02613173440233
+  },
+  {
+    "UniqueId": 65840,
+    "Timestamp": "2026-12-16 04:37",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:37 AM, Dec 16 2026 Stalled vehicle on NB I-15\u00A0at Cheyenne Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900379/attachment_0.png",
+    "Latitude": 36.217617875912651,
+    "Longitude": -115.12388861409171
   }
 ]
