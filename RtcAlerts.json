@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65724,
-    "Timestamp": "2026-12-14 18:23",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Lake Mead Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Airlands St 2",
-    "Impact": "Expect Delays",
-    "Notes": "6:23 PM, Dec 14 2026 Crash on WB Lake Mead Blvd\u00A0at Airlands St. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898670/attachment_0.png",
-    "Latitude": 36.203899100000001,
-    "Longitude": -115.3286409
-  },
-  {
-    "UniqueId": 65725,
-    "Timestamp": "2026-12-14 18:26",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Hollywood Blvd",
-    "Impact": "Intersection partially blocked. Use other routes",
-    "Notes": "6:26 PM, Dec 14 2026 Crash on EB Lake Mead Blvd\u00A0at Hollywood Blvd. Intersection partially blocked. Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898671/attachment_0.png",
-    "Latitude": 36.195669100000003,
-    "Longitude": -115.0263638
-  },
-  {
-    "UniqueId": 65726,
-    "Timestamp": "2026-12-14 18:29",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:29 PM, Dec 14 2026 Crash on NB Decatur Blvd\u00A0after Tropicana Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898673/attachment_0.png",
-    "Latitude": 36.100956099999998,
-    "Longitude": -115.2080821
-  },
-  {
     "UniqueId": 65727,
     "Timestamp": "2026-12-14 18:31",
     "IncidentType": "Stalled vehicle",
@@ -1384,5 +1342,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900258/attachment_0.png",
     "Latitude": 36.277752524515982,
     "Longitude": -115.26709556579591
+  },
+  {
+    "UniqueId": 65826,
+    "Timestamp": "2026-12-15 18:25",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Lake Mead Pkwy",
+    "Relationship": "before",
+    "CrossStreet": "Eastgate Rd",
+    "Impact": "Left lanes blocked.",
+    "Notes": "6:25 PM, Dec 15 2026 Crash on EB Lake Mead Pkwy\u00A0before Eastgate Rd. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900261/attachment_0.png",
+    "Latitude": 36.034325041044013,
+    "Longitude": -115.0078868949862
   }
 ]
