@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65731,
-    "Timestamp": "2026-12-14 18:51",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:51 PM, Dec 14 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0before Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898679/attachment_0.png",
-    "Latitude": 36.275066093673964,
-    "Longitude": -115.20667091211907
-  },
-  {
     "UniqueId": 65732,
     "Timestamp": "2026-12-14 19:10",
     "IncidentType": "Crash",
@@ -1314,5 +1300,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900263/attachment_0.png",
     "Latitude": 36.066255059042923,
     "Longitude": -115.26065826416017
+  },
+  {
+    "UniqueId": 65828,
+    "Timestamp": "2026-12-15 18:52",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Lamb Blvd",
+    "Impact": "2 Center lanes blocked.",
+    "Notes": "6:52 PM, Dec 15 2026 Crash on EB Charleston Blvd\u00A0after Lamb Blvd. 2 Center lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900265/attachment_0.png",
+    "Latitude": 36.158944221110033,
+    "Longitude": -115.08028507232667
   }
 ]
