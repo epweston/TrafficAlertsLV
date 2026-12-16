@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65717,
-    "Timestamp": "2026-12-14 17:40",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Lone Mountain Rd",
-    "Relationship": "at",
-    "CrossStreet": "",
-    "Impact": "",
-    "Notes": "5:40 PM, Dec 14 2026 Crash on WB Lone Mountain Rd\u00A0at . Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898646/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 65718,
     "Timestamp": "2026-12-14 17:44",
     "IncidentType": "Crash",
@@ -1342,5 +1328,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900222/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 65816,
+    "Timestamp": "2026-12-15 17:38",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Jones Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Left lanes blocked.",
+    "Notes": "5:38 PM, Dec 15 2026 Crash on NB Jones Blvd\u00A0before Tropicana Ave. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900223/attachment_0.png",
+    "Latitude": 36.099959300000002,
+    "Longitude": -115.22498229999999
   }
 ]
