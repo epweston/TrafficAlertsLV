@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65786,
-    "Timestamp": "2026-12-15 10:59",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:59 AM, Dec 15 2026 Crash on SB I-11\u00A0before Russell Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899455/attachment_0.jpg",
-    "Latitude": 36.083251347122911,
-    "Longitude": -115.04975616931917
-  },
-  {
-    "UniqueId": 65787,
-    "Timestamp": "2026-12-15 11:08",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Horizon Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:08 AM, Dec 15 2026 Stalled vehicle on NB I-11\u00A0after Horizon Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899524/attachment_0.png",
-    "Latitude": 36.011871323210563,
-    "Longitude": -114.99005374546798
-  },
-  {
     "UniqueId": 65788,
     "Timestamp": "2026-12-15 11:38",
     "IncidentType": "Stalled vehicle",
@@ -1244,5 +1216,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901020/attachment_0.jpg",
     "Latitude": 36.217751300000003,
     "Longitude": -115.1611446
+  },
+  {
+    "UniqueId": 65875,
+    "Timestamp": "2026-12-16 11:23",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Lamb Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Bonanza Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "11:23 AM, Dec 16 2026 Crash on SB Lamb Blvd\u00A0after Bonanza Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901070/attachment_0.png",
+    "Latitude": 36.173543799999997,
+    "Longitude": -115.08043429999999
   }
 ]
