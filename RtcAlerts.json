@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65727,
-    "Timestamp": "2026-12-14 18:31",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "I-15",
-    "Impact": "",
-    "Notes": "6:31 PM, Dec 14 2026 Stalled vehicle on NB I-11\u00A0before I-15 on right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898675/attachment_0.png",
-    "Latitude": 36.174201411171254,
-    "Longitude": -115.1549688891995
-  },
-  {
-    "UniqueId": 65728,
-    "Timestamp": "2026-12-14 18:36",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Lone Mountain Rd",
-    "Impact": "",
-    "Notes": "6:36 PM, Dec 14 2026 Stalled vehicle on SB 215 Western Beltway\u00A0at Lone Mountain Rd on right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898677/attachment_0.png",
-    "Latitude": 36.247864105361664,
-    "Longitude": -115.3179235052795
-  },
-  {
-    "UniqueId": 65729,
-    "Timestamp": "2026-12-14 18:39",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Robindale Rd",
-    "Impact": "4 Left lanes blocked. Expect Delays",
-    "Notes": "6:39 PM, Dec 14 2026 Crash on SB Rainbow Blvd\u00A0before Robindale Rd. 4 Left lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898685/attachment_0.png",
-    "Latitude": 36.04851352,
-    "Longitude": -115.24323998
-  },
-  {
-    "UniqueId": 65730,
-    "Timestamp": "2026-12-14 18:42",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Washington Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:42 PM, Dec 14 2026 Crash on NB I-15\u00A0after Washington Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898687/attachment_0.png",
-    "Latitude": 36.18108189032673,
-    "Longitude": -115.14517307281496
-  },
-  {
     "UniqueId": 65731,
     "Timestamp": "2026-12-14 18:51",
     "IncidentType": "Stalled vehicle",
@@ -1356,5 +1300,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900261/attachment_0.png",
     "Latitude": 36.034325041044013,
     "Longitude": -115.0078868949862
+  },
+  {
+    "UniqueId": 65827,
+    "Timestamp": "2026-12-15 18:42",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:42 PM, Dec 15 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0before Buffalo Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900263/attachment_0.png",
+    "Latitude": 36.066255059042923,
+    "Longitude": -115.26065826416017
   }
 ]
