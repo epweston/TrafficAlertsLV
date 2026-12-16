@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65718,
-    "Timestamp": "2026-12-14 17:44",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Center lane blocked.",
-    "Notes": "5:44 PM, Dec 14 2026 Crash on WB 215 Southern Beltway\u00A0at Jones Blvd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898636/attachment_0.png",
-    "Latitude": 36.173872897631313,
-    "Longitude": -115.2240943740902
-  },
-  {
     "UniqueId": 65719,
     "Timestamp": "2026-12-14 17:47",
     "IncidentType": "Crash",
@@ -1342,5 +1328,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900223/attachment_0.png",
     "Latitude": 36.099959300000002,
     "Longitude": -115.22498229999999
+  },
+  {
+    "UniqueId": 65817,
+    "Timestamp": "2026-12-15 17:43",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Off ramp is blocked.",
+    "Notes": "5:43 PM, Dec 15 2026 Crash on SB I-15\u00A0at Flamingo Rd off ramp. Off ramp is blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900227/attachment_0.png",
+    "Latitude": 36.114494117320874,
+    "Longitude": -115.18065333366396
+  },
+  {
+    "UniqueId": 65818,
+    "Timestamp": "2026-12-15 17:45",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "2 Center lanes blocked.",
+    "Notes": "5:45 PM, Dec 15 2026 Crash on SB I-11\u00A0before Rancho Dr. 2 Center lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900228/attachment_0.png",
+    "Latitude": 36.17515833813831,
+    "Longitude": -115.17439842224121
   }
 ]
