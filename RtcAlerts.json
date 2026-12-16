@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65751,
-    "Timestamp": "2026-12-15 05:57",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:57 AM, Dec 15 2026 Crash on NB Eastern Ave\u00A0at Russell Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898879/attachment_0.jpg",
-    "Latitude": 36.086265099999999,
-    "Longitude": -115.11888639999999
-  },
-  {
-    "UniqueId": 65752,
-    "Timestamp": "2026-12-15 06:03",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:03 AM, Dec 15 2026 Stalled vehicle on NB I-11\u00A0at I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898891/attachment_0.jpg",
-    "Latitude": 36.174201411171254,
-    "Longitude": -115.1549688891995
-  },
-  {
-    "UniqueId": 65753,
-    "Timestamp": "2026-12-15 06:09",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Boulder Hwy",
-    "Relationship": "before",
-    "CrossStreet": "Horizon Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:09 AM, Dec 15 2026 Crash on SB Boulder Hwy\u00A0before Horizon Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898894/attachment_0.png",
-    "Latitude": 36.014086499999998,
-    "Longitude": -114.9536061
-  },
-  {
     "UniqueId": 65754,
     "Timestamp": "2026-12-15 06:20",
     "IncidentType": "Stalled vehicle",
@@ -1286,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900472/attachment_0.png",
     "Latitude": 36.195823874771833,
     "Longitude": -115.13858020305635
+  },
+  {
+    "UniqueId": 65845,
+    "Timestamp": "2026-12-16 06:08",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Cactus Ave",
+    "Relationship": "over",
+    "CrossStreet": "I-15",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "6:08 AM, Dec 16 2026 Crash on EB Cactus Ave\u00A0over I-15. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900508/attachment_0.png",
+    "Latitude": 35.999014299999999,
+    "Longitude": -115.18064087000001
   }
 ]
