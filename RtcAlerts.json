@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65743,
-    "Timestamp": "2026-12-15 02:35",
-    "IncidentType": "Hazard",
-    "Direction": "WB",
-    "PrimaryRoad": "Washington Ave",
-    "Relationship": "at",
-    "CrossStreet": "H St 2",
-    "Impact": "",
-    "Notes": "2:35 AM, Dec 15 2026 Hazard on WB Washington Ave\u00A0at H St. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898732/attachment_0.jpg",
-    "Latitude": 36.1807935,
-    "Longitude": -115.15184650000001
-  },
-  {
-    "UniqueId": 65744,
-    "Timestamp": "2026-12-15 03:14",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Stewart Ave",
-    "Relationship": "at",
-    "CrossStreet": "9Th St 2",
-    "Impact": "",
-    "Notes": "3:14 AM, Dec 15 2026 Crash on EB Stewart Ave\u00A0at 9th St. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898770/attachment_0.png",
-    "Latitude": 36.167309400000001,
-    "Longitude": -115.1361237
-  },
-  {
-    "UniqueId": 65745,
-    "Timestamp": "2026-12-15 03:43",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:43 AM, Dec 15 2026 Stalled vehicle on WB Sahara Ave\u00A0at Jones Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898801/attachment_0.png",
-    "Latitude": 36.14420827554261,
-    "Longitude": -115.22528530949943
-  },
-  {
     "UniqueId": 65746,
     "Timestamp": "2026-12-15 04:03",
     "IncidentType": "Crash",
@@ -1300,5 +1258,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900318/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 65839,
+    "Timestamp": "2026-12-16 03:44",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Speedway Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:44 AM, Dec 16 2026 Stalled vehicle on NB I-15\u00A0at Speedway Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900354/attachment_0.png",
+    "Latitude": 36.282633238759672,
+    "Longitude": -115.02613173440233
   }
 ]
