@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65788,
-    "Timestamp": "2026-12-15 11:38",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "Us-95",
-    "Relationship": "at",
-    "CrossStreet": "Nelson Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:38 AM, Dec 15 2026 Stalled vehicle on SB US-95\u00A0at Nelson Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3899575/attachment_0.jpg",
-    "Latitude": 36.121397100000003,
-    "Longitude": -115.0831993
-  },
-  {
     "UniqueId": 65789,
     "Timestamp": "2026-12-15 11:53",
     "IncidentType": "Crash",
@@ -1244,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901078/attachment_0.jpg",
     "Latitude": 35.998693000000003,
     "Longitude": -115.22560590000001
+  },
+  {
+    "UniqueId": 65877,
+    "Timestamp": "2026-12-16 11:41",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "215 Western Beltway",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:41 AM, Dec 16 2026 Stalled vehicle on NB I-11\u00A0before 215 Western Beltway. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901100/attachment_0.png",
+    "Latitude": 36.277700469999999,
+    "Longitude": -115.2671063
   }
 ]
