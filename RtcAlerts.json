@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65732,
-    "Timestamp": "2026-12-14 19:10",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Washington Ave",
-    "Impact": "Left lane blocked. Expect Delays",
-    "Notes": "7:10 PM, Dec 14 2026 Crash on NB I-15\u00A0before Washington Ave. Left lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/14/file_attachments/3898689/attachment_0.png",
-    "Latitude": 36.18108189032673,
-    "Longitude": -115.14517307281496
-  },
-  {
     "UniqueId": 65733,
     "Timestamp": "2026-12-14 20:52",
     "IncidentType": "Crash",
@@ -1314,5 +1300,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900265/attachment_0.png",
     "Latitude": 36.158944221110033,
     "Longitude": -115.08028507232667
+  },
+  {
+    "UniqueId": 65829,
+    "Timestamp": "2026-12-15 19:44",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Blue Diamond Rd",
+    "Relationship": "at",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Left lane blocked.",
+    "Notes": "7:44 PM, Dec 15 2026 Crash on WB Blue Diamond Rd\u00A0at Buffalo Dr. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900269/attachment_0.png",
+    "Latitude": 36.020121142298088,
+    "Longitude": -115.26119468708681
+  },
+  {
+    "UniqueId": 65830,
+    "Timestamp": "2026-12-15 19:48",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Fort Apache Rd",
+    "Relationship": "before",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "4 Left lanes blocked.",
+    "Notes": "7:48 PM, Dec 15 2026 Crash on NB Fort Apache Rd\u00A0before Flamingo Rd. 4 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900271/attachment_0.png",
+    "Latitude": 36.115025099999997,
+    "Longitude": -115.2969282
   }
 ]
