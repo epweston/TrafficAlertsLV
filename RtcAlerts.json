@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65754,
-    "Timestamp": "2026-12-15 06:20",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:20 AM, Dec 15 2026 Stalled vehicle on NB I-11\u00A0at Charleston Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898899/attachment_0.png",
-    "Latitude": 36.158801293307732,
-    "Longitude": -115.09162008762361
-  },
-  {
-    "UniqueId": 65755,
-    "Timestamp": "2026-12-15 06:20",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Left-lane blocked.",
-    "Notes": "6:20 AM, Dec 15 2026 Stalled vehicle on SB I-15\u00A0at Russell Rd. Left-lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3898915/attachment_0.jpg",
-    "Latitude": 36.085973850000002,
-    "Longitude": -115.18076596
-  },
-  {
     "UniqueId": 65756,
     "Timestamp": "2026-12-15 06:21",
     "IncidentType": "Crash",
@@ -1272,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900488/attachment_0.png",
     "Latitude": 35.998651500000008,
     "Longitude": -115.2165385
+  },
+  {
+    "UniqueId": 65847,
+    "Timestamp": "2026-12-16 06:17",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Rancho Dr",
+    "Relationship": "after",
+    "CrossStreet": "Vegas Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:17 AM, Dec 16 2026 Crash on SB Rancho Dr\u00A0after Vegas Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900518/attachment_0.png",
+    "Latitude": 36.1885677,
+    "Longitude": -115.18592959999999
   }
 ]
