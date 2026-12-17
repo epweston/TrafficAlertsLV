@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65864,
-    "Timestamp": "2026-12-16 09:21",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Cashman Dr",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "All lanes are blocked. Expect Delays Use other routes",
-    "Notes": "9:21 AM, Dec 16 2026 Crash on NB Cashman Dr\u00A0at Charleston Blvd. All lanes are blocked. Expect Delays Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.158902599999998,
-    "Longitude": -115.1862086
-  },
-  {
-    "UniqueId": 65865,
-    "Timestamp": "2026-12-16 09:23",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Airport Connector",
-    "Relationship": "before",
-    "CrossStreet": "Airport Tunnel",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:23 AM, Dec 16 2026 Crash on NB Airport Connector\u00A0before Airport Tunnel . Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900862/attachment_0.png",
-    "Latitude": 36.070912589999999,
-    "Longitude": -115.14622432
-  },
-  {
     "UniqueId": 65866,
     "Timestamp": "2026-12-16 09:37",
     "IncidentType": "Crash",
@@ -1132,5 +1104,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902132/attachment_0.png",
     "Latitude": 36.115066053957577,
     "Longitude": -115.30244890820951
+  },
+  {
+    "UniqueId": 65947,
+    "Timestamp": "2026-12-17 09:27",
+    "IncidentType": "Police activity",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Russell Rd",
+    "Impact": "NB I-15 is closed at Russell Rd. Use other routes",
+    "Notes": "9:27 AM, Dec 17 2026 Police activity on NB I-15\u00A0before Russell Rd. NB I-15 is closed at Russell Rd. Use other routes",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902134/attachment_0.png",
+    "Latitude": 36.085973850000002,
+    "Longitude": -115.18076596
   }
 ]
