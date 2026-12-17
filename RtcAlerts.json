@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65875,
-    "Timestamp": "2026-12-16 11:23",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Lamb Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Bonanza Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:23 AM, Dec 16 2026 Crash on SB Lamb Blvd\u00A0after Bonanza Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901070/attachment_0.png",
-    "Latitude": 36.173543799999997,
-    "Longitude": -115.08043429999999
-  },
-  {
-    "UniqueId": 65876,
-    "Timestamp": "2026-12-16 11:32",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Cactus Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:32 AM, Dec 16 2026 Crash on NB Jones Blvd\u00A0before Cactus Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901078/attachment_0.jpg",
-    "Latitude": 35.998693000000003,
-    "Longitude": -115.22560590000001
-  },
-  {
-    "UniqueId": 65877,
-    "Timestamp": "2026-12-16 11:41",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:41 AM, Dec 16 2026 Stalled vehicle on NB I-11\u00A0before 215 Western Beltway. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901100/attachment_0.png",
-    "Latitude": 36.277700469999999,
-    "Longitude": -115.2671063
-  },
-  {
     "UniqueId": 65878,
     "Timestamp": "2026-12-16 11:50",
     "IncidentType": "Stalled vehicle",
@@ -1104,5 +1062,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902351/attachment_0.png",
     "Latitude": 36.174080704632161,
     "Longitude": -115.22413728104496
+  },
+  {
+    "UniqueId": 65956,
+    "Timestamp": "2026-12-17 11:41",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Valle Verde Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "11:41 AM, Dec 17 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Valle Verde Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902416/attachment_0.png",
+    "Latitude": 36.02740562519562,
+    "Longitude": -115.06272733211519
   }
 ]
