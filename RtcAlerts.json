@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65824,
-    "Timestamp": "2026-12-15 18:13",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Warm Springs Rd",
-    "Relationship": "before",
-    "CrossStreet": "Spencer St",
-    "Impact": "",
-    "Notes": "6:13 PM, Dec 15 2026 Crash on WB Warm Springs Rd\u00A0before Spencer St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900256/attachment_0.png",
-    "Latitude": 36.057628800000003,
-    "Longitude": -115.1276196
-  },
-  {
     "UniqueId": 65825,
     "Timestamp": "2026-12-15 18:16",
     "IncidentType": "Stalled vehicle",
@@ -1146,5 +1132,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901559/attachment_0.png",
     "Latitude": 36.115357500000002,
     "Longitude": -115.314774
+  },
+  {
+    "UniqueId": 65907,
+    "Timestamp": "2026-12-16 18:12",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:12 PM, Dec 16 2026 Stalled vehicle on SB I-15\u00A0before Tropicana Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901582/attachment_0.png",
+    "Latitude": 36.100677398719725,
+    "Longitude": -115.1805353164673
   }
 ]
