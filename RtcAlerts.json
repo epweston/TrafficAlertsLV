@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65860,
-    "Timestamp": "2026-12-16 08:49",
-    "IncidentType": "Vehicle on fire",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Oakey Blvd",
-    "Impact": "2 Right lanes blocked. Expect Delays",
-    "Notes": "8:49 AM, Dec 16 2026 Vehicle on fire on SB Rainbow Blvd\u00A0at Oakey Blvd. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900795/attachment_0.png",
-    "Latitude": 36.151616300000001,
-    "Longitude": -115.24343039999999
-  },
-  {
-    "UniqueId": 65861,
-    "Timestamp": "2026-12-16 08:56",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "Blue Diamond Rd",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Center lane blocked.",
-    "Notes": "8:56 AM, Dec 16 2026 Stalled vehicle on EB Blue Diamond Rd\u00A0at Jones Blvd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900825/attachment_0.jpg",
-    "Latitude": 36.025615794939291,
-    "Longitude": -115.22575744025848
-  },
-  {
     "UniqueId": 65862,
     "Timestamp": "2026-12-16 09:01",
     "IncidentType": "Stalled vehicle",
@@ -1118,5 +1090,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902071/attachment_0.jpg",
     "Latitude": 36.100956099999998,
     "Longitude": -115.2080821
+  },
+  {
+    "UniqueId": 65942,
+    "Timestamp": "2026-12-17 08:54",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Skye Canyon Park Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:54 AM, Dec 17 2026 Stalled vehicle on NB I-11\u00A0at Skye Canyon Park Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902076/attachment_0.png",
+    "Latitude": 36.314398977532683,
+    "Longitude": -115.30052669865761
+  },
+  {
+    "UniqueId": 65943,
+    "Timestamp": "2026-12-17 08:56",
+    "IncidentType": "Vehicle on fire",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Lake Mead Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:56 AM, Dec 17 2026 Vehicle on fire on NB I-15\u00A0at Lake Mead Blvd Onramp. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902103/attachment_0.png",
+    "Latitude": 36.195823874771833,
+    "Longitude": -115.13858020305635
   }
 ]
