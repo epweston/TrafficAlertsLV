@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65874,
-    "Timestamp": "2026-12-16 10:51",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "Martin L King Blvd",
-    "Impact": "3 Left lanes blocked. Expect Delays",
-    "Notes": "10:51 AM, Dec 16 2026 Crash on EB Cheyenne Ave\u00A0at Martin L King Blvd. 3 Left lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901020/attachment_0.jpg",
-    "Latitude": 36.217751300000003,
-    "Longitude": -115.1611446
-  },
-  {
     "UniqueId": 65875,
     "Timestamp": "2026-12-16 11:23",
     "IncidentType": "Crash",
@@ -1062,5 +1048,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902239/attachment_0.png",
     "Latitude": 36.195823874771833,
     "Longitude": -115.13858020305635
+  },
+  {
+    "UniqueId": 65952,
+    "Timestamp": "2026-12-17 11:00",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:00 AM, Dec 17 2026 Stalled vehicle on NB I-11\u00A0before Cheyenne Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902314/attachment_0.png",
+    "Latitude": 36.218340499999996,
+    "Longitude": -115.2466541
   }
 ]
