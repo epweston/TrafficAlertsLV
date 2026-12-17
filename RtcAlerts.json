@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65826,
-    "Timestamp": "2026-12-15 18:25",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Pkwy",
-    "Relationship": "before",
-    "CrossStreet": "Eastgate Rd",
-    "Impact": "Left lanes blocked.",
-    "Notes": "6:25 PM, Dec 15 2026 Crash on EB Lake Mead Pkwy\u00A0before Eastgate Rd. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900261/attachment_0.png",
-    "Latitude": 36.034325041044013,
-    "Longitude": -115.0078868949862
-  },
-  {
-    "UniqueId": 65827,
-    "Timestamp": "2026-12-15 18:42",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:42 PM, Dec 15 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0before Buffalo Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900263/attachment_0.png",
-    "Latitude": 36.066255059042923,
-    "Longitude": -115.26065826416017
-  },
-  {
-    "UniqueId": 65828,
-    "Timestamp": "2026-12-15 18:52",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Lamb Blvd",
-    "Impact": "2 Center lanes blocked.",
-    "Notes": "6:52 PM, Dec 15 2026 Crash on EB Charleston Blvd\u00A0after Lamb Blvd. 2 Center lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900265/attachment_0.png",
-    "Latitude": 36.158944221110033,
-    "Longitude": -115.08028507232667
-  },
-  {
     "UniqueId": 65829,
     "Timestamp": "2026-12-15 19:44",
     "IncidentType": "Crash",
@@ -1146,5 +1104,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901560/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 65909,
+    "Timestamp": "2026-12-16 19:13",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "to",
+    "CrossStreet": "I-15",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:13 PM, Dec 16 2026 Crash on EB 215 Southern Beltway\u00A0to I-15. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901603/attachment_0.png",
+    "Latitude": 36.063556878517637,
+    "Longitude": -115.18083173887375
+  },
+  {
+    "UniqueId": 65910,
+    "Timestamp": "2026-12-16 19:13",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Blue Diamond Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:13 PM, Dec 16 2026 Stalled vehicle on SB I-15\u00A0at Blue Diamond Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901586/attachment_0.png",
+    "Latitude": 36.043451719876728,
+    "Longitude": -115.18080353736879
   }
 ]
