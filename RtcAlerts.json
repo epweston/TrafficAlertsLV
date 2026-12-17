@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65815,
-    "Timestamp": "2026-12-15 17:31",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:31 PM, Dec 15 2026 Stalled vehicle on SB I-15\u00A0before Sahara Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900222/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 65816,
     "Timestamp": "2026-12-15 17:38",
     "IncidentType": "Crash",
@@ -1202,5 +1188,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901567/attachment_0.png",
     "Latitude": 36.218254000000002,
     "Longitude": -115.31559660000001
+  },
+  {
+    "UniqueId": 65902,
+    "Timestamp": "2026-12-16 17:30",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Blue Diamond Rd",
+    "Relationship": "before",
+    "CrossStreet": "Durango Dr",
+    "Impact": "Left lane blocked.",
+    "Notes": "5:30 PM, Dec 16 2026 Crash on WB Blue Diamond Rd\u00A0before Durango Dr. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901571/attachment_0.png",
+    "Latitude": 36.020242606714355,
+    "Longitude": -115.2792624790148
+  },
+  {
+    "UniqueId": 65903,
+    "Timestamp": "2026-12-16 17:31",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Gowan Rd",
+    "Relationship": "at",
+    "CrossStreet": "El Capitan Way",
+    "Impact": "All NB lanes and EB lanes are blocked. Use other routes",
+    "Notes": "5:31 PM, Dec 16 2026 Crash on EB Gowan Rd\u00A0at El Capitan Way. All NB lanes and EB lanes are blocked. Use other routes",
+    "ImagePath": "",
+    "Latitude": 36.226157700000002,
+    "Longitude": -115.2881888
+  },
+  {
+    "UniqueId": 65904,
+    "Timestamp": "2026-12-16 17:32",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Galleria Dr",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "5:32 PM, Dec 16 2026 Crash on NB I-11\u00A0at Galleria Dr. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901550/attachment_0.png",
+    "Latitude": 36.071512268486451,
+    "Longitude": -115.03666022156237
   }
 ]
