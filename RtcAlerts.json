@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65811,
-    "Timestamp": "2026-12-15 17:07",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Harmon Ave",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:07 PM, Dec 15 2026 Stalled vehicle on WB Harmon Ave\u00A0at I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900193/attachment_0.png",
-    "Latitude": 36.10813214101082,
-    "Longitude": -115.18071234226228
-  },
-  {
-    "UniqueId": 65812,
-    "Timestamp": "2026-12-15 17:10",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:10 PM, Dec 15 2026 Stalled vehicle on SB I-11\u00A0before Durango Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900213/attachment_0.png",
-    "Latitude": 36.298464445139153,
-    "Longitude": -115.28598403888641
-  },
-  {
-    "UniqueId": 65813,
-    "Timestamp": "2026-12-15 17:20",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Rancho Dr",
-    "Impact": "Center lane blocked.",
-    "Notes": "5:20 PM, Dec 15 2026 Crash on NB I-11\u00A0at Rancho Dr. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900195/attachment_0.png",
-    "Latitude": 36.17515833813831,
-    "Longitude": -115.17439842224121
-  },
-  {
-    "UniqueId": 65814,
-    "Timestamp": "2026-12-15 17:23",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "before",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Center lane blocked.",
-    "Notes": "5:23 PM, Dec 15 2026 Crash on SB Paradise Rd\u00A0before Tropicana Ave. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900221/attachment_0.png",
-    "Latitude": 36.101024170590854,
-    "Longitude": -115.14982939081087
-  },
-  {
     "UniqueId": 65815,
     "Timestamp": "2026-12-15 17:31",
     "IncidentType": "Stalled vehicle",
@@ -1230,5 +1174,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901540/attachment_0.jpg",
     "Latitude": 36.173306500000002,
     "Longitude": -115.2242504
+  },
+  {
+    "UniqueId": 65900,
+    "Timestamp": "2026-12-16 17:18",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Frank Sinatra Dr",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:18 PM, Dec 16 2026 Crash on SB Frank Sinatra Dr\u00A0at I-15. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901547/attachment_0.png",
+    "Latitude": 36.102020600000003,
+    "Longitude": -115.17928480000001
+  },
+  {
+    "UniqueId": 65901,
+    "Timestamp": "2026-12-16 17:19",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Cheyenne Ave",
+    "Relationship": "after",
+    "CrossStreet": "Hualapai Way",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:19 PM, Dec 16 2026 Crash on WB Cheyenne Ave\u00A0after Hualapai Way. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901567/attachment_0.png",
+    "Latitude": 36.218254000000002,
+    "Longitude": -115.31559660000001
   }
 ]
