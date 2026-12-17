@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65806,
-    "Timestamp": "2026-12-15 16:30",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "after",
-    "CrossStreet": "Nellis Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "4:30 PM, Dec 15 2026 Crash on EB Flamingo Rd\u00A0after Nellis Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/15/file_attachments/3900176/attachment_0.png",
-    "Latitude": 36.114871200000003,
-    "Longitude": -115.0647175
-  },
-  {
     "UniqueId": 65807,
     "Timestamp": "2026-12-15 16:38",
     "IncidentType": "Crash",
@@ -1188,5 +1174,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901510/attachment_0.png",
     "Latitude": 36.125772300000001,
     "Longitude": -115.2428882
+  },
+  {
+    "UniqueId": 65891,
+    "Timestamp": "2026-12-16 16:27",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Summerlin Pkwy",
+    "Relationship": "before",
+    "CrossStreet": "I-11",
+    "Impact": "Right lane blocked.",
+    "Notes": "4:27 PM, Dec 16 2026 Crash on EB Summerlin Pkwy\u00A0before I-11. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901512/attachment_0.png",
+    "Latitude": 36.176691302008486,
+    "Longitude": -115.24369620296332
+  },
+  {
+    "UniqueId": 65892,
+    "Timestamp": "2026-12-16 16:28",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Rainbow Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Windmill Ln",
+    "Impact": "Right lane blocked.",
+    "Notes": "4:28 PM, Dec 16 2026 Crash on NB Rainbow Blvd\u00A0at Windmill Ln. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901522/attachment_0.png",
+    "Latitude": 36.041321500000002,
+    "Longitude": -115.2433135
+  },
+  {
+    "UniqueId": 65893,
+    "Timestamp": "2026-12-16 16:30",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Us-93",
+    "Relationship": "after",
+    "CrossStreet": "I-15",
+    "Impact": "Left lane blocked.",
+    "Notes": "4:30 PM, Dec 16 2026 Crash on NB US-93\u00A0after I-15. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901516/attachment_0.jpg",
+    "Latitude": 36.174201411171254,
+    "Longitude": -115.1549688891995
   }
 ]
