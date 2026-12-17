@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65884,
-    "Timestamp": "2026-12-16 14:35",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "2:35 PM, Dec 16 2026 Crash on EB 215 Southern Beltway\u00A0at I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901377/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 65885,
     "Timestamp": "2026-12-16 15:23",
     "IncidentType": "Stalled vehicle",
@@ -1272,5 +1258,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902725/attachment_0.png",
     "Latitude": 36.085291499999997,
     "Longitude": -115.27931080000001
+  },
+  {
+    "UniqueId": 65977,
+    "Timestamp": "2026-12-17 14:40",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Arville St",
+    "Relationship": "at",
+    "CrossStreet": "Reno Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "2:40 PM, Dec 17 2026 Crash on SB Arville St\u00A0at Reno Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902783/attachment_0.png",
+    "Latitude": 36.097268399999997,
+    "Longitude": -115.199214
+  },
+  {
+    "UniqueId": 65978,
+    "Timestamp": "2026-12-17 14:44",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Blue Diamond Rd",
+    "Relationship": "at",
+    "CrossStreet": "Warbonnet Way",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:44 PM, Dec 17 2026 Crash on EB Blue Diamond Rd\u00A0at Warbonnet Way. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902786/attachment_0.png",
+    "Latitude": 36.020210300000002,
+    "Longitude": -115.2657016
+  },
+  {
+    "UniqueId": 65979,
+    "Timestamp": "2026-12-17 14:44",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "College Dr On Left",
+    "Impact": "",
+    "Notes": "2:44 PM, Dec 17 2026 Stalled vehicle on NB I-11\u00A0before College Dr on left shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902784/attachment_0.png",
+    "Latitude": 36.2480239,
+    "Longitude": -115.24655850000001
   }
 ]
