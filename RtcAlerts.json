@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65880,
-    "Timestamp": "2026-12-16 12:40",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:40 PM, Dec 16 2026 Stalled vehicle on SB I-11\u00A0at Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901283/attachment_0.png",
-    "Latitude": 36.11502744006151,
-    "Longitude": -115.08282365906119
-  },
-  {
-    "UniqueId": 65881,
-    "Timestamp": "2026-12-16 12:42",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Warm Springs Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:42 PM, Dec 16 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at Warm Springs Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901277/attachment_0.png",
-    "Latitude": 36.057356226354429,
-    "Longitude": -115.14068558631651
-  },
-  {
     "UniqueId": 65882,
     "Timestamp": "2026-12-16 13:15",
     "IncidentType": "Crash",
@@ -1076,5 +1048,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902560/attachment_0.jpg",
     "Latitude": 36.031900195953142,
     "Longitude": -115.02954303693952
+  },
+  {
+    "UniqueId": 65959,
+    "Timestamp": "2026-12-17 12:38",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Left lanes blocked.",
+    "Notes": "12:38 PM, Dec 17 2026 Crash on SB I-15\u00A0before Sahara Ave. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902538/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 65960,
+    "Timestamp": "2026-12-17 12:39",
+    "IncidentType": "Police activity",
+    "Direction": "WB",
+    "PrimaryRoad": "Washington Ave",
+    "Relationship": "before",
+    "CrossStreet": "Decatur Blvd",
+    "Impact": "Right shoulder",
+    "Notes": "12:39 PM, Dec 17 2026 Police activity on WB Washington Ave\u00A0before Decatur Blvd. Right shoulder",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902540/attachment_0.jpg",
+    "Latitude": 36.180937852190112,
+    "Longitude": -115.20613443501991
   }
 ]
