@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65866,
-    "Timestamp": "2026-12-16 09:37",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "at",
-    "CrossStreet": "Town Center Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:37 AM, Dec 16 2026 Crash on WB Sahara Ave\u00A0at Town Center Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900873/attachment_0.jpg",
-    "Latitude": 36.144499799999998,
-    "Longitude": -115.3265882
-  },
-  {
-    "UniqueId": 65867,
-    "Timestamp": "2026-12-16 09:43",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Pyle Ave",
-    "Relationship": "at",
-    "CrossStreet": "Valley View Blvd",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "9:43 AM, Dec 16 2026 Crash on EB Pyle Ave\u00A0at Valley View Blvd. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900880/attachment_0.png",
-    "Latitude": 36.006179799999998,
-    "Longitude": -115.18978319999999
-  },
-  {
-    "UniqueId": 65868,
-    "Timestamp": "2026-12-16 09:43",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Roy Horn Way",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:43 AM, Dec 16 2026 Crash on EB Roy Horn Way\u00A0at Jones Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900886/attachment_0.png",
-    "Latitude": 36.065881500000003,
-    "Longitude": -115.2244378
-  },
-  {
-    "UniqueId": 65869,
-    "Timestamp": "2026-12-16 10:10",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "College Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:10 AM, Dec 16 2026 Stalled vehicle on SB I-11\u00A0at College Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3900965/attachment_0.png",
-    "Latitude": 36.000027078919814,
-    "Longitude": -114.96325289321217
-  },
-  {
     "UniqueId": 65870,
     "Timestamp": "2026-12-16 10:21",
     "IncidentType": "Crash",
@@ -1116,6 +1060,20 @@
     "Impact": "NB I-15 is closed at Russell Rd. Use other routes",
     "Notes": "9:27 AM, Dec 17 2026 Police activity on NB I-15\u00A0before Russell Rd. NB I-15 is closed at Russell Rd. Use other routes",
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902134/attachment_0.png",
+    "Latitude": 36.085973850000002,
+    "Longitude": -115.18076596
+  },
+  {
+    "UniqueId": 65948,
+    "Timestamp": "2026-12-17 10:13",
+    "IncidentType": "Police activity",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Russell Rd",
+    "Impact": "right lanes are blocked. Expect Delays",
+    "Notes": "10:13 AM, Dec 17 2026 Police activity on NB I-15\u00A0before Russell Rd. right lanes are blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902218/attachment_0.png",
     "Latitude": 36.085973850000002,
     "Longitude": -115.18076596
   }
