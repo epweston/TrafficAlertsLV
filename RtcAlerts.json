@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65889,
-    "Timestamp": "2026-12-16 16:14",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "at",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:14 PM, Dec 16 2026 Crash on EB Flamingo Rd\u00A0at 215 Western Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901505/attachment_0.jpg",
-    "Latitude": 36.115079025217497,
-    "Longitude": -115.30254383728953
-  },
-  {
     "UniqueId": 65890,
     "Timestamp": "2026-12-16 16:25",
     "IncidentType": "Crash",
@@ -1356,5 +1342,33 @@
     "ImagePath": "",
     "Latitude": 36.01340138174109,
     "Longitude": -115.18049792344952
+  },
+  {
+    "UniqueId": 65988,
+    "Timestamp": "2026-12-17 16:13",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Jones Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right lanes blocked.",
+    "Notes": "4:13 PM, Dec 17 2026 Crash on NB Jones Blvd\u00A0before Russell Rd. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902862/attachment_0.png",
+    "Latitude": 36.085379978594936,
+    "Longitude": -115.22534431390299
+  },
+  {
+    "UniqueId": 65989,
+    "Timestamp": "2026-12-17 16:14",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "at",
+    "CrossStreet": "Patrick Ln",
+    "Impact": "Right lane blocked.",
+    "Notes": "4:14 PM, Dec 17 2026 Crash on SB Eastern Ave\u00A0at Patrick Ln. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902865/attachment_0.png",
+    "Latitude": 36.078885564886015,
+    "Longitude": -115.11877475491141
   }
 ]
