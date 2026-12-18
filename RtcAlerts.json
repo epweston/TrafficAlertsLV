@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65938,
-    "Timestamp": "2026-12-17 08:29",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Tree Line Dr",
-    "Impact": "Intersection partially blocked.",
-    "Notes": "8:29 AM, Dec 17 2026 Crash on EB Charleston Blvd\u00A0at Tree Line Dr. Intersection partially blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902032/attachment_0.jpg",
-    "Latitude": 36.159381699999997,
-    "Longitude": -115.03985110000001
-  },
-  {
-    "UniqueId": 65939,
-    "Timestamp": "2026-12-17 08:37",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:37 AM, Dec 17 2026 Crash on NB I-15\u00A0at Sahara Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902040/attachment_0.jpg",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
-    "UniqueId": 65940,
-    "Timestamp": "2026-12-17 08:39",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Scott Robinson Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:39 AM, Dec 17 2026 Crash on NB Scott Robinson Blvd\u00A0before Craig Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902053/attachment_0.png",
-    "Latitude": 36.239352699999998,
-    "Longitude": -115.16656829999999
-  },
-  {
-    "UniqueId": 65941,
-    "Timestamp": "2026-12-17 08:47",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:47 AM, Dec 17 2026 Crash on SB Decatur Blvd\u00A0at Tropicana Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902071/attachment_0.jpg",
-    "Latitude": 36.100956099999998,
-    "Longitude": -115.2080821
-  },
-  {
     "UniqueId": 65942,
     "Timestamp": "2026-12-17 08:54",
     "IncidentType": "Stalled vehicle",
@@ -1440,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903459/attachment_0.png",
     "Latitude": 36.188493000000001,
     "Longitude": -115.1563302
+  },
+  {
+    "UniqueId": 66043,
+    "Timestamp": "2026-12-18 08:50",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Sacramento Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:50 AM, Dec 18 2026 Crash on WB Charleston Blvd\u00A0after Sacramento Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903521/attachment_0.jpg",
+    "Latitude": 36.158839899999997,
+    "Longitude": -115.0873266
   }
 ]
