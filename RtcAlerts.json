@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65927,
-    "Timestamp": "2026-12-17 06:07",
-    "IncidentType": "Update Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "All lanes are open.",
-    "Notes": "6:07 AM, Dec 17 2026 Update Crash on NB I-15\u00A0at Russell Rd. All lanes are open.",
-    "ImagePath": "",
-    "Latitude": 36.085973850000002,
-    "Longitude": -115.18076596
-  },
-  {
     "UniqueId": 65928,
     "Timestamp": "2026-12-17 06:26",
     "IncidentType": "Stalled vehicle",
@@ -1412,5 +1398,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903182/attachment_0.png",
     "Latitude": 36.162990899999997,
     "Longitude": -115.1604596
+  },
+  {
+    "UniqueId": 66030,
+    "Timestamp": "2026-12-18 06:02",
+    "IncidentType": "EMS",
+    "Direction": "SB",
+    "PrimaryRoad": "Buffalo Dr",
+    "Relationship": "at",
+    "CrossStreet": "Westcliff Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:02 AM, Dec 18 2026 EMS on SB Buffalo Dr\u00A0at Westcliff Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903187/attachment_0.png",
+    "Latitude": 36.174088699999999,
+    "Longitude": -115.25966940000001
+  },
+  {
+    "UniqueId": 66031,
+    "Timestamp": "2026-12-18 06:05",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:05 AM, Dec 18 2026 Stalled vehicle on SB I-11\u00A0before Rancho Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903191/attachment_0.png",
+    "Latitude": 36.17515833813831,
+    "Longitude": -115.17439842224121
   }
 ]
