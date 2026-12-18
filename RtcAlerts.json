@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65912,
-    "Timestamp": "2026-12-16 19:47",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Silverado Ranch Blvd",
-    "Impact": "",
-    "Notes": "7:47 PM, Dec 16 2026 Stalled vehicle on NB I-15\u00A0after Silverado Ranch Blvd on right shoulder.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901590/attachment_0.png",
-    "Latitude": 36.01340138174109,
-    "Longitude": -115.18049792344952
-  },
-  {
     "UniqueId": 65914,
     "Timestamp": "2026-12-16 20:59",
     "IncidentType": "Crash",
@@ -1356,5 +1342,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902931/attachment_0.png",
     "Latitude": 36.043451719876728,
     "Longitude": -115.18080353736879
+  },
+  {
+    "UniqueId": 66010,
+    "Timestamp": "2026-12-17 19:54",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Oquendo Rd",
+    "Relationship": "at",
+    "CrossStreet": "Durango Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:54 PM, Dec 17 2026 Crash on EB Oquendo Rd\u00A0at Durango Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902952/attachment_0.png",
+    "Latitude": 36.081499299999997,
+    "Longitude": -115.2792936
   }
 ]
