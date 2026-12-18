@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 65944,
-    "Timestamp": "2026-12-17 09:10",
-    "IncidentType": "Police activity",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "All lanes are blocked. Use other routes",
-    "Notes": "9:10 AM, Dec 17 2026 Police activity on WB Charleston Blvd\u00A0at Las Vegas Blvd. All lanes are blocked. Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902116/attachment_0.png",
-    "Latitude": 36.158809944711649,
-    "Longitude": -115.14749585009157
-  },
-  {
-    "UniqueId": 65945,
-    "Timestamp": "2026-12-17 09:13",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Stewart Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:13 AM, Dec 17 2026 Crash on SB Las Vegas Blvd\u00A0at Stewart Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902129/attachment_0.jpg",
-    "Latitude": 36.171602300000004,
-    "Longitude": -115.13921499999999
-  },
-  {
-    "UniqueId": 65946,
-    "Timestamp": "2026-12-17 09:15",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:15 AM, Dec 17 2026 Stalled vehicle on SB 215 Western Beltway\u00A0after Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902132/attachment_0.png",
-    "Latitude": 36.115066053957577,
-    "Longitude": -115.30244890820951
-  },
-  {
-    "UniqueId": 65947,
-    "Timestamp": "2026-12-17 09:27",
-    "IncidentType": "Police activity",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Russell Rd",
-    "Impact": "NB I-15 is closed at Russell Rd. Use other routes",
-    "Notes": "9:27 AM, Dec 17 2026 Police activity on NB I-15\u00A0before Russell Rd. NB I-15 is closed at Russell Rd. Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902134/attachment_0.png",
-    "Latitude": 36.085973850000002,
-    "Longitude": -115.18076596
-  },
-  {
     "UniqueId": 65948,
     "Timestamp": "2026-12-17 10:13",
     "IncidentType": "Police activity",
@@ -1398,5 +1342,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903512/attachment_0.png",
     "Latitude": 36.173486845471338,
     "Longitude": -115.20597436933767
+  },
+  {
+    "UniqueId": 66046,
+    "Timestamp": "2026-12-18 09:35",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Far Hills Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:35 AM, Dec 18 2026 Crash on SB 215 Western Beltway\u00A0at Far Hills Ave . Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903568/attachment_0.png",
+    "Latitude": 36.181486768045396,
+    "Longitude": -115.34132270562058
   }
 ]
