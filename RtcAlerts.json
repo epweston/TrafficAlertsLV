@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65895,
-    "Timestamp": "2026-12-16 16:34",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "at",
-    "CrossStreet": "Tropical Pkwy",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:34 PM, Dec 16 2026 Crash on NB Durango Dr\u00A0at Tropical Pkwy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901527/attachment_0.png",
-    "Latitude": 36.270183500000002,
-    "Longitude": -115.2787161
-  },
-  {
-    "UniqueId": 65896,
-    "Timestamp": "2026-12-16 16:50",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Nellis Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:50 PM, Dec 16 2026 Crash on EB Lake Mead Blvd\u00A0before Nellis Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901534/attachment_0.png",
-    "Latitude": 36.196300700000002,
-    "Longitude": -115.06222940000001
-  },
-  {
     "UniqueId": 65898,
     "Timestamp": "2026-12-16 16:55",
     "IncidentType": "Crash",
@@ -1314,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902853/attachment_0.png",
     "Latitude": 35.962029259465844,
     "Longitude": -115.18155555355972
+  },
+  {
+    "UniqueId": 65991,
+    "Timestamp": "2026-12-17 16:52",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:52 PM, Dec 17 2026 Stalled vehicle on SB I-11\u00A0after Las Vegas Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902873/attachment_0.png",
+    "Latitude": 36.173755550244252,
+    "Longitude": -115.13794856955228
   }
 ]
