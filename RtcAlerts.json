@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65936,
-    "Timestamp": "2026-12-17 07:45",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:45 AM, Dec 17 2026 Crash on SB I-15\u00A0at Sahara Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3901965/attachment_0.jpg",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 65937,
     "Timestamp": "2026-12-17 07:59",
     "IncidentType": "Crash",
@@ -1384,5 +1370,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903354/attachment_0.jpg",
     "Latitude": 36.114684821466277,
     "Longitude": -115.11920389996433
+  },
+  {
+    "UniqueId": 66037,
+    "Timestamp": "2026-12-18 07:48",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:48 AM, Dec 18 2026 Crash on SB I-11\u00A0before Cheyenne Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903385/attachment_0.jpg",
+    "Latitude": 36.218340499999996,
+    "Longitude": -115.2466541
+  },
+  {
+    "UniqueId": 66038,
+    "Timestamp": "2026-12-18 07:49",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Washington Ave",
+    "Relationship": "at",
+    "CrossStreet": "Nellis Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "7:49 AM, Dec 18 2026 Crash on EB Washington Ave\u00A0at Nellis Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903369/attachment_0.png",
+    "Latitude": 36.181433900000002,
+    "Longitude": -115.0622742
   }
 ]
