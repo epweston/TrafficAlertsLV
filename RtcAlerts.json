@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65967,
-    "Timestamp": "2026-12-17 13:15",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Stewart Ave",
-    "Relationship": "at",
-    "CrossStreet": "Prince Ln",
-    "Impact": "",
-    "Notes": "1:15 PM, Dec 17 2026 Crash on EB Stewart Ave\u00A0at Prince Ln (before Lamb Blvd), Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902639/attachment_0.jpg",
-    "Latitude": 36.166317499999998,
-    "Longitude": -115.08541080000001
-  },
-  {
-    "UniqueId": 65968,
-    "Timestamp": "2026-12-17 13:19",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Bridger Ave",
-    "Relationship": "before",
-    "CrossStreet": "3Rd St",
-    "Impact": "",
-    "Notes": "1:19 PM, Dec 17 2026 Crash on WB Bridger Ave\u00A0before 3rd St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902646/attachment_0.jpg",
-    "Latitude": 36.167894500000003,
-    "Longitude": -115.14446529999999
-  },
-  {
     "UniqueId": 65969,
     "Timestamp": "2026-12-17 13:32",
     "IncidentType": "Crash",
@@ -1384,5 +1356,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903927/attachment_0.png",
     "Latitude": 36.0558555,
     "Longitude": -115.24294310000001
+  },
+  {
+    "UniqueId": 66068,
+    "Timestamp": "2026-12-18 13:17",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Speedway Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:17 PM, Dec 18 2026 Stalled vehicle on SB I-15\u00A0before Speedway Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903942/attachment_0.png",
+    "Latitude": 36.282633238759672,
+    "Longitude": -115.02613173440233
   }
 ]
