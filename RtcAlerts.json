@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65909,
-    "Timestamp": "2026-12-16 19:13",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "to",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:13 PM, Dec 16 2026 Crash on EB 215 Southern Beltway\u00A0to I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901603/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
-    "UniqueId": 65910,
-    "Timestamp": "2026-12-16 19:13",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:13 PM, Dec 16 2026 Stalled vehicle on SB I-15\u00A0at Blue Diamond Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901586/attachment_0.png",
-    "Latitude": 36.043451719876728,
-    "Longitude": -115.18080353736879
-  },
-  {
     "UniqueId": 65911,
     "Timestamp": "2026-12-16 19:17",
     "IncidentType": "Stalled vehicle",
@@ -1370,5 +1342,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902929/attachment_0.jpg",
     "Latitude": 36.306577799999999,
     "Longitude": -115.27855580000001
+  },
+  {
+    "UniqueId": 66008,
+    "Timestamp": "2026-12-17 19:12",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Boulder Hwy",
+    "Relationship": "at",
+    "CrossStreet": "I-11",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:12 PM, Dec 17 2026 Crash on SB Boulder Hwy\u00A0at I-11. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902930/attachment_0.png",
+    "Latitude": 36.135517917695289,
+    "Longitude": -115.09028440626055
   }
 ]
