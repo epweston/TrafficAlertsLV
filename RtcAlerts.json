@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65922,
-    "Timestamp": "2026-12-17 02:48",
-    "IncidentType": "Police activity",
-    "Direction": "SB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "All lanes are blocked. Use other routes",
-    "Notes": "2:48 AM, Dec 17 2026 Police activity on SB Durango Dr\u00A0at Tropicana Ave. All lanes are blocked. Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3901646/attachment_0.png",
-    "Latitude": 36.100141600000001,
-    "Longitude": -115.2793594
-  },
-  {
     "UniqueId": 65923,
     "Timestamp": "2026-12-17 03:48",
     "IncidentType": "Crash",
@@ -1426,5 +1412,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903006/attachment_0.png",
     "Latitude": 35.984309228710906,
     "Longitude": -115.18096446990968
+  },
+  {
+    "UniqueId": 66026,
+    "Timestamp": "2026-12-18 03:22",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Lamb Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:22 AM, Dec 18 2026 Crash on NB Lamb Blvd\u00A0before Charleston Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903036/attachment_0.png",
+    "Latitude": 36.158866499999988,
+    "Longitude": -115.08010710000001
   }
 ]
