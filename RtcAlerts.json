@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65976,
-    "Timestamp": "2026-12-17 14:08",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Russell Rd",
-    "Relationship": "at",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "2:08 PM, Dec 17 2026 Crash on EB Russell Rd\u00A0at Durango Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902725/attachment_0.png",
-    "Latitude": 36.085291499999997,
-    "Longitude": -115.27931080000001
-  },
-  {
     "UniqueId": 65977,
     "Timestamp": "2026-12-17 14:40",
     "IncidentType": "Crash",
@@ -1328,5 +1314,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903964/attachment_0.png",
     "Latitude": 36.246738399999998,
     "Longitude": -115.2076361
+  },
+  {
+    "UniqueId": 66073,
+    "Timestamp": "2026-12-18 14:10",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Windmill Ln",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:10 PM, Dec 18 2026 Stalled vehicle on NB 215 Southern Beltway\u00A0at Windmill Ln. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903970/attachment_0.png",
+    "Latitude": 36.042627600123957,
+    "Longitude": -115.13402582473329
+  },
+  {
+    "UniqueId": 66074,
+    "Timestamp": "2026-12-18 14:11",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Jones Blvd",
+    "Impact": "Intersection Partially Blocked",
+    "Notes": "2:11 PM, Dec 18 2026 Crash on WB 215 Southern Beltway\u00A0at Jones Blvd. Intersection Partially Blocked",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903972/attachment_0.jpg",
+    "Latitude": 36.173872897631313,
+    "Longitude": -115.2240943740902
+  },
+  {
+    "UniqueId": 66075,
+    "Timestamp": "2026-12-18 14:14",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Sloan Lane",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "2:14 PM, Dec 18 2026 Crash on NB Sloan Lane\u00A0at Charleston Blvd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903985/attachment_0.png",
+    "Latitude": 36.159346999999997,
+    "Longitude": -115.0473999
   }
 ]
