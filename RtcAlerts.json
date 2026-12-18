@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65969,
-    "Timestamp": "2026-12-17 13:32",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Civic Center Dr",
-    "Impact": "Left lanes blocked.",
-    "Notes": "1:32 PM, Dec 17 2026 Crash on EB Lake Mead Blvd\u00A0before Civic Center Dr. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902652/attachment_0.jpg",
-    "Latitude": 36.195946300000003,
-    "Longitude": -115.11643030000001
-  },
-  {
     "UniqueId": 65970,
     "Timestamp": "2026-12-17 13:37",
     "IncidentType": "Crash",
@@ -1370,5 +1356,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903942/attachment_0.png",
     "Latitude": 36.282633238759672,
     "Longitude": -115.02613173440233
+  },
+  {
+    "UniqueId": 66069,
+    "Timestamp": "2026-12-18 13:27",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "before",
+    "CrossStreet": "Stewart Ave",
+    "Impact": "All lanes are blocked.",
+    "Notes": "1:27 PM, Dec 18 2026 Crash on SB Eastern Ave\u00A0before Stewart Ave. All lanes are blocked.",
+    "ImagePath": "",
+    "Latitude": 36.16654933682149,
+    "Longitude": -115.11579751968384
+  },
+  {
+    "UniqueId": 66070,
+    "Timestamp": "2026-12-18 13:29",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Eastern Ave",
+    "Relationship": "after",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "1:29 PM, Dec 18 2026 Crash on SB Eastern Ave\u00A0after Flamingo Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903947/attachment_0.jpg",
+    "Latitude": 36.114684821466277,
+    "Longitude": -115.11920389996433
   }
 ]
