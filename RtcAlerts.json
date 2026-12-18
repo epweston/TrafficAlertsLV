@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65900,
-    "Timestamp": "2026-12-16 17:18",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Frank Sinatra Dr",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:18 PM, Dec 16 2026 Crash on SB Frank Sinatra Dr\u00A0at I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901547/attachment_0.png",
-    "Latitude": 36.102020600000003,
-    "Longitude": -115.17928480000001
-  },
-  {
-    "UniqueId": 65901,
-    "Timestamp": "2026-12-16 17:19",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "after",
-    "CrossStreet": "Hualapai Way",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:19 PM, Dec 16 2026 Crash on WB Cheyenne Ave\u00A0after Hualapai Way. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901567/attachment_0.png",
-    "Latitude": 36.218254000000002,
-    "Longitude": -115.31559660000001
-  },
-  {
     "UniqueId": 65902,
     "Timestamp": "2026-12-16 17:30",
     "IncidentType": "Crash",
@@ -1342,5 +1314,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902880/attachment_0.png",
     "Latitude": 36.144043678496175,
     "Longitude": -115.17114596721193
+  },
+  {
+    "UniqueId": 65997,
+    "Timestamp": "2026-12-17 17:16",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Boulder Hwy",
+    "Relationship": "before",
+    "CrossStreet": "Desert Inn Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:16 PM, Dec 17 2026 Crash on SB Boulder Hwy\u00A0before Desert Inn Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902902/attachment_0.png",
+    "Latitude": 36.130076181521673,
+    "Longitude": -115.08395114089632
+  },
+  {
+    "UniqueId": 65998,
+    "Timestamp": "2026-12-17 17:17",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:17 PM, Dec 17 2026 Crash on NB I-15\u00A0at Flamingo Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902904/attachment_0.png",
+    "Latitude": 36.114494117320874,
+    "Longitude": -115.18065333366396
   }
 ]
