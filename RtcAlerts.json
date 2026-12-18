@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65917,
-    "Timestamp": "2026-12-16 21:36",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Starr Ave",
-    "Impact": "Right lanes blocked.",
-    "Notes": "9:36 PM, Dec 16 2026 Crash on SB Las Vegas Blvd\u00A0after Starr Ave. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/16/file_attachments/3901599/attachment_0.png",
-    "Latitude": 35.984751500000002,
-    "Longitude": -115.1727827
-  },
-  {
     "UniqueId": 65918,
     "Timestamp": "2026-12-16 21:52",
     "IncidentType": "Crash",
@@ -1384,5 +1370,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902962/attachment_0.png",
     "Latitude": 36.112973083499654,
     "Longitude": -115.0646209842639
+  },
+  {
+    "UniqueId": 66017,
+    "Timestamp": "2026-12-17 21:35",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:35 PM, Dec 17 2026 Stalled vehicle on NB I-15\u00A0at Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902940/attachment_0.png",
+    "Latitude": 36.085973850000002,
+    "Longitude": -115.18076596
   }
 ]
