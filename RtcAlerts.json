@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66001,
-    "Timestamp": "2026-12-17 17:43",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "at",
-    "CrossStreet": "Spencer St",
-    "Impact": "",
-    "Notes": "5:43 PM, Dec 17 2026 Crash on WB Tropicana Ave\u00A0at Spencer St. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902911/attachment_0.png",
-    "Latitude": 36.101021600000003,
-    "Longitude": -115.1279854
-  },
-  {
     "UniqueId": 66002,
     "Timestamp": "2026-12-17 17:51",
     "IncidentType": "Stalled vehicle",
@@ -1482,5 +1468,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904135/attachment_0.png",
     "Latitude": 36.056949000000003,
     "Longitude": -115.1184136
+  },
+  {
+    "UniqueId": 66109,
+    "Timestamp": "2026-12-18 17:44",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Fremont St",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "5:44 PM, Dec 18 2026 Crash on NB Fremont St\u00A0at Charleston Blvd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904120/attachment_0.png",
+    "Latitude": 36.158918499999999,
+    "Longitude": -115.11649490000001
   }
 ]
