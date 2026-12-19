@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66003,
-    "Timestamp": "2026-12-17 18:10",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Rancho Dr",
-    "Impact": "Center lane blocked.",
-    "Notes": "6:10 PM, Dec 17 2026 Crash on SB I-11\u00A0after Rancho Dr. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902925/attachment_0.png",
-    "Latitude": 36.17515833813831,
-    "Longitude": -115.17439842224121
-  },
-  {
-    "UniqueId": 66004,
-    "Timestamp": "2026-12-17 18:16",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Paradise Rd",
-    "Relationship": "at",
-    "CrossStreet": "White Dr",
-    "Impact": "All NB and SB lanes are blocked.",
-    "Notes": "6:16 PM, Dec 17 2026 Crash on SB Paradise Rd\u00A0at White Dr. All NB and SB lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902943/attachment_0.png",
-    "Latitude": 36.060875899999999,
-    "Longitude": -115.14108210000001
-  },
-  {
-    "UniqueId": 66005,
-    "Timestamp": "2026-12-17 18:18",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:18 PM, Dec 17 2026 Stalled vehicle on NB I-15\u00A0after Sahara Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902926/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 66006,
     "Timestamp": "2026-12-17 18:37",
     "IncidentType": "Crash",
@@ -1510,5 +1468,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904138/attachment_0.jpg",
     "Latitude": 36.1701117,
     "Longitude": -115.2059091
+  },
+  {
+    "UniqueId": 66113,
+    "Timestamp": "2026-12-18 18:22",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Summerlin Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:22 PM, Dec 18 2026 Crash on EB Summerlin Pkwy\u00A0at Buffalo Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904152/attachment_0.png",
+    "Latitude": 36.178483896259188,
+    "Longitude": -115.25997161865236
+  },
+  {
+    "UniqueId": 66114,
+    "Timestamp": "2026-12-18 18:24",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:24 PM, Dec 18 2026 Crash on NB I-15\u00A0at Sahara Ave on ramp. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904153/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
   }
 ]
