@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66073,
-    "Timestamp": "2026-12-18 14:10",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Windmill Ln",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "2:10 PM, Dec 18 2026 Stalled vehicle on NB 215 Southern Beltway\u00A0at Windmill Ln. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903970/attachment_0.png",
-    "Latitude": 36.042627600123957,
-    "Longitude": -115.13402582473329
-  },
-  {
-    "UniqueId": 66074,
-    "Timestamp": "2026-12-18 14:11",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Intersection Partially Blocked",
-    "Notes": "2:11 PM, Dec 18 2026 Crash on WB 215 Southern Beltway\u00A0at Jones Blvd. Intersection Partially Blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903972/attachment_0.jpg",
-    "Latitude": 36.173872897631313,
-    "Longitude": -115.2240943740902
-  },
-  {
     "UniqueId": 66075,
     "Timestamp": "2026-12-18 14:14",
     "IncidentType": "Crash",
@@ -1440,5 +1412,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904401/attachment_0.jpg",
     "Latitude": 36.024129599999988,
     "Longitude": -115.15457050000001
+  },
+  {
+    "UniqueId": 66177,
+    "Timestamp": "2026-12-19 14:08",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Ann Rd",
+    "Relationship": "at",
+    "CrossStreet": "Durango Dr",
+    "Impact": "Intersection partially blocked",
+    "Notes": "2:08 PM, Dec 19 2026 Crash on WB Ann Rd\u00A0at Durango Dr. Intersection partially blocked",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904402/attachment_0.jpg",
+    "Latitude": 36.262912100000001,
+    "Longitude": -115.2786974
   }
 ]
