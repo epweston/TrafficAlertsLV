@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66015,
-    "Timestamp": "2026-12-17 20:52",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Lamb Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:52 PM, Dec 17 2026 Crash on NB I-15\u00A0at Lamb Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902939/attachment_0.png",
-    "Latitude": 36.258134290000001,
-    "Longitude": -115.07989877
-  },
-  {
-    "UniqueId": 66016,
-    "Timestamp": "2026-12-17 21:27",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Boulder Hwy",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:27 PM, Dec 17 2026 Crash on NB Nellis Blvd\u00A0before Boulder Hwy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902962/attachment_0.png",
-    "Latitude": 36.112973083499654,
-    "Longitude": -115.0646209842639
-  },
-  {
     "UniqueId": 66017,
     "Timestamp": "2026-12-17 21:35",
     "IncidentType": "Stalled vehicle",
@@ -1496,5 +1468,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904182/attachment_0.png",
     "Latitude": 36.042627600123957,
     "Longitude": -115.13402582473329
+  },
+  {
+    "UniqueId": 66123,
+    "Timestamp": "2026-12-18 21:33",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "from",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "9:33 PM, Dec 18 2026 Crash on SB I-11\u00A0from Craig Rd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904201/attachment_0.png",
+    "Latitude": 36.24008509526989,
+    "Longitude": -115.10174274444582
   }
 ]
