@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 65992,
-    "Timestamp": "2026-12-17 16:56",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "St Rose Pkwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:56 PM, Dec 17 2026 Stalled vehicle on SB I-15\u00A0after St Rose Pkwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902876/attachment_0.png",
-    "Latitude": 35.962029259465844,
-    "Longitude": -115.18155555355972
-  },
-  {
-    "UniqueId": 65993,
-    "Timestamp": "2026-12-17 16:56",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Ann Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:56 PM, Dec 17 2026 Stalled vehicle on NB I-11\u00A0before Ann Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902875/attachment_0.png",
-    "Latitude": 36.26305439011032,
-    "Longitude": -115.25378367086844
-  },
-  {
-    "UniqueId": 65994,
-    "Timestamp": "2026-12-17 16:59",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:59 PM, Dec 17 2026 Crash on NB Rainbow Blvd\u00A0before Lake Mead Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902877/attachment_0.png",
-    "Latitude": 36.195871494894334,
-    "Longitude": -115.24199008941652
-  },
-  {
     "UniqueId": 65995,
     "Timestamp": "2026-12-17 17:01",
     "IncidentType": "Crash",
@@ -1524,5 +1482,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904108/attachment_0.png",
     "Latitude": 36.011871323210563,
     "Longitude": -114.99005374546798
+  },
+  {
+    "UniqueId": 66103,
+    "Timestamp": "2026-12-18 16:57",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Jones Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Ann Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:57 PM, Dec 18 2026 Crash on NB Jones Blvd\u00A0at Ann Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904125/attachment_0.png",
+    "Latitude": 36.260987399999998,
+    "Longitude": -115.22539430000001
   }
 ]
