@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 65989,
-    "Timestamp": "2026-12-17 16:14",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Patrick Ln",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:14 PM, Dec 17 2026 Crash on SB Eastern Ave\u00A0at Patrick Ln. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902865/attachment_0.png",
-    "Latitude": 36.078885564886015,
-    "Longitude": -115.11877475491141
-  },
-  {
     "UniqueId": 65990,
     "Timestamp": "2026-12-17 16:30",
     "IncidentType": "Police activity",
@@ -1454,5 +1440,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904074/attachment_0.png",
     "Latitude": 36.173872897631313,
     "Longitude": -115.2240943740902
+  },
+  {
+    "UniqueId": 66095,
+    "Timestamp": "2026-12-18 16:12",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:12 PM, Dec 18 2026 Stalled vehicle on NB I-15\u00A0after Sahara Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904092/attachment_0.png",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 66096,
+    "Timestamp": "2026-12-18 16:14",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:14 PM, Dec 18 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0before Rainbow Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904077/attachment_0.png",
+    "Latitude": 36.275373984021336,
+    "Longitude": -115.24246214142418
   }
 ]
