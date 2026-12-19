@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66019,
-    "Timestamp": "2026-12-17 22:19",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "from",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "10:19 PM, Dec 17 2026 Crash on SB I-11 onramp from Jones Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902985/attachment_0.png",
-    "Latitude": 36.173306500000002,
-    "Longitude": -115.2242504
-  },
-  {
-    "UniqueId": 66020,
-    "Timestamp": "2026-12-17 22:21",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Desert Foothills Dr",
-    "Relationship": "at",
-    "CrossStreet": "Alta Dr",
-    "Impact": "All NB lanes are blocked.",
-    "Notes": "10:21 PM, Dec 17 2026 Crash on NB Desert Foothills Dr\u00A0at Alta Dr. All NB lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902966/attachment_0.png",
-    "Latitude": 36.1713722,
-    "Longitude": -115.3553483
-  },
-  {
     "UniqueId": 66021,
     "Timestamp": "2026-12-17 22:54",
     "IncidentType": "Crash",
@@ -1482,5 +1454,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904184/attachment_0.png",
     "Latitude": 36.026146300000001,
     "Longitude": -115.2786598
+  },
+  {
+    "UniqueId": 66126,
+    "Timestamp": "2026-12-18 22:31",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Washington Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:31 PM, Dec 18 2026 Stalled vehicle on SB I-15\u00A0at Washington Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904208/attachment_0.png",
+    "Latitude": 36.18108189032673,
+    "Longitude": -115.14517307281496
+  },
+  {
+    "UniqueId": 66127,
+    "Timestamp": "2026-12-18 22:33",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:33 PM, Dec 18 2026 Stalled vehicle on SB I-15\u00A0after Cheyenne Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904185/attachment_0.png",
+    "Latitude": 36.217617875912651,
+    "Longitude": -115.12388861409171
   }
 ]
