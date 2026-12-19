@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 65999,
-    "Timestamp": "2026-12-17 17:37",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "All SB lanes are blocked.",
-    "Notes": "5:37 PM, Dec 17 2026 Crash on SB Rainbow Blvd\u00A0after Cheyenne Ave. All SB lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902907/attachment_0.png",
-    "Latitude": 36.218206485249539,
-    "Longitude": -115.24233341636517
-  },
-  {
-    "UniqueId": 66000,
-    "Timestamp": "2026-12-17 17:41",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Oquendo Rd",
-    "Impact": "Left lanes blocked.",
-    "Notes": "5:41 PM, Dec 17 2026 Crash on NB Decatur Blvd\u00A0at Oquendo Rd. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/17/file_attachments/3902909/attachment_0.png",
-    "Latitude": 36.082644400085449,
-    "Longitude": -115.2078938484192
-  },
-  {
     "UniqueId": 66001,
     "Timestamp": "2026-12-17 17:43",
     "IncidentType": "Crash",
@@ -1482,5 +1454,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904117/attachment_0.png",
     "Latitude": 36.289875459999998,
     "Longitude": -115.07998461
+  },
+  {
+    "UniqueId": 66107,
+    "Timestamp": "2026-12-18 17:36",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:36 PM, Dec 18 2026 Stalled vehicle on SB I-11\u00A0at Craig Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904134/attachment_0.png",
+    "Latitude": 36.24008509526989,
+    "Longitude": -115.10174274444582
+  },
+  {
+    "UniqueId": 66108,
+    "Timestamp": "2026-12-18 17:38",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Warm Springs Rd",
+    "Relationship": "before",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:38 PM, Dec 18 2026 Crash on EB Warm Springs Rd\u00A0before Eastern Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904135/attachment_0.png",
+    "Latitude": 36.056949000000003,
+    "Longitude": -115.1184136
   }
 ]
