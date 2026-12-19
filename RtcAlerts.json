@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66072,
-    "Timestamp": "2026-12-18 13:58",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lone Mountain Rd",
-    "Relationship": "at",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:58 PM, Dec 18 2026 Crash on EB Lone Mountain Rd\u00A0at Decatur Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903964/attachment_0.png",
-    "Latitude": 36.246738399999998,
-    "Longitude": -115.2076361
-  },
-  {
     "UniqueId": 66073,
     "Timestamp": "2026-12-18 14:10",
     "IncidentType": "Stalled vehicle",
@@ -1440,5 +1426,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904379/attachment_0.png",
     "Latitude": 36.195684399999998,
     "Longitude": -115.14291420000001
+  },
+  {
+    "UniqueId": 66176,
+    "Timestamp": "2026-12-19 14:02",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Bermuda Rd",
+    "Relationship": "before",
+    "CrossStreet": "Agate Ave",
+    "Impact": "Right lanes blocked.",
+    "Notes": "2:02 PM, Dec 19 2026 Crash on SB Bermuda Rd\u00A0before Agate Ave. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904401/attachment_0.jpg",
+    "Latitude": 36.024129599999988,
+    "Longitude": -115.15457050000001
   }
 ]
