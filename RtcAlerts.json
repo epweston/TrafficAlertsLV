@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 66053,
-    "Timestamp": "2026-12-18 10:52",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Patrick Ln",
-    "Impact": "All lanes are blocked.",
-    "Notes": "10:52 AM, Dec 18 2026 Crash on SB Decatur Blvd\u00A0after Patrick Ln. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903700/attachment_0.jpg",
-    "Latitude": 36.079031000000001,
-    "Longitude": -115.207995
-  },
-  {
-    "UniqueId": 66054,
-    "Timestamp": "2026-12-18 10:58",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "10:58 AM, Dec 18 2026 Stalled vehicle on NB I-15\u00A0before Blue Diamond Rd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903716/attachment_0.png",
-    "Latitude": 36.043451719876728,
-    "Longitude": -115.18080353736879
-  },
-  {
-    "UniqueId": 66055,
-    "Timestamp": "2026-12-18 11:08",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "over",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:08 AM, Dec 18 2026 Crash on NB I-11\u00A0over Tropicana Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903750/attachment_0.jpg",
-    "Latitude": 36.100573374055692,
-    "Longitude": -115.18049240112306
-  },
-  {
-    "UniqueId": 66056,
-    "Timestamp": "2026-12-18 11:12",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "11:12 AM, Dec 18 2026 Stalled vehicle on NB I-15\u00A0after Blue Diamond Rd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3903759/attachment_0.png",
-    "Latitude": 36.043451719876728,
-    "Longitude": -115.18080353736879
-  },
-  {
     "UniqueId": 66057,
     "Timestamp": "2026-12-18 12:06",
     "IncidentType": "Stalled vehicle",
@@ -1496,5 +1440,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904337/attachment_0.png",
     "Latitude": 36.056967700000001,
     "Longitude": -115.1543886
+  },
+  {
+    "UniqueId": 66160,
+    "Timestamp": "2026-12-19 11:08",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Lone Mountain Rd",
+    "Relationship": "before",
+    "CrossStreet": "Fort Apache Rd",
+    "Impact": "Multiple lanes blocked.",
+    "Notes": "11:08 AM, Dec 19 2026 Crash on WB Lone Mountain Rd\u00A0before Fort Apache Rd. Multiple lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904350/attachment_0.png",
+    "Latitude": 36.248164099999997,
+    "Longitude": -115.2974019
   }
 ]
