@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66154,
-    "Timestamp": "2026-12-19 09:15",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:15 AM, Dec 19 2026 Stalled vehicle on NB I-11\u00A0at Charleston Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904277/attachment_0.png",
-    "Latitude": 36.158801293307732,
-    "Longitude": -115.09162008762361
-  },
-  {
     "UniqueId": 66155,
     "Timestamp": "2026-12-19 10:06",
     "IncidentType": "Crash",
@@ -1020,5 +1006,19 @@
     "ImagePath": "",
     "Latitude": 36.100573374055692,
     "Longitude": -115.18049240112306
+  },
+  {
+    "UniqueId": 66237,
+    "Timestamp": "2026-12-20 09:30",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Us-95",
+    "Relationship": "near",
+    "CrossStreet": "Mile 121",
+    "Impact": "All Southbound lanes are temporarily closed. Use other routes",
+    "Notes": "9:30 AM, Dec 20 2026 Crash on SB US-95 near Mile 121. All Southbound lanes are temporarily closed. Use other routes",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904555/attachment_0.png",
+    "Latitude": null,
+    "Longitude": null
   }
 ]
