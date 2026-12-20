@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66102,
-    "Timestamp": "2026-12-18 16:51",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Horizon Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:51 PM, Dec 18 2026 Stalled vehicle on SB I-11\u00A0before Horizon Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904108/attachment_0.png",
-    "Latitude": 36.011871323210563,
-    "Longitude": -114.99005374546798
-  },
-  {
-    "UniqueId": 66103,
-    "Timestamp": "2026-12-18 16:57",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Ann Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:57 PM, Dec 18 2026 Crash on NB Jones Blvd\u00A0at Ann Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904125/attachment_0.png",
-    "Latitude": 36.260987399999998,
-    "Longitude": -115.22539430000001
-  },
-  {
-    "UniqueId": 66104,
-    "Timestamp": "2026-12-18 17:03",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Spring Mountain Rd",
-    "Relationship": "after",
-    "CrossStreet": "Procyon St 2",
-    "Impact": "",
-    "Notes": "5:03 PM, Dec 18 2026 Crash on WB Spring Mountain Rd\u00A0after Procyon St. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904128/attachment_0.png",
-    "Latitude": 36.126508200000004,
-    "Longitude": -115.18786849999999
-  },
-  {
     "UniqueId": 66105,
     "Timestamp": "2026-12-18 17:25",
     "IncidentType": "Crash",
@@ -1174,5 +1132,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904399/attachment_0.png",
     "Latitude": 35.984309228710906,
     "Longitude": -115.18096446990968
+  },
+  {
+    "UniqueId": 66187,
+    "Timestamp": "2026-12-19 17:10",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:10 PM, Dec 19 2026 Stalled vehicle on NB I-11\u00A0before Eastern Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904416/attachment_0.png",
+    "Latitude": 36.167848542478005,
+    "Longitude": -115.11594772338869
   }
 ]
