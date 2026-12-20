@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66119,
-    "Timestamp": "2026-12-18 19:45",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Mile 5",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:45 PM, Dec 18 2026 Stalled vehicle on NB I-15\u00A0after Mile 5. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904172/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
-    "UniqueId": 66120,
-    "Timestamp": "2026-12-18 19:54",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:54 PM, Dec 18 2026 Crash on NB I-15\u00A0at Tropicana Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904160/attachment_0.jpg",
-    "Latitude": 36.100677398719725,
-    "Longitude": -115.1805353164673
-  },
-  {
     "UniqueId": 66121,
     "Timestamp": "2026-12-18 20:32",
     "IncidentType": "Stalled vehicle",
@@ -1104,5 +1076,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904439/attachment_0.png",
     "Latitude": 36.020538700000003,
     "Longitude": -115.29798
+  },
+  {
+    "UniqueId": 66199,
+    "Timestamp": "2026-12-19 19:58",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Cheyenne Ave",
+    "Relationship": "before",
+    "CrossStreet": "215 Western Beltway",
+    "Impact": "Multiple lanes blocked.",
+    "Notes": "7:58 PM, Dec 19 2026 Crash on WB Cheyenne Ave\u00A0before 215 Western Beltway. Multiple lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904461/attachment_0.png",
+    "Latitude": 36.219060749999997,
+    "Longitude": -115.32765125
   }
 ]
