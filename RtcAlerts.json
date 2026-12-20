@@ -1,75 +1,5 @@
 [
   {
-    "UniqueId": 66113,
-    "Timestamp": "2026-12-18 18:22",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:22 PM, Dec 18 2026 Crash on EB Summerlin Pkwy\u00A0at Buffalo Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904152/attachment_0.png",
-    "Latitude": 36.178483896259188,
-    "Longitude": -115.25997161865236
-  },
-  {
-    "UniqueId": 66114,
-    "Timestamp": "2026-12-18 18:24",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:24 PM, Dec 18 2026 Crash on NB I-15\u00A0at Sahara Ave on ramp. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904153/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
-    "UniqueId": 66115,
-    "Timestamp": "2026-12-18 18:36",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:36 PM, Dec 18 2026 Crash on WB 215 Southern Beltway\u00A0at Las Vegas Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904155/attachment_0.png",
-    "Latitude": 36.063514658779816,
-    "Longitude": -115.1723385276652
-  },
-  {
-    "UniqueId": 66116,
-    "Timestamp": "2026-12-18 18:45",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Tropical Pkwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:45 PM, Dec 18 2026 Stalled vehicle on NB I-15\u00A0before Tropical Pkwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904156/attachment_0.png",
-    "Latitude": 36.272856280056651,
-    "Longitude": -115.26267889281597
-  },
-  {
-    "UniqueId": 66117,
-    "Timestamp": "2026-12-18 18:59",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Apple Dr",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "6:59 PM, Dec 18 2026 Crash on EB Charleston Blvd\u00A0before Apple Dr. 2 Right lanes blocked.",
-    "ImagePath": "",
-    "Latitude": 36.159044100000003,
-    "Longitude": -115.3031232
-  },
-  {
     "UniqueId": 66118,
     "Timestamp": "2026-12-18 19:19",
     "IncidentType": "Stalled vehicle",
@@ -1132,5 +1062,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904441/attachment_0.png",
     "Latitude": 36.023410016643204,
     "Longitude": -115.10067737781434
+  },
+  {
+    "UniqueId": 66195,
+    "Timestamp": "2026-12-19 19:00",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Fifth St",
+    "Relationship": "at",
+    "CrossStreet": "Azure Ave",
+    "Impact": "All lanes are blocked.",
+    "Notes": "7:00 PM, Dec 19 2026 Crash on SB Fifth St\u00A0at Azure Ave. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904434/attachment_0.png",
+    "Latitude": 36.2725486,
+    "Longitude": -115.1350052
   }
 ]
