@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 66147,
-    "Timestamp": "2026-12-19 05:34",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Valley View Blvd",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "5:34 AM, Dec 19 2026 Crash on NB I-11\u00A0at Valley View Blvd. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904287/attachment_0.png",
-    "Latitude": 36.176171251817379,
-    "Longitude": -115.19257306423404
-  },
-  {
-    "UniqueId": 66148,
-    "Timestamp": "2026-12-19 05:43",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Flamingo Rd",
-    "Relationship": "before",
-    "CrossStreet": "Duneville St",
-    "Impact": "",
-    "Notes": "5:43 AM, Dec 19 2026 Crash on WB Flamingo Rd\u00A0before Duneville St. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904289/attachment_0.png",
-    "Latitude": 36.114829100000001,
-    "Longitude": -115.2206934
-  },
-  {
-    "UniqueId": 66149,
-    "Timestamp": "2026-12-19 06:47",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Blvd",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:47 AM, Dec 19 2026 Crash on EB Lake Mead Blvd\u00A0at I-11. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904269/attachment_0.png",
-    "Latitude": 36.196000602251971,
-    "Longitude": -115.24454390895161
-  },
-  {
-    "UniqueId": 66150,
-    "Timestamp": "2026-12-19 06:48",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "St Rose Pkwy",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:48 AM, Dec 19 2026 Stalled vehicle on SB I-15\u00A0at St Rose Pkwy. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904292/attachment_0.png",
-    "Latitude": 35.962029259465844,
-    "Longitude": -115.18155555355972
-  },
-  {
     "UniqueId": 66151,
     "Timestamp": "2026-12-19 08:12",
     "IncidentType": "Stalled vehicle",
@@ -1062,5 +1006,19 @@
     "ImagePath": "",
     "Latitude": 36.144307300000008,
     "Longitude": -115.3318156
+  },
+  {
+    "UniqueId": 66224,
+    "Timestamp": "2026-12-20 06:50",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left shoulder blocked.",
+    "Notes": "6:50 AM, Dec 20 2026 Stalled vehicle on NB I-11\u00A0before Charleston Blvd. Left shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904545/attachment_0.png",
+    "Latitude": 36.158801293307732,
+    "Longitude": -115.09162008762361
   }
 ]
