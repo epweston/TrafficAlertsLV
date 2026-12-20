@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 66107,
-    "Timestamp": "2026-12-18 17:36",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:36 PM, Dec 18 2026 Stalled vehicle on SB I-11\u00A0at Craig Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904134/attachment_0.png",
-    "Latitude": 36.24008509526989,
-    "Longitude": -115.10174274444582
-  },
-  {
-    "UniqueId": 66108,
-    "Timestamp": "2026-12-18 17:38",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Warm Springs Rd",
-    "Relationship": "before",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:38 PM, Dec 18 2026 Crash on EB Warm Springs Rd\u00A0before Eastern Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904135/attachment_0.png",
-    "Latitude": 36.056949000000003,
-    "Longitude": -115.1184136
-  },
-  {
-    "UniqueId": 66109,
-    "Timestamp": "2026-12-18 17:44",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Fremont St",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:44 PM, Dec 18 2026 Crash on NB Fremont St\u00A0at Charleston Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904120/attachment_0.png",
-    "Latitude": 36.158918499999999,
-    "Longitude": -115.11649490000001
-  },
-  {
-    "UniqueId": 66110,
-    "Timestamp": "2026-12-18 17:49",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:49 PM, Dec 18 2026 Stalled vehicle on SB I-15\u00A0at Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904141/attachment_0.png",
-    "Latitude": 36.114494117320874,
-    "Longitude": -115.18065333366396
-  },
-  {
     "UniqueId": 66111,
     "Timestamp": "2026-12-18 17:58",
     "IncidentType": "Crash",
@@ -1146,5 +1090,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904423/attachment_0.png",
     "Latitude": 36.174089876760839,
     "Longitude": -115.22410077507317
+  },
+  {
+    "UniqueId": 66190,
+    "Timestamp": "2026-12-19 17:47",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lanes blocked.",
+    "Notes": "5:47 PM, Dec 19 2026 Crash on NB I-15\u00A0at Charleston Blvd. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904418/attachment_0.png",
+    "Latitude": 36.15899619479174,
+    "Longitude": -115.16101956367494
+  },
+  {
+    "UniqueId": 66191,
+    "Timestamp": "2026-12-19 17:48",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Left shoulder blocked.",
+    "Notes": "5:48 PM, Dec 19 2026 Stalled vehicle on SB I-11\u00A0at 215 Southern Beltway. Left shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904426/attachment_0.png",
+    "Latitude": 36.033763127706131,
+    "Longitude": -115.01569752958496
   }
 ]
