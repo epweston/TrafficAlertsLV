@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 66181,
-    "Timestamp": "2026-12-19 14:51",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Boulder Hwy",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Left lanes blocked.",
-    "Notes": "2:51 PM, Dec 19 2026 Crash on NB Boulder Hwy\u00A0at Sahara Ave. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904396/attachment_0.jpg",
-    "Latitude": 36.145842600000002,
-    "Longitude": -115.10139150000001
-  },
-  {
-    "UniqueId": 66182,
-    "Timestamp": "2026-12-19 14:53",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Ann Rd",
-    "Relationship": "after",
-    "CrossStreet": "Durango Dr",
-    "Impact": "All lanes are blocked.",
-    "Notes": "2:53 PM, Dec 19 2026 Crash on EB Ann Rd\u00A0after Durango Dr. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904406/attachment_0.jpg",
-    "Latitude": 36.262912100000001,
-    "Longitude": -115.2786974
-  },
-  {
-    "UniqueId": 66183,
-    "Timestamp": "2026-12-19 15:12",
-    "IncidentType": "Vehicle on fire",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "off ramp. Left lane blocked.",
-    "Notes": "3:12 PM, Dec 19 2026 Vehicle on fire on SB I-11\u00A0at Tropicana Ave. off ramp. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904397/attachment_0.png",
-    "Latitude": 36.100573374055692,
-    "Longitude": -115.18049240112306
-  },
-  {
-    "UniqueId": 66184,
-    "Timestamp": "2026-12-19 15:17",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Losee Rd",
-    "Relationship": "at",
-    "CrossStreet": "Mendenhall Dr",
-    "Impact": "Right lanes blocked.",
-    "Notes": "3:17 PM, Dec 19 2026 Crash on SB Losee Rd\u00A0at Mendenhall Dr. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904398/attachment_0.png",
-    "Latitude": 36.241783699999999,
-    "Longitude": -115.11690520000001
-  },
-  {
     "UniqueId": 66185,
     "Timestamp": "2026-12-19 16:18",
     "IncidentType": "Stalled vehicle",
@@ -950,5 +894,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904687/attachment_0.png",
     "Latitude": 36.181332400000002,
     "Longitude": -115.2600266
+  },
+  {
+    "UniqueId": 66258,
+    "Timestamp": "2026-12-20 15:20",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:20 PM, Dec 20 2026 Stalled vehicle on NB I-15\u00A0after Flamingo Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904719/attachment_0.jpg",
+    "Latitude": 36.114494117320874,
+    "Longitude": -115.18065333366396
   }
 ]
