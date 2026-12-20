@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66160,
-    "Timestamp": "2026-12-19 11:08",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Lone Mountain Rd",
-    "Relationship": "before",
-    "CrossStreet": "Fort Apache Rd",
-    "Impact": "Multiple lanes blocked.",
-    "Notes": "11:08 AM, Dec 19 2026 Crash on WB Lone Mountain Rd\u00A0before Fort Apache Rd. Multiple lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904350/attachment_0.png",
-    "Latitude": 36.248164099999997,
-    "Longitude": -115.2974019
-  },
-  {
-    "UniqueId": 66161,
-    "Timestamp": "2026-12-19 11:14",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Horizon Dr",
-    "Impact": "Gore blocked.",
-    "Notes": "11:14 AM, Dec 19 2026 Stalled vehicle on SB I-11\u00A0after Horizon Dr. Gore blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904351/attachment_0.png",
-    "Latitude": 36.011871323210563,
-    "Longitude": -114.99005374546798
-  },
-  {
     "UniqueId": 66162,
     "Timestamp": "2026-12-19 11:16",
     "IncidentType": "Crash",
@@ -1034,5 +1006,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904628/attachment_0.jpg",
     "Latitude": 36.063556878517637,
     "Longitude": -115.18083173887375
+  },
+  {
+    "UniqueId": 66244,
+    "Timestamp": "2026-12-20 11:09",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:09 AM, Dec 20 2026 Stalled vehicle on NB I-15\u00A0after Tropicana Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904611/attachment_0.png",
+    "Latitude": 36.100677398719725,
+    "Longitude": -115.1805353164673
   }
 ]
