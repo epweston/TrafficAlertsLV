@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66123,
-    "Timestamp": "2026-12-18 21:33",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "from",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "9:33 PM, Dec 18 2026 Crash on SB I-11\u00A0from Craig Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904201/attachment_0.png",
-    "Latitude": 36.24008509526989,
-    "Longitude": -115.10174274444582
-  },
-  {
-    "UniqueId": 66124,
-    "Timestamp": "2026-12-18 21:40",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lone Mountain Rd",
-    "Relationship": "before",
-    "CrossStreet": "Cimarron Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:40 PM, Dec 18 2026 Crash on EB Lone Mountain Rd\u00A0before Cimarron Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904183/attachment_0.png",
-    "Latitude": 36.248077599999988,
-    "Longitude": -115.26979249999999
-  },
-  {
-    "UniqueId": 66125,
-    "Timestamp": "2026-12-18 22:05",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "at",
-    "CrossStreet": "Pebble Rd",
-    "Impact": "All lanes are blocked.",
-    "Notes": "10:05 PM, Dec 18 2026 Crash on SB Durango Dr\u00A0at Pebble Rd. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/18/file_attachments/3904184/attachment_0.png",
-    "Latitude": 36.026146300000001,
-    "Longitude": -115.2786598
-  },
-  {
     "UniqueId": 66126,
     "Timestamp": "2026-12-18 22:31",
     "IncidentType": "Stalled vehicle",
@@ -1118,5 +1076,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904467/attachment_0.png",
     "Latitude": 36.10072919730861,
     "Longitude": -115.18071603717371
+  },
+  {
+    "UniqueId": 66204,
+    "Timestamp": "2026-12-19 22:14",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Boulder Hwy",
+    "Relationship": "before",
+    "CrossStreet": "Nellis Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "10:14 PM, Dec 19 2026 Crash on NB Boulder Hwy\u00A0before Nellis Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904470/attachment_0.png",
+    "Latitude": 36.113265400000003,
+    "Longitude": -115.06468529999999
   }
 ]
