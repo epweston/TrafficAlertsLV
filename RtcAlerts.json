@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66237,
-    "Timestamp": "2026-12-20 09:30",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Us-95",
-    "Relationship": "near",
-    "CrossStreet": "Mile 121",
-    "Impact": "All Southbound lanes are temporarily closed. Use other routes",
-    "Notes": "9:30 AM, Dec 20 2026 Crash on SB US-95 near Mile 121. All Southbound lanes are temporarily closed. Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904555/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 66238,
     "Timestamp": "2026-12-20 09:52",
     "IncidentType": "Stalled vehicle",
@@ -1244,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905394/attachment_0.jpg",
     "Latitude": 36.04604550983511,
     "Longitude": -115.02263862305127
+  },
+  {
+    "UniqueId": 66326,
+    "Timestamp": "2026-12-21 09:40",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Airport Connector",
+    "Relationship": "before",
+    "CrossStreet": "Airport Tunnel",
+    "Impact": "Right lane blocked. Expect Delays",
+    "Notes": "9:40 AM, Dec 21 2026 Crash on NB Airport Connector\u00A0before Airport Tunnel . Right lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905427/attachment_0.jpg",
+    "Latitude": 36.070912589999999,
+    "Longitude": -115.14622432
   }
 ]
