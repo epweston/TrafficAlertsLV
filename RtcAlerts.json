@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66195,
-    "Timestamp": "2026-12-19 19:00",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Fifth St",
-    "Relationship": "at",
-    "CrossStreet": "Azure Ave",
-    "Impact": "All lanes are blocked.",
-    "Notes": "7:00 PM, Dec 19 2026 Crash on SB Fifth St\u00A0at Azure Ave. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904434/attachment_0.png",
-    "Latitude": 36.2725486,
-    "Longitude": -115.1350052
-  },
-  {
-    "UniqueId": 66196,
-    "Timestamp": "2026-12-19 19:10",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "before",
-    "CrossStreet": "215 Northern Beltway",
-    "Impact": "All lanes are blocked.",
-    "Notes": "7:10 PM, Dec 19 2026 Crash on SB Decatur Blvd\u00A0before 215 Northern Beltway. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904435/attachment_0.png",
-    "Latitude": 36.274993402897479,
-    "Longitude": -115.20656351050049
-  },
-  {
-    "UniqueId": 66197,
-    "Timestamp": "2026-12-19 19:12",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:12 PM, Dec 19 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904437/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 66198,
     "Timestamp": "2026-12-19 19:19",
     "IncidentType": "Crash",
@@ -1090,5 +1048,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904855/attachment_0.png",
     "Latitude": 41.127296600000001,
     "Longitude": -112.0255346
+  },
+  {
+    "UniqueId": 66282,
+    "Timestamp": "2026-12-20 19:14",
+    "IncidentType": "UPDATE: Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "before",
+    "CrossStreet": "Arroyo Grande Blvd",
+    "Impact": "All EB lanes are now open. WB Lanes remain blocked.",
+    "Notes": "7:14 PM, Dec 20 2026 UPDATE: Crash on EB Sunset Rd\u00A0before Arroyo Grande Blvd. All EB lanes are now open. WB Lanes remain blocked.",
+    "ImagePath": "",
+    "Latitude": 36.06369230838731,
+    "Longitude": -115.05865035448754
+  },
+  {
+    "UniqueId": 66283,
+    "Timestamp": "2026-12-20 19:17",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "at",
+    "CrossStreet": "I-11",
+    "Impact": "2 Right lanes blocked.",
+    "Notes": "7:17 PM, Dec 20 2026 Crash on WB Sunset Rd\u00A0at I-11. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904857/attachment_0.jpg",
+    "Latitude": 36.070325995097008,
+    "Longitude": -115.28861636686682
   }
 ]
