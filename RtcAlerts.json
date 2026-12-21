@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66216,
-    "Timestamp": "2026-12-20 03:28",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Pecos Rd",
-    "Relationship": "at",
-    "CrossStreet": "Owens Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "3:28 AM, Dec 20 2026 Crash on NB Pecos Rd\u00A0at Owens Ave. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904502/attachment_0.png",
-    "Latitude": 36.188139700000001,
-    "Longitude": -115.0983279
-  },
-  {
     "UniqueId": 66217,
     "Timestamp": "2026-12-20 03:54",
     "IncidentType": "Crash",
@@ -1048,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905001/attachment_0.png",
     "Latitude": 36.033552862846953,
     "Longitude": -115.01434604859962
+  },
+  {
+    "UniqueId": 66300,
+    "Timestamp": "2026-12-21 03:25",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Ann Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:25 AM, Dec 21 2026 Stalled vehicle on SB I-11\u00A0at Ann Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905004/attachment_0.png",
+    "Latitude": 36.26305439011032,
+    "Longitude": -115.25378367086844
   }
 ]
