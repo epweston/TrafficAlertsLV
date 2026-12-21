@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66198,
-    "Timestamp": "2026-12-19 19:19",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Ft Apache Rd",
-    "Relationship": "after",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "7:19 PM, Dec 19 2026 Crash on SB Ft Apache Rd\u00A0after Blue Diamond Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904439/attachment_0.png",
-    "Latitude": 36.020538700000003,
-    "Longitude": -115.29798
-  },
-  {
     "UniqueId": 66199,
     "Timestamp": "2026-12-19 19:58",
     "IncidentType": "Crash",
@@ -1076,5 +1062,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904857/attachment_0.jpg",
     "Latitude": 36.070325995097008,
     "Longitude": -115.28861636686682
+  },
+  {
+    "UniqueId": 66284,
+    "Timestamp": "2026-12-20 19:31",
+    "IncidentType": "UPDATE: Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "before",
+    "CrossStreet": "Arroyo Grande Blvd",
+    "Impact": "All EB and WB lanes are now open.",
+    "Notes": "7:31 PM, Dec 20 2026 UPDATE: Crash on EB Sunset Rd\u00A0before Arroyo Grande Blvd. All EB and WB lanes are now open.",
+    "ImagePath": "",
+    "Latitude": 36.06369230838731,
+    "Longitude": -115.05865035448754
+  },
+  {
+    "UniqueId": 66285,
+    "Timestamp": "2026-12-20 19:32",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "at",
+    "CrossStreet": "University Ctr Dr",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "7:32 PM, Dec 20 2026 Crash on EB Tropicana Ave\u00A0at University Ctr Dr. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904859/attachment_0.png",
+    "Latitude": 36.101074300000001,
+    "Longitude": -115.1459157
   }
 ]
