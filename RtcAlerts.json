@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66222,
-    "Timestamp": "2026-12-20 05:11",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Sloan Lane",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "5:11 AM, Dec 20 2026 Crash on EB Charleston Blvd\u00A0at Sloan Lane. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904531/attachment_0.png",
-    "Latitude": 36.159346999999997,
-    "Longitude": -115.0473999
-  },
-  {
     "UniqueId": 66223,
     "Timestamp": "2026-12-20 05:24",
     "IncidentType": "Crash",
@@ -1104,5 +1090,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905066/attachment_0.jpg",
     "Latitude": 36.107606599999997,
     "Longitude": -115.1007041
+  },
+  {
+    "UniqueId": 66310,
+    "Timestamp": "2026-12-21 05:17",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Blue Diamond Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:17 AM, Dec 21 2026 Stalled vehicle on NB I-15\u00A0at Blue Diamond Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905081/attachment_0.png",
+    "Latitude": 36.043451719876728,
+    "Longitude": -115.18080353736879
   }
 ]
