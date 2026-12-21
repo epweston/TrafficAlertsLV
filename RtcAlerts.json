@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66254,
-    "Timestamp": "2026-12-20 13:48",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Alta Dr",
-    "Relationship": "at",
-    "CrossStreet": "Upland Blvd",
-    "Impact": "Left lane blocked. Expect Delays",
-    "Notes": "1:48 PM, Dec 20 2026 Crash on WB Alta Dr\u00A0at Upland Blvd. Left lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904646/attachment_0.png",
-    "Latitude": 36.166077399999999,
-    "Longitude": -115.2176032
-  },
-  {
     "UniqueId": 66255,
     "Timestamp": "2026-12-20 14:17",
     "IncidentType": "Crash",
@@ -1258,5 +1244,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905881/attachment_0.png",
     "Latitude": 36.056285299999999,
     "Longitude": -115.0463513
+  },
+  {
+    "UniqueId": 66344,
+    "Timestamp": "2026-12-21 14:01",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "2:01 PM, Dec 21 2026 Crash on SB Decatur Blvd\u00A0after Charleston Blvd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905892/attachment_0.jpg",
+    "Latitude": 36.159069000000002,
+    "Longitude": -115.2059539
+  },
+  {
+    "UniqueId": 66345,
+    "Timestamp": "2026-12-21 14:03",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Clark Ave",
+    "Relationship": "at",
+    "CrossStreet": "6Th St Intersection",
+    "Impact": "",
+    "Notes": "2:03 PM, Dec 21 2026 Crash on WB Clark Ave\u00A0at 6th St. Intersection partially blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905876/attachment_0.png",
+    "Latitude": 36.164095600000003,
+    "Longitude": -115.1425824
   }
 ]
