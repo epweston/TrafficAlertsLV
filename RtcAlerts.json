@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66252,
-    "Timestamp": "2026-12-20 13:06",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Valley View Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Ali Baba Ln",
-    "Impact": "Intersection partially blocked",
-    "Notes": "1:06 PM, Dec 20 2026 Crash on SB Valley View Blvd\u00A0at Ali Baba Ln. Intersection partially blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904662/attachment_0.jpg",
-    "Latitude": 36.095429699999997,
-    "Longitude": -115.18985549999999
-  },
-  {
     "UniqueId": 66253,
     "Timestamp": "2026-12-20 13:40",
     "IncidentType": "Stalled vehicle",
@@ -1230,5 +1216,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905808/attachment_0.png",
     "Latitude": 36.17515833813831,
     "Longitude": -115.17439842224121
+  },
+  {
+    "UniqueId": 66340,
+    "Timestamp": "2026-12-21 13:03",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Lake Mead Pkwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:03 PM, Dec 21 2026 Stalled vehicle on SB I-11\u00A0at Lake Mead Pkwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905815/attachment_0.png",
+    "Latitude": 36.033761888112984,
+    "Longitude": -115.01539133343376
+  },
+  {
+    "UniqueId": 66341,
+    "Timestamp": "2026-12-21 13:07",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "Rainbow Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Spring Mtn Rd",
+    "Impact": "Left lane blocked. Expect Delays",
+    "Notes": "1:07 PM, Dec 21 2026 Stalled vehicle on NB Rainbow Blvd\u00A0after Spring Mtn Rd. Left lane blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905838/attachment_0.jpg",
+    "Latitude": 36.125772300000001,
+    "Longitude": -115.2428882
   }
 ]
