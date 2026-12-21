@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66246,
-    "Timestamp": "2026-12-20 11:24",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "11:24 AM, Dec 20 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0before Rainbow Blvd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904614/attachment_0.png",
-    "Latitude": 36.275373984021336,
-    "Longitude": -115.24246214142418
-  },
-  {
     "UniqueId": 66247,
     "Timestamp": "2026-12-20 11:49",
     "IncidentType": "Crash",
@@ -1230,5 +1216,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905662/attachment_0.jpg",
     "Latitude": 36.0849823,
     "Longitude": -115.2609581
+  },
+  {
+    "UniqueId": 66334,
+    "Timestamp": "2026-12-21 11:30",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Twain Ave",
+    "Impact": "2 Right lanes blocked. Expect Delays",
+    "Notes": "11:30 AM, Dec 21 2026 Crash on NB Nellis Blvd\u00A0before Twain Ave. 2 Right lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905680/attachment_0.png",
+    "Latitude": 36.122523919999999,
+    "Longitude": -115.06509306
   }
 ]
