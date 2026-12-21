@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66239,
-    "Timestamp": "2026-12-20 10:15",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Far Hills Ave",
-    "Impact": "Right lanes blocked.",
-    "Notes": "10:15 AM, Dec 20 2026 Crash on NB 215 Western Beltway\u00A0before Far Hills Ave. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904591/attachment_0.png",
-    "Latitude": 36.181486768045396,
-    "Longitude": -115.34132270562058
-  },
-  {
     "UniqueId": 66240,
     "Timestamp": "2026-12-20 10:48",
     "IncidentType": "Crash",
@@ -1272,5 +1258,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905526/attachment_0.jpg",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 66330,
+    "Timestamp": "2026-12-21 10:17",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Stephanie St",
+    "Relationship": "at",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Right lane blocked.",
+    "Notes": "10:17 AM, Dec 21 2026 Crash on NB Stephanie St\u00A0at 215 Southern Beltway. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905556/attachment_0.png",
+    "Latitude": 36.029356880000002,
+    "Longitude": -115.04715435
   }
 ]
