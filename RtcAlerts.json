@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66219,
-    "Timestamp": "2026-12-20 04:25",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:25 AM, Dec 20 2026 Stalled vehicle on NB I-15\u00A0at Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": 36.114494117320874,
-    "Longitude": -115.18065333366396
-  },
-  {
-    "UniqueId": 66220,
-    "Timestamp": "2026-12-20 04:33",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "at",
-    "CrossStreet": "Pavilion Center Dr",
-    "Impact": "3 Left lanes blocked.",
-    "Notes": "4:33 AM, Dec 20 2026 Crash on EB Sahara Ave\u00A0at Pavilion Center Dr. 3 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904489/attachment_0.jpg",
-    "Latitude": 36.144307300000008,
-    "Longitude": -115.3318156
-  },
-  {
     "UniqueId": 66221,
     "Timestamp": "2026-12-20 05:06",
     "IncidentType": "Stalled vehicle",
@@ -1062,5 +1034,19 @@
     "ImagePath": "",
     "Latitude": 36.033552862846953,
     "Longitude": -115.01434604859962
+  },
+  {
+    "UniqueId": 66304,
+    "Timestamp": "2026-12-21 04:30",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Ann Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:30 AM, Dec 21 2026 Stalled vehicle on SB I-11\u00A0at Ann Rd. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.26305439011032,
+    "Longitude": -115.25378367086844
   }
 ]
