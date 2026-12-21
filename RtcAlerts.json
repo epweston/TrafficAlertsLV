@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66209,
-    "Timestamp": "2026-12-19 23:43",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Tenaya Way",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "11:43 PM, Dec 19 2026 Crash on NB Tenaya Way\u00A0at Lake Mead Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904476/attachment_0.jpg",
-    "Latitude": 36.196142600000002,
-    "Longitude": -115.2512959
-  },
-  {
-    "UniqueId": 66210,
-    "Timestamp": "2026-12-19 23:54",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15 Collector Distributor",
-    "Relationship": "before",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:54 PM, Dec 19 2026 Crash on SB I-15 Collector Distributor\u00A0before 215 Southern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/19/file_attachments/3904478/attachment_0.png",
-    "Latitude": 41.127296600000001,
-    "Longitude": -112.0255346
-  },
-  {
     "UniqueId": 66211,
     "Timestamp": "2026-12-20 00:07",
     "IncidentType": "Crash",
@@ -1062,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904937/attachment_0.png",
     "Latitude": 36.108015126538987,
     "Longitude": -115.16397534437647
+  },
+  {
+    "UniqueId": 66294,
+    "Timestamp": "2026-12-20 23:54",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Russell Rd",
+    "Relationship": "before",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "11:54 PM, Dec 20 2026 Crash on EB Russell Rd\u00A0before Eastern Ave. Left lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.086265099999999,
+    "Longitude": -115.11888639999999
   }
 ]
