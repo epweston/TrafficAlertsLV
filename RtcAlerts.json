@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66280,
-    "Timestamp": "2026-12-20 18:25",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "before",
-    "CrossStreet": "Arroyo Grande Blvd",
-    "Impact": "All EB and WB lanes are blocked. Use other routes",
-    "Notes": "6:25 PM, Dec 20 2026 Crash on EB Sunset Rd\u00A0before Arroyo Grande Blvd. All EB and WB lanes are blocked. Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904906/attachment_0.png",
-    "Latitude": 36.06369230838731,
-    "Longitude": -115.05865035448754
-  },
-  {
     "UniqueId": 66281,
     "Timestamp": "2026-12-20 18:38",
     "IncidentType": "Crash",
@@ -1244,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906084/attachment_0.png",
     "Latitude": 36.279313100000003,
     "Longitude": -115.2648477
+  },
+  {
+    "UniqueId": 66370,
+    "Timestamp": "2026-12-21 18:32",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "",
+    "Notes": "6:32 PM, Dec 21 2026 Stalled vehicle on NB I-15\u00A0at Tropicana Ave on right shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906059/attachment_0.png",
+    "Latitude": 36.100677398719725,
+    "Longitude": -115.1805353164673
   }
 ]
