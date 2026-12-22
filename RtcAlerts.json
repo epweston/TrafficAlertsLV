@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66335,
-    "Timestamp": "2026-12-21 11:50",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "I-15",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:50 AM, Dec 21 2026 Crash on SB I-11\u00A0before I-15. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905732/attachment_0.png",
-    "Latitude": 36.174201411171254,
-    "Longitude": -115.1549688891995
-  },
-  {
-    "UniqueId": 66336,
-    "Timestamp": "2026-12-21 12:01",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Twain Ave",
-    "Impact": "2 Right lanes blocked. Expect Delays",
-    "Notes": "12:01 PM, Dec 21 2026 Crash on NB Nellis Blvd\u00A0before Twain Ave. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "",
-    "Latitude": 36.122523919999999,
-    "Longitude": -115.06509306
-  },
-  {
     "UniqueId": 66337,
     "Timestamp": "2026-12-21 12:29",
     "IncidentType": "Crash",
@@ -1188,5 +1160,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906886/attachment_0.png",
     "Latitude": 36.070274645187922,
     "Longitude": -115.28855877956086
+  },
+  {
+    "UniqueId": 66422,
+    "Timestamp": "2026-12-22 12:14",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Cheyenne Ave",
+    "Relationship": "at",
+    "CrossStreet": "Hualapai Way",
+    "Impact": "Right lanes blocked.",
+    "Notes": "12:14 PM, Dec 22 2026 Crash on WB Cheyenne Ave\u00A0at Hualapai Way. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906917/attachment_0.png",
+    "Latitude": 36.218254000000002,
+    "Longitude": -115.31559660000001
   }
 ]
