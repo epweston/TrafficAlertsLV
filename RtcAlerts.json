@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66282,
-    "Timestamp": "2026-12-20 19:14",
-    "IncidentType": "UPDATE: Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "before",
-    "CrossStreet": "Arroyo Grande Blvd",
-    "Impact": "All EB lanes are now open. WB Lanes remain blocked.",
-    "Notes": "7:14 PM, Dec 20 2026 UPDATE: Crash on EB Sunset Rd\u00A0before Arroyo Grande Blvd. All EB lanes are now open. WB Lanes remain blocked.",
-    "ImagePath": "",
-    "Latitude": 36.06369230838731,
-    "Longitude": -115.05865035448754
-  },
-  {
-    "UniqueId": 66283,
-    "Timestamp": "2026-12-20 19:17",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Sunset Rd",
-    "Relationship": "at",
-    "CrossStreet": "I-11",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "7:17 PM, Dec 20 2026 Crash on WB Sunset Rd\u00A0at I-11. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904857/attachment_0.jpg",
-    "Latitude": 36.070325995097008,
-    "Longitude": -115.28861636686682
-  },
-  {
     "UniqueId": 66284,
     "Timestamp": "2026-12-20 19:31",
     "IncidentType": "UPDATE: Crash",
@@ -1272,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906088/attachment_0.png",
     "Latitude": 36.066203023950436,
     "Longitude": -115.27945518493652
+  },
+  {
+    "UniqueId": 66374,
+    "Timestamp": "2026-12-21 19:23",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "at",
+    "CrossStreet": "Tee Pee Ln",
+    "Impact": "2 Right lanes blocked. Expect Delays",
+    "Notes": "7:23 PM, Dec 21 2026 Crash on WB Tropicana Ave\u00A0at Tee Pee Ln. 2 Right lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906102/attachment_0.png",
+    "Latitude": 36.100127899999997,
+    "Longitude": -115.30181500000001
   }
 ]
