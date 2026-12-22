@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66331,
-    "Timestamp": "2026-12-21 10:41",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "to",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "10:41 AM, Dec 21 2026 Crash on SB I-15\u00A0to Sahara Ave. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
-    "UniqueId": 66332,
-    "Timestamp": "2026-12-21 10:50",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Russell Rd",
-    "Relationship": "at",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "10:50 AM, Dec 21 2026 Crash on WB Russell Rd\u00A0at Buffalo Dr. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905626/attachment_0.png",
-    "Latitude": 36.0849823,
-    "Longitude": -115.2609581
-  },
-  {
     "UniqueId": 66333,
     "Timestamp": "2026-12-21 11:14",
     "IncidentType": "Crash",
@@ -1160,5 +1132,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906679/attachment_0.jpg",
     "Latitude": 36.11502744006151,
     "Longitude": -115.08282365906119
+  },
+  {
+    "UniqueId": 66415,
+    "Timestamp": "2026-12-22 10:54",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15 Cd Rd)",
+    "Relationship": "at",
+    "CrossStreet": "Blue Diamond Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:54 AM, Dec 22 2026 Stalled vehicle on NB I-15 CD Rd)\u00A0at Blue Diamond Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906795/attachment_0.png",
+    "Latitude": 36.020405099999998,
+    "Longitude": -115.288556
+  },
+  {
+    "UniqueId": 66416,
+    "Timestamp": "2026-12-22 10:56",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Sahara Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:56 AM, Dec 22 2026 Crash on NB I-15\u00A0at Sahara Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906826/attachment_0.jpg",
+    "Latitude": 36.143974367032428,
+    "Longitude": -115.1712317755692
   }
 ]
