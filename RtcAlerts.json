@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66337,
-    "Timestamp": "2026-12-21 12:29",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Rampart Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:29 PM, Dec 21 2026 Crash on EB Summerlin Pkwy\u00A0at Rampart Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905787/attachment_0.png",
-    "Latitude": 36.159022,
-    "Longitude": -115.29140700000001
-  },
-  {
-    "UniqueId": 66338,
-    "Timestamp": "2026-12-21 12:43",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "before",
-    "CrossStreet": "Tenaya Wy",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:43 PM, Dec 21 2026 Crash on EB Cheyenne Ave\u00A0before Tenaya Wy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905801/attachment_0.png",
-    "Latitude": 36.218143099999999,
-    "Longitude": -115.2513635
-  },
-  {
     "UniqueId": 66339,
     "Timestamp": "2026-12-21 12:59",
     "IncidentType": "Crash",
@@ -1174,5 +1146,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906917/attachment_0.png",
     "Latitude": 36.218254000000002,
     "Longitude": -115.31559660000001
+  },
+  {
+    "UniqueId": 66423,
+    "Timestamp": "2026-12-22 12:52",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Rancho Dr",
+    "Relationship": "before",
+    "CrossStreet": "Bonanza Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:52 PM, Dec 22 2026 Crash on SB Rancho Dr\u00A0before Bonanza Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907372/attachment_0.jpg",
+    "Latitude": 36.177181599999997,
+    "Longitude": -115.1756073
+  },
+  {
+    "UniqueId": 66424,
+    "Timestamp": "2026-12-22 12:56",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Summerlin Centre Dr",
+    "Relationship": "at",
+    "CrossStreet": "Hughes Park Dr",
+    "Impact": "Left lane blocked.",
+    "Notes": "12:56 PM, Dec 22 2026 Crash on WB Summerlin Centre Dr\u00A0at Hughes Park Dr. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907490/attachment_0.png",
+    "Latitude": 36.153492999999997,
+    "Longitude": -115.33626529999999
   }
 ]
