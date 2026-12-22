@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66325,
-    "Timestamp": "2026-12-21 09:21",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Auto Show Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:21 AM, Dec 21 2026 Stalled vehicle on NB I-11\u00A0after Auto Show Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905394/attachment_0.jpg",
-    "Latitude": 36.04604550983511,
-    "Longitude": -115.02263862305127
-  },
-  {
-    "UniqueId": 66326,
-    "Timestamp": "2026-12-21 09:40",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Airport Connector",
-    "Relationship": "before",
-    "CrossStreet": "Airport Tunnel",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "9:40 AM, Dec 21 2026 Crash on NB Airport Connector\u00A0before Airport Tunnel . Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905427/attachment_0.jpg",
-    "Latitude": 36.070912589999999,
-    "Longitude": -115.14622432
-  },
-  {
-    "UniqueId": 66327,
-    "Timestamp": "2026-12-21 09:53",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Gibson Rd",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:53 AM, Dec 21 2026 Crash on EB Gibson Rd\u00A0at 215 Southern Beltway. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905461/attachment_0.png",
-    "Latitude": 36.031882789999997,
-    "Longitude": -115.02954305
-  },
-  {
     "UniqueId": 66328,
     "Timestamp": "2026-12-21 10:01",
     "IncidentType": "Crash",
@@ -1160,5 +1118,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906554/attachment_0.png",
     "Latitude": 36.298386639861533,
     "Longitude": -115.28597831726076
+  },
+  {
+    "UniqueId": 66409,
+    "Timestamp": "2026-12-22 09:47",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Mm 21",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:47 AM, Dec 22 2026 Stalled vehicle on SB I-15\u00A0at MM 21. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906611/attachment_0.jpg",
+    "Latitude": 41.127296600000001,
+    "Longitude": -112.0255346
   }
 ]
