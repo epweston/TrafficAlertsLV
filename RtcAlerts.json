@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66273,
-    "Timestamp": "2026-12-20 17:42",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Aura Dr",
-    "Impact": "All lanes are blocked.",
-    "Notes": "5:42 PM, Dec 20 2026 Crash on SB Eastern Ave\u00A0at Aura Dr. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904894/attachment_0.jpg",
-    "Latitude": 35.990748400000001,
-    "Longitude": -115.1010289
-  },
-  {
-    "UniqueId": 66274,
-    "Timestamp": "2026-12-20 17:44",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Martin L King Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Bonanza Rd",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "5:44 PM, Dec 20 2026 Crash on SB Martin L King Blvd\u00A0before Bonanza Rd. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904896/attachment_0.png",
-    "Latitude": 36.177173199999999,
-    "Longitude": -115.1609081
-  },
-  {
     "UniqueId": 66275,
     "Timestamp": "2026-12-20 17:48",
     "IncidentType": "Stalled vehicle",
@@ -1256,6 +1228,20 @@
     "Impact": "Right shoulder blocked.",
     "Notes": "5:31 PM, Dec 21 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0after Durango Dr. Right shoulder blocked.",
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906065/attachment_0.png",
+    "Latitude": 36.066203023950436,
+    "Longitude": -115.27945518493652
+  },
+  {
+    "UniqueId": 66364,
+    "Timestamp": "2026-12-21 17:44",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "to",
+    "CrossStreet": "Durango Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:44 PM, Dec 21 2026 Stalled vehicle on WB 215 Southern Beltway offramp to Durango Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906055/attachment_0.png",
     "Latitude": 36.066203023950436,
     "Longitude": -115.27945518493652
   }
