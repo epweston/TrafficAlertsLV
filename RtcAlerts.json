@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66292,
-    "Timestamp": "2026-12-20 23:31",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:31 PM, Dec 20 2026 Crash on SB Rainbow Blvd\u00A0before Charleston Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904943/attachment_0.png",
-    "Latitude": 36.159173199999998,
-    "Longitude": -115.24359750000001
-  },
-  {
-    "UniqueId": 66293,
-    "Timestamp": "2026-12-20 23:36",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Koval Ln",
-    "Relationship": "after",
-    "CrossStreet": "Harmon Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:36 PM, Dec 20 2026 Crash on SB Koval Ln\u00A0after Harmon Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904937/attachment_0.png",
-    "Latitude": 36.108015126538987,
-    "Longitude": -115.16397534437647
-  },
-  {
     "UniqueId": 66294,
     "Timestamp": "2026-12-20 23:54",
     "IncidentType": "Crash",
@@ -1258,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906124/attachment_0.png",
     "Latitude": 36.066255059042923,
     "Longitude": -115.26065826416017
+  },
+  {
+    "UniqueId": 66383,
+    "Timestamp": "2026-12-21 23:44",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Warm Springs Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:44 PM, Dec 21 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Warm Springs Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906126/attachment_0.png",
+    "Latitude": 36.057356226354429,
+    "Longitude": -115.14068558631651
   }
 ]
