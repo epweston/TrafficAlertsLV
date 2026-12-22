@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66328,
-    "Timestamp": "2026-12-21 10:01",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Left lanes blocked.",
-    "Notes": "10:01 AM, Dec 21 2026 Crash on NB Decatur Blvd\u00A0at Tropicana Ave. Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905460/attachment_0.png",
-    "Latitude": 36.100956099999998,
-    "Longitude": -115.2080821
-  },
-  {
-    "UniqueId": 66329,
-    "Timestamp": "2026-12-21 10:05",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "to",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "10:05 AM, Dec 21 2026 Crash on SB I-15\u00A0to Sahara Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905526/attachment_0.jpg",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 66330,
     "Timestamp": "2026-12-21 10:17",
     "IncidentType": "Crash",
@@ -1146,5 +1118,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906598/attachment_0.jpg",
     "Latitude": 35.965910958046543,
     "Longitude": -115.17285344363151
+  },
+  {
+    "UniqueId": 66411,
+    "Timestamp": "2026-12-22 10:09",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "10:09 AM, Dec 22 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at Eastern Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906636/attachment_0.png",
+    "Latitude": 36.167891848962327,
+    "Longitude": -115.11588871479036
   }
 ]
