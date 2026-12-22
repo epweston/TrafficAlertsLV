@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66281,
-    "Timestamp": "2026-12-20 18:38",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15 Collector Distributor",
-    "Relationship": "before",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:38 PM, Dec 20 2026 Crash on SB I-15 Collector Distributor\u00A0before 215 Southern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904855/attachment_0.png",
-    "Latitude": 41.127296600000001,
-    "Longitude": -112.0255346
-  },
-  {
     "UniqueId": 66282,
     "Timestamp": "2026-12-20 19:14",
     "IncidentType": "UPDATE: Crash",
@@ -1244,5 +1230,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906059/attachment_0.png",
     "Latitude": 36.100677398719725,
     "Longitude": -115.1805353164673
+  },
+  {
+    "UniqueId": 66371,
+    "Timestamp": "2026-12-21 18:41",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Pecos Rd",
+    "Relationship": "after",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:41 PM, Dec 21 2026 Crash on NB Pecos Rd\u00A0after Charleston Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906060/attachment_0.png",
+    "Latitude": 36.158758200000001,
+    "Longitude": -115.10104
+  },
+  {
+    "UniqueId": 66372,
+    "Timestamp": "2026-12-21 18:44",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Windmill Ln",
+    "Impact": "Left shoulder blocked.",
+    "Notes": "6:44 PM, Dec 21 2026 Stalled vehicle on SB 215 Southern Beltway\u00A0before Windmill Ln. Left shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906087/attachment_0.png",
+    "Latitude": 36.042627600123957,
+    "Longitude": -115.13402582473329
   }
 ]
