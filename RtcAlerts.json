@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66278,
-    "Timestamp": "2026-12-20 18:02",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Ann Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:02 PM, Dec 20 2026 Crash on NB I-11\u00A0at Ann Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904852/attachment_0.jpg",
-    "Latitude": 36.26305439011032,
-    "Longitude": -115.25378367086844
-  },
-  {
-    "UniqueId": 66279,
-    "Timestamp": "2026-12-20 18:14",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Rainbow Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:14 PM, Dec 20 2026 Crash on EB 215 Southern Beltway\u00A0at Rainbow Blvd on ramp. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/20/file_attachments/3904904/attachment_0.png",
-    "Latitude": 36.275373984021336,
-    "Longitude": -115.24246214142418
-  },
-  {
     "UniqueId": 66280,
     "Timestamp": "2026-12-20 18:25",
     "IncidentType": "Crash",
@@ -1244,5 +1216,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906069/attachment_0.png",
     "Latitude": 36.078143300000001,
     "Longitude": -115.2247483
+  },
+  {
+    "UniqueId": 66368,
+    "Timestamp": "2026-12-21 18:11",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:11 PM, Dec 21 2026 Stalled vehicle on SB I-11\u00A0after Tropicana Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906082/attachment_0.png",
+    "Latitude": 36.100573374055692,
+    "Longitude": -115.18049240112306
   }
 ]
