@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66334,
-    "Timestamp": "2026-12-21 11:30",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Twain Ave",
-    "Impact": "2 Right lanes blocked. Expect Delays",
-    "Notes": "11:30 AM, Dec 21 2026 Crash on NB Nellis Blvd\u00A0before Twain Ave. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905680/attachment_0.png",
-    "Latitude": 36.122523919999999,
-    "Longitude": -115.06509306
-  },
-  {
     "UniqueId": 66335,
     "Timestamp": "2026-12-21 11:50",
     "IncidentType": "Crash",
@@ -1174,5 +1160,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906855/attachment_0.jpg",
     "Latitude": 36.125535343092892,
     "Longitude": -115.16933459027077
+  },
+  {
+    "UniqueId": 66419,
+    "Timestamp": "2026-12-22 11:30",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Pecos Rd",
+    "Impact": "On ramp is partially blocked.",
+    "Notes": "11:30 AM, Dec 22 2026 Crash on WB 215 Southern Beltway\u00A0at Pecos Rd. On ramp is partially blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906867/attachment_0.png",
+    "Latitude": 36.166761536436809,
+    "Longitude": -115.0982451648641
+  },
+  {
+    "UniqueId": 66420,
+    "Timestamp": "2026-12-22 11:33",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Sunset Rd",
+    "Impact": "Left lanes blocked.",
+    "Notes": "11:33 AM, Dec 22 2026 Crash on SB 215 Western Beltway\u00A0at Sunset Rd. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906886/attachment_0.png",
+    "Latitude": 36.070274645187922,
+    "Longitude": -115.28855877956086
   }
 ]
