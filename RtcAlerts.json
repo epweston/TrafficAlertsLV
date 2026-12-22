@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66312,
-    "Timestamp": "2026-12-21 06:03",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "St Rose Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Paseo Verde Pkwy",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:03 AM, Dec 21 2026 Crash on NB St Rose Pkwy\u00A0at Paseo Verde Pkwy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905120/attachment_0.png",
-    "Latitude": 36.018320518470205,
-    "Longitude": -115.10075566426252
-  },
-  {
     "UniqueId": 66313,
     "Timestamp": "2026-12-21 06:28",
     "IncidentType": "Hazard",
@@ -1090,5 +1076,19 @@
     "ImagePath": "",
     "Latitude": null,
     "Longitude": null
+  },
+  {
+    "UniqueId": 66391,
+    "Timestamp": "2026-12-22 06:01",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Mm 8",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:01 AM, Dec 22 2026 Stalled vehicle on SB I-11\u00A0at MM 8. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906199/attachment_0.png",
+    "Latitude": 36.121397100000003,
+    "Longitude": -115.0831993
   }
 ]
