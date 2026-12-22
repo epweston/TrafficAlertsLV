@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66344,
-    "Timestamp": "2026-12-21 14:01",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Decatur Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "2:01 PM, Dec 21 2026 Crash on SB Decatur Blvd\u00A0after Charleston Blvd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905892/attachment_0.jpg",
-    "Latitude": 36.159069000000002,
-    "Longitude": -115.2059539
-  },
-  {
-    "UniqueId": 66345,
-    "Timestamp": "2026-12-21 14:03",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Clark Ave",
-    "Relationship": "at",
-    "CrossStreet": "6Th St Intersection",
-    "Impact": "",
-    "Notes": "2:03 PM, Dec 21 2026 Crash on WB Clark Ave\u00A0at 6th St. Intersection partially blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3905876/attachment_0.png",
-    "Latitude": 36.164095600000003,
-    "Longitude": -115.1425824
-  },
-  {
     "UniqueId": 66346,
     "Timestamp": "2026-12-21 14:37",
     "IncidentType": "Stalled vehicle",
@@ -1132,5 +1104,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907553/attachment_0.jpg",
     "Latitude": 35.961751371359661,
     "Longitude": -115.18186569213869
+  },
+  {
+    "UniqueId": 66427,
+    "Timestamp": "2026-12-22 14:12",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:12 PM, Dec 22 2026 Crash on NB 215 Western Beltway\u00A0at Russell Rd . Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907558/attachment_0.jpg",
+    "Latitude": 36.085176179133548,
+    "Longitude": -115.28905992484975
   }
 ]
