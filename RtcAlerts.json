@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66411,
-    "Timestamp": "2026-12-22 10:09",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:09 AM, Dec 22 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at Eastern Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906636/attachment_0.png",
-    "Latitude": 36.167891848962327,
-    "Longitude": -115.11588871479036
-  },
-  {
     "UniqueId": 66412,
     "Timestamp": "2026-12-22 10:14",
     "IncidentType": "Crash",
@@ -950,5 +936,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908126/attachment_0.jpg",
     "Latitude": 36.159022,
     "Longitude": -115.29140700000001
+  },
+  {
+    "UniqueId": 66480,
+    "Timestamp": "2026-12-23 10:06",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "at",
+    "CrossStreet": "Stephanie St",
+    "Impact": "",
+    "Notes": "10:06 AM, Dec 23 2026 Crash on WB Sunset Rd\u00A0at Stephanie St. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908156/attachment_0.png",
+    "Latitude": 36.063631899999997,
+    "Longitude": -115.046273
   }
 ]
