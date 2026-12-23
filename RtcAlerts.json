@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66429,
-    "Timestamp": "2026-12-22 14:31",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Durango Dr",
-    "Relationship": "after",
-    "CrossStreet": "Sunset Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "2:31 PM, Dec 22 2026 Crash on SB Durango Dr\u00A0after Sunset Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907588/attachment_0.png",
-    "Latitude": 36.070365750000001,
-    "Longitude": -115.27946056
-  },
-  {
     "UniqueId": 66430,
     "Timestamp": "2026-12-22 14:44",
     "IncidentType": "Crash",
@@ -964,5 +950,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908476/attachment_0.png",
     "Latitude": 36.2397007,
     "Longitude": -115.23257750000001
+  },
+  {
+    "UniqueId": 66498,
+    "Timestamp": "2026-12-23 14:38",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Warm Springs Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:38 PM, Dec 23 2026 Crash on EB 215 Southern Beltway\u00A0before Warm Springs Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908482/attachment_0.png",
+    "Latitude": 36.057356226354429,
+    "Longitude": -115.14068558631651
+  },
+  {
+    "UniqueId": 66499,
+    "Timestamp": "2026-12-23 14:40",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Twain Ave",
+    "Relationship": "at",
+    "CrossStreet": "Alice Lane",
+    "Impact": "Left lanes blocked.",
+    "Notes": "2:40 PM, Dec 23 2026 Crash on WB Twain Ave\u00A0at Alice Lane. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908484/attachment_0.png",
+    "Latitude": 36.122521800000001,
+    "Longitude": -115.209161
   }
 ]
