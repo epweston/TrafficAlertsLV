@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66423,
-    "Timestamp": "2026-12-22 12:52",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rancho Dr",
-    "Relationship": "before",
-    "CrossStreet": "Bonanza Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:52 PM, Dec 22 2026 Crash on SB Rancho Dr\u00A0before Bonanza Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907372/attachment_0.jpg",
-    "Latitude": 36.177181599999997,
-    "Longitude": -115.1756073
-  },
-  {
-    "UniqueId": 66424,
-    "Timestamp": "2026-12-22 12:56",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Summerlin Centre Dr",
-    "Relationship": "at",
-    "CrossStreet": "Hughes Park Dr",
-    "Impact": "Left lane blocked.",
-    "Notes": "12:56 PM, Dec 22 2026 Crash on WB Summerlin Centre Dr\u00A0at Hughes Park Dr. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907490/attachment_0.png",
-    "Latitude": 36.153492999999997,
-    "Longitude": -115.33626529999999
-  },
-  {
     "UniqueId": 66425,
     "Timestamp": "2026-12-22 13:52",
     "IncidentType": "Crash",
@@ -964,5 +936,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908366/attachment_0.jpg",
     "Latitude": 36.17415371469631,
     "Longitude": -115.15506505966188
+  },
+  {
+    "UniqueId": 66492,
+    "Timestamp": "2026-12-23 12:53",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Sloan",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:53 PM, Dec 23 2026 Stalled vehicle on SB I-15\u00A0after Sloan. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908394/attachment_0.jpg",
+    "Latitude": 35.930465342305197,
+    "Longitude": -115.19313097000124
   }
 ]
