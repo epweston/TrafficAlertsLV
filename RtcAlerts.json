@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66373,
-    "Timestamp": "2026-12-21 18:58",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:58 PM, Dec 21 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0before Durango Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906088/attachment_0.png",
-    "Latitude": 36.066203023950436,
-    "Longitude": -115.27945518493652
-  },
-  {
     "UniqueId": 66374,
     "Timestamp": "2026-12-21 19:23",
     "IncidentType": "Crash",
@@ -1006,5 +992,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907687/attachment_0.png",
     "Latitude": 36.125772300000001,
     "Longitude": -115.2428882
+  },
+  {
+    "UniqueId": 66446,
+    "Timestamp": "2026-12-22 19:12",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "at",
+    "CrossStreet": "Torrey Pines Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "7:12 PM, Dec 22 2026 Crash on WB Tropicana Ave\u00A0at Torrey Pines Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907669/attachment_0.png",
+    "Latitude": 36.0998631,
+    "Longitude": -115.2340538
   }
 ]
