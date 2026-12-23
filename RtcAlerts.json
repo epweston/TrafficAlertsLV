@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66410,
-    "Timestamp": "2026-12-22 09:54",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "St Rose Pkwy",
-    "Impact": "Right lane blocked.",
-    "Notes": "9:54 AM, Dec 22 2026 Crash on SB Las Vegas Blvd\u00A0at St Rose Pkwy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906598/attachment_0.jpg",
-    "Latitude": 35.965910958046543,
-    "Longitude": -115.17285344363151
-  },
-  {
     "UniqueId": 66411,
     "Timestamp": "2026-12-22 10:09",
     "IncidentType": "Stalled vehicle",
@@ -950,5 +936,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908121/attachment_0.jpg",
     "Latitude": 36.258134290000001,
     "Longitude": -115.07989877
+  },
+  {
+    "UniqueId": 66479,
+    "Timestamp": "2026-12-23 09:55",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "Summerlin Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Rampart Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:55 AM, Dec 23 2026 Stalled vehicle on WB Summerlin Pkwy\u00A0at Rampart Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908126/attachment_0.jpg",
+    "Latitude": 36.159022,
+    "Longitude": -115.29140700000001
   }
 ]
