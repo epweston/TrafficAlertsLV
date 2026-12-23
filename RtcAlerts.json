@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66422,
-    "Timestamp": "2026-12-22 12:14",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "Hualapai Way",
-    "Impact": "Right lanes blocked.",
-    "Notes": "12:14 PM, Dec 22 2026 Crash on WB Cheyenne Ave\u00A0at Hualapai Way. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906917/attachment_0.png",
-    "Latitude": 36.218254000000002,
-    "Longitude": -115.31559660000001
-  },
-  {
     "UniqueId": 66423,
     "Timestamp": "2026-12-22 12:52",
     "IncidentType": "Crash",
@@ -950,5 +936,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908355/attachment_0.png",
     "Latitude": 35.99545027410926,
     "Longitude": -114.93416109029313
+  },
+  {
+    "UniqueId": 66490,
+    "Timestamp": "2026-12-23 12:19",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Buffalo Dr",
+    "Relationship": "after",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:19 PM, Dec 23 2026 Crash on SB Buffalo Dr\u00A0after 215 Southern Beltway. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908360/attachment_0.png",
+    "Latitude": 36.245231500000003,
+    "Longitude": -115.26036480000001
   }
 ]
