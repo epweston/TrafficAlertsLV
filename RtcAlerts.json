@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66413,
-    "Timestamp": "2026-12-22 10:18",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "10:18 AM, Dec 22 2026 Stalled vehicle on SB I-11\u00A0after Eastern Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906659/attachment_0.jpg",
-    "Latitude": 36.167848542478005,
-    "Longitude": -115.11594772338869
-  },
-  {
-    "UniqueId": 66414,
-    "Timestamp": "2026-12-22 10:20",
-    "IncidentType": "Abandoned vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Ramp partially blocked",
-    "Notes": "10:20 AM, Dec 22 2026 Abandoned vehicle on SB I-11\u00A0at Flamingo Rd Off Ramp. Ramp partially blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906679/attachment_0.jpg",
-    "Latitude": 36.11502744006151,
-    "Longitude": -115.08282365906119
-  },
-  {
     "UniqueId": 66415,
     "Timestamp": "2026-12-22 10:54",
     "IncidentType": "Stalled vehicle",
@@ -950,5 +922,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908207/attachment_0.png",
     "Latitude": 36.006451900000002,
     "Longitude": -115.17027450000001
+  },
+  {
+    "UniqueId": 66482,
+    "Timestamp": "2026-12-23 10:29",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Sky Pointe Dr",
+    "Relationship": "at",
+    "CrossStreet": "Azure Dr",
+    "Impact": "Intersection is blocked.",
+    "Notes": "10:29 AM, Dec 23 2026 Crash on NB Sky Pointe Dr\u00A0at Azure Dr. Intersection is blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908223/attachment_0.png",
+    "Latitude": 36.273864595552169,
+    "Longitude": -115.26153804130128
+  },
+  {
+    "UniqueId": 66483,
+    "Timestamp": "2026-12-23 10:32",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Desert Inn Rd",
+    "Relationship": "at",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Right lane blocked.",
+    "Notes": "10:32 AM, Dec 23 2026 Crash on WB Desert Inn Rd\u00A0at Rainbow Blvd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908234/attachment_0.png",
+    "Latitude": 36.129531700000001,
+    "Longitude": -115.2430957
   }
 ]
