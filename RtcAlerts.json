@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66354,
-    "Timestamp": "2026-12-21 16:23",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Rr Pass Casino Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "4:23 PM, Dec 21 2026 Crash on SB I-11 \u00A0before RR Pass Casino Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/21/file_attachments/3906028/attachment_0.png",
-    "Latitude": 35.972643099999999,
-    "Longitude": -114.911879
-  },
-  {
     "UniqueId": 66355,
     "Timestamp": "2026-12-21 16:29",
     "IncidentType": "Stalled vehicle",
@@ -1090,5 +1076,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907639/attachment_0.jpg",
     "Latitude": 36.240317900000001,
     "Longitude": -115.2422266
+  },
+  {
+    "UniqueId": 66433,
+    "Timestamp": "2026-12-22 16:23",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:23 PM, Dec 22 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at I-15. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907626/attachment_0.png",
+    "Latitude": 36.063556878517637,
+    "Longitude": -115.18083173887375
+  },
+  {
+    "UniqueId": 66434,
+    "Timestamp": "2026-12-22 16:24",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Serene Ave",
+    "Relationship": "before",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "4:24 PM, Dec 22 2026 Crash on EB Serene Ave\u00A0before Eastern Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907627/attachment_0.png",
+    "Latitude": 36.020561899999997,
+    "Longitude": -115.1187199
   }
 ]
