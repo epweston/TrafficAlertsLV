@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66430,
-    "Timestamp": "2026-12-22 14:44",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Craig Rd",
-    "Relationship": "before",
-    "CrossStreet": "Losee Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "2:44 PM, Dec 22 2026 Crash on WB Craig Rd\u00A0before Losee Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907597/attachment_0.png",
-    "Latitude": 36.239773575501886,
-    "Longitude": -115.11682743770037
-  },
-  {
-    "UniqueId": 66431,
-    "Timestamp": "2026-12-22 14:44",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Craig Rd",
-    "Relationship": "before",
-    "CrossStreet": "Losee Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "2:44 PM, Dec 22 2026 Crash on WB Craig Rd\u00A0before Losee Rd. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.239773575501886,
-    "Longitude": -115.11682743770037
-  },
-  {
     "UniqueId": 66432,
     "Timestamp": "2026-12-22 16:17",
     "IncidentType": "Crash",
@@ -978,5 +950,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908484/attachment_0.png",
     "Latitude": 36.122521800000001,
     "Longitude": -115.209161
+  },
+  {
+    "UniqueId": 66500,
+    "Timestamp": "2026-12-23 14:44",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Auto Show Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:44 PM, Dec 23 2026 Crash on NB I-11\u00A0at Auto Show Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908499/attachment_0.png",
+    "Latitude": 36.04604550983511,
+    "Longitude": -115.02263862305127
+  },
+  {
+    "UniqueId": 66501,
+    "Timestamp": "2026-12-23 14:46",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "St Rose Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Right lane blocked.",
+    "Notes": "2:46 PM, Dec 23 2026 Crash on SB St Rose Pkwy\u00A0at 215 Southern Beltway. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908502/attachment_0.png",
+    "Latitude": 35.961751371359661,
+    "Longitude": -115.18186569213869
   }
 ]
