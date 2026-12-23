@@ -1,75 +1,5 @@
 [
   {
-    "UniqueId": 66386,
-    "Timestamp": "2026-12-22 03:48",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "after",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:48 AM, Dec 22 2026 Stalled vehicle on SB I-11\u00A0after Tropicana Ave. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": 36.100573374055692,
-    "Longitude": -115.18049240112306
-  },
-  {
-    "UniqueId": 66387,
-    "Timestamp": "2026-12-22 03:48",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Mile 8",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:48 AM, Dec 22 2026 Stalled vehicle on SB I-11\u00A0at Mile 8. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
-    "UniqueId": 66388,
-    "Timestamp": "2026-12-22 04:15",
-    "IncidentType": "Police activity",
-    "Direction": "NB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Desert Inn Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:15 AM, Dec 22 2026 Police activity on NB Nellis Blvd\u00A0at Desert Inn Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906173/attachment_0.jpg",
-    "Latitude": 36.129556251507722,
-    "Longitude": -115.06538272741412
-  },
-  {
-    "UniqueId": 66389,
-    "Timestamp": "2026-12-22 05:24",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "Airport Tunnel",
-    "Relationship": "after",
-    "CrossStreet": "Sunset Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:24 AM, Dec 22 2026 Stalled vehicle on NB Airport Tunnel\u00A0after Sunset Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3906234/attachment_0.png",
-    "Latitude": 36.071561899999999,
-    "Longitude": -115.1215997
-  },
-  {
-    "UniqueId": 66390,
-    "Timestamp": "2026-12-22 05:31",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Mile 8",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:31 AM, Dec 22 2026 Stalled vehicle on SB I-11\u00A0at Mile 8. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 66391,
     "Timestamp": "2026-12-22 06:01",
     "IncidentType": "Stalled vehicle",
@@ -1034,5 +964,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3907754/attachment_0.png",
     "Latitude": 35.962029259465844,
     "Longitude": -115.18155555355972
+  },
+  {
+    "UniqueId": 66461,
+    "Timestamp": "2026-12-23 05:49",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Bermuda Rd",
+    "Relationship": "at",
+    "CrossStreet": "Volunteer Blvd",
+    "Impact": "2 Left lanes blocked. Expect Delays",
+    "Notes": "5:49 AM, Dec 23 2026 Crash on SB Bermuda Rd\u00A0at Volunteer Blvd. 2 Left lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3907822/attachment_0.png",
+    "Latitude": 35.961602800000001,
+    "Longitude": -115.15458510000001
   }
 ]
