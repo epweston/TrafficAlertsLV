@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66505,
-    "Timestamp": "2026-12-23 15:09",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "La Madre Mountain Dr",
-    "Relationship": "at",
-    "CrossStreet": "Pavilion Center Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:09 PM, Dec 23 2026 Crash on EB La Madre Mountain Dr\u00A0at Pavilion Center Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908532/attachment_0.png",
-    "Latitude": 36.147062499999997,
-    "Longitude": -115.3310128
-  },
-  {
     "UniqueId": 66506,
     "Timestamp": "2026-12-23 15:43",
     "IncidentType": "Crash",
@@ -1188,5 +1174,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908980/attachment_0.png",
     "Latitude": 36.196054784798598,
     "Longitude": -115.24447712475862
+  },
+  {
+    "UniqueId": 66592,
+    "Timestamp": "2026-12-24 15:19",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:19 PM, Dec 24 2026 Stalled vehicle on NB I-11\u00A0after Rainbow Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908982/attachment_0.png",
+    "Latitude": 36.176699158494841,
+    "Longitude": -115.24366395563143
   }
 ]
