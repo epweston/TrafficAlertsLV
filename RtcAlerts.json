@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66447,
-    "Timestamp": "2026-12-22 19:55",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Saint Louis Ave",
-    "Impact": "2 Right lanes blocked. Expect Delays",
-    "Notes": "7:55 PM, Dec 22 2026 Crash on SB Eastern Ave\u00A0at Saint Louis Ave. 2 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907712/attachment_0.png",
-    "Latitude": 36.148231299999999,
-    "Longitude": -115.1189036
-  },
-  {
-    "UniqueId": 66448,
-    "Timestamp": "2026-12-22 19:56",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "I-15",
-    "Impact": "3 Right lanes blocked.",
-    "Notes": "7:56 PM, Dec 22 2026 Crash on EB 215 Southern Beltway\u00A0before I-15. 3 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907714/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
     "UniqueId": 66449,
     "Timestamp": "2026-12-22 20:22",
     "IncidentType": "Stalled vehicle",
@@ -1412,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908676/attachment_0.png",
     "Latitude": 36.135899162360708,
     "Longitude": -115.09041309356691
+  },
+  {
+    "UniqueId": 66548,
+    "Timestamp": "2026-12-23 20:09",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Rainbow Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:09 PM, Dec 23 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0at Rainbow Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908648/attachment_0.png",
+    "Latitude": 36.275373984021336,
+    "Longitude": -115.24246214142418
   }
 ]
