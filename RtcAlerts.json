@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66490,
-    "Timestamp": "2026-12-23 12:19",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "after",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:19 PM, Dec 23 2026 Crash on SB Buffalo Dr\u00A0after 215 Southern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908360/attachment_0.png",
-    "Latitude": 36.245231500000003,
-    "Longitude": -115.26036480000001
-  },
-  {
     "UniqueId": 66491,
     "Timestamp": "2026-12-23 12:36",
     "IncidentType": "Stalled vehicle",
@@ -1258,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908955/attachment_0.jpg",
     "Latitude": 36.218340499999996,
     "Longitude": -115.2466541
+  },
+  {
+    "UniqueId": 66582,
+    "Timestamp": "2026-12-24 12:17",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "12:17 PM, Dec 24 2026 Stalled vehicle on SB I-11\u00A0after Charleston Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908957/attachment_0.jpg",
+    "Latitude": 36.158801293307732,
+    "Longitude": -115.09162008762361
   }
 ]
