@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66470,
-    "Timestamp": "2026-12-23 07:40",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:40 AM, Dec 23 2026 Crash on NB I-11\u00A0before Tropicana Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3907972/attachment_0.png",
-    "Latitude": 36.100573374055692,
-    "Longitude": -115.18049240112306
-  },
-  {
-    "UniqueId": 66471,
-    "Timestamp": "2026-12-23 07:55",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "7:55 AM, Dec 23 2026 Stalled vehicle on NB I-11\u00A0at Cheyenne Ave. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3907970/attachment_0.jpg",
-    "Latitude": 36.218340499999996,
-    "Longitude": -115.2466541
-  },
-  {
     "UniqueId": 66472,
     "Timestamp": "2026-12-23 08:44",
     "IncidentType": "Crash",
@@ -1314,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908785/attachment_0.jpg",
     "Latitude": 35.991393000000002,
     "Longitude": -115.1365311
+  },
+  {
+    "UniqueId": 66565,
+    "Timestamp": "2026-12-24 08:09",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Buchanan Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:09 AM, Dec 24 2026 Stalled vehicle on SB I-11\u00A0before Buchanan Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908814/attachment_0.png",
+    "Latitude": 35.934200883777393,
+    "Longitude": -114.84135389747479
   }
 ]
