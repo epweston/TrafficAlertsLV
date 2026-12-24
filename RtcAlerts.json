@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66450,
-    "Timestamp": "2026-12-22 20:49",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Lake Mead Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Belmont St",
-    "Impact": "",
-    "Notes": "8:49 PM, Dec 22 2026 Crash on EB Lake Mead Blvd\u00A0at Belmont St. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907716/attachment_0.png",
-    "Latitude": 36.1958871,
-    "Longitude": -115.1068702
-  },
-  {
     "UniqueId": 66451,
     "Timestamp": "2026-12-22 20:57",
     "IncidentType": "Stalled vehicle",
@@ -1412,5 +1398,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908650/attachment_0.png",
     "Latitude": 36.071592967703758,
     "Longitude": -115.0366190019961
+  },
+  {
+    "UniqueId": 66551,
+    "Timestamp": "2026-12-23 20:50",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Left shoulder blocked.",
+    "Notes": "8:50 PM, Dec 23 2026 Stalled vehicle on SB I-15\u00A0at Cheyenne Ave. Left shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908651/attachment_0.png",
+    "Latitude": 36.217617875912651,
+    "Longitude": -115.12388861409171
   }
 ]
