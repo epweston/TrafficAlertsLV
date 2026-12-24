@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66449,
-    "Timestamp": "2026-12-22 20:22",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:22 PM, Dec 22 2026 Stalled vehicle on NB I-15\u00A0before Russell Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907715/attachment_0.png",
-    "Latitude": 36.085973850000002,
-    "Longitude": -115.18076596
-  },
-  {
     "UniqueId": 66450,
     "Timestamp": "2026-12-22 20:49",
     "IncidentType": "Crash",
@@ -1398,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908648/attachment_0.png",
     "Latitude": 36.275373984021336,
     "Longitude": -115.24246214142418
+  },
+  {
+    "UniqueId": 66549,
+    "Timestamp": "2026-12-23 20:22",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Meadows Ln",
+    "Impact": "Left lane blocked.",
+    "Notes": "8:22 PM, Dec 23 2026 Crash on NB Decatur Blvd\u00A0at Meadows Ln. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908649/attachment_0.png",
+    "Latitude": 36.1701117,
+    "Longitude": -115.2059091
   }
 ]
