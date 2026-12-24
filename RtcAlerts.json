@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66436,
-    "Timestamp": "2026-12-22 17:18",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Cheyenne Ave",
-    "Relationship": "at",
-    "CrossStreet": "Jones Blvd",
-    "Impact": "Center lane blocked.",
-    "Notes": "5:18 PM, Dec 22 2026 Crash on WB Cheyenne Ave\u00A0at Jones Blvd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907657/attachment_0.png",
-    "Latitude": 36.216817199792388,
-    "Longitude": -115.22581636695935
-  },
-  {
     "UniqueId": 66437,
     "Timestamp": "2026-12-22 17:24",
     "IncidentType": "Crash",
@@ -1202,5 +1188,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908598/attachment_0.png",
     "Latitude": 36.258134290000001,
     "Longitude": -115.07989877
+  },
+  {
+    "UniqueId": 66522,
+    "Timestamp": "2026-12-23 17:17",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Nellis Blvd",
+    "Impact": "Left lanes blocked.",
+    "Notes": "5:17 PM, Dec 23 2026 Crash on EB Charleston Blvd\u00A0before Nellis Blvd. Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908615/attachment_0.png",
+    "Latitude": 36.159022199050931,
+    "Longitude": -115.06231964997782
+  },
+  {
+    "UniqueId": 66523,
+    "Timestamp": "2026-12-23 17:19",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Patrick Ln",
+    "Relationship": "at",
+    "CrossStreet": "Cimarron Rd",
+    "Impact": "2 Right lanes blocked.",
+    "Notes": "5:19 PM, Dec 23 2026 Crash on WB Patrick Ln\u00A0at Cimarron Rd. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908599/attachment_0.png",
+    "Latitude": 36.0776714,
+    "Longitude": -115.2700686
   }
 ]
