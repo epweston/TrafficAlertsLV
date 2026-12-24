@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66441,
-    "Timestamp": "2026-12-22 18:01",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:01 PM, Dec 22 2026 Stalled vehicle on NB I-15\u00A0before Flamingo Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907678/attachment_0.png",
-    "Latitude": 36.114494117320874,
-    "Longitude": -115.18065333366396
-  },
-  {
     "UniqueId": 66442,
     "Timestamp": "2026-12-22 18:07",
     "IncidentType": "Crash",
@@ -1300,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908630/attachment_0.png",
     "Latitude": 36.247864105361664,
     "Longitude": -115.3179235052795
+  },
+  {
+    "UniqueId": 66534,
+    "Timestamp": "2026-12-23 17:59",
+    "IncidentType": "Police activity",
+    "Direction": "NB",
+    "PrimaryRoad": "Valley View Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Harmon Ave",
+    "Impact": "All lanes NB and SB are blocked.",
+    "Notes": "5:59 PM, Dec 23 2026 Police activity on NB Valley View Blvd\u00A0at Harmon Ave. All lanes NB and SB are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908633/attachment_0.png",
+    "Latitude": 36.110871099999997,
+    "Longitude": -115.18987900000001
   }
 ]
