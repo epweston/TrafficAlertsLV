@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66488,
-    "Timestamp": "2026-12-23 11:55",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Spring Mtn Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:55 AM, Dec 23 2026 Crash on NB Rainbow Blvd\u00A0after Spring Mtn Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908337/attachment_0.png",
-    "Latitude": 36.125772300000001,
-    "Longitude": -115.2428882
-  },
-  {
     "UniqueId": 66489,
     "Timestamp": "2026-12-23 11:58",
     "IncidentType": "Crash",
@@ -1258,5 +1244,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908929/attachment_0.jpg",
     "Latitude": 36.193165999999998,
     "Longitude": -115.32371600000001
+  },
+  {
+    "UniqueId": 66580,
+    "Timestamp": "2026-12-24 11:54",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Intersection partially blocked\u00A0 Expect Delays",
+    "Notes": "11:54 AM, Dec 24 2026 Crash on EB Sahara Ave\u00A0at Las Vegas Blvd. Intersection partially blocked\u00A0 Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908931/attachment_0.jpg",
+    "Latitude": 36.143662482122316,
+    "Longitude": -115.1573931887723
   }
 ]
