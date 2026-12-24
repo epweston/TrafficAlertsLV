@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66494,
-    "Timestamp": "2026-12-23 13:19",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Cactus Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:19 PM, Dec 23 2026 Crash on NB Jones Blvd\u00A0at Cactus Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908423/attachment_0.png",
-    "Latitude": 35.998693000000003,
-    "Longitude": -115.22560590000001
-  },
-  {
-    "UniqueId": 66495,
-    "Timestamp": "2026-12-23 13:27",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right lanes blocked.",
-    "Notes": "1:27 PM, Dec 23 2026 Crash on EB 215 Southern Beltway\u00A0at I-15. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908452/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
-    "UniqueId": 66496,
-    "Timestamp": "2026-12-23 13:34",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Desert Foothills Dr",
-    "Relationship": "at",
-    "CrossStreet": "Charleston Blvd",
-    "Impact": "Center lane blocked.",
-    "Notes": "1:34 PM, Dec 23 2026 Crash on SB Desert Foothills Dr\u00A0at Charleston Blvd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908455/attachment_0.jpg",
-    "Latitude": 36.159050100000002,
-    "Longitude": -115.35197700000001
-  },
-  {
     "UniqueId": 66497,
     "Timestamp": "2026-12-23 14:14",
     "IncidentType": "Crash",
@@ -1272,5 +1230,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908938/attachment_0.jpg",
     "Latitude": 36.167891848962327,
     "Longitude": -115.11588871479036
+  },
+  {
+    "UniqueId": 66587,
+    "Timestamp": "2026-12-24 13:45",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Nellis Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "1:45 PM, Dec 24 2026 Crash on SB Nellis Blvd\u00A0after Charleston Blvd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908942/attachment_0.jpg",
+    "Latitude": 36.158926896541821,
+    "Longitude": -115.06236791610719
   }
 ]
