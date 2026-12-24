@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66432,
-    "Timestamp": "2026-12-22 16:17",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Craig Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:17 PM, Dec 22 2026 Crash on NB Rainbow Blvd\u00A0after Craig Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907639/attachment_0.jpg",
-    "Latitude": 36.240317900000001,
-    "Longitude": -115.2422266
-  },
-  {
-    "UniqueId": 66433,
-    "Timestamp": "2026-12-22 16:23",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "I-15",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:23 PM, Dec 22 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at I-15. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907626/attachment_0.png",
-    "Latitude": 36.063556878517637,
-    "Longitude": -115.18083173887375
-  },
-  {
-    "UniqueId": 66434,
-    "Timestamp": "2026-12-22 16:24",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Serene Ave",
-    "Relationship": "before",
-    "CrossStreet": "Eastern Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "4:24 PM, Dec 22 2026 Crash on EB Serene Ave\u00A0before Eastern Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907627/attachment_0.png",
-    "Latitude": 36.020561899999997,
-    "Longitude": -115.1187199
-  },
-  {
     "UniqueId": 66435,
     "Timestamp": "2026-12-22 16:53",
     "IncidentType": "Crash",
@@ -1104,5 +1062,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908550/attachment_0.png",
     "Latitude": 36.070365750000001,
     "Longitude": -115.27946056
+  },
+  {
+    "UniqueId": 66511,
+    "Timestamp": "2026-12-23 16:24",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Silverado Ranch Blvd",
+    "Impact": "",
+    "Notes": "4:24 PM, Dec 23 2026 Stalled vehicle on NB I-15\u00A0after Silverado Ranch Blvd on right shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908563/attachment_0.png",
+    "Latitude": 36.01340138174109,
+    "Longitude": -115.18049792344952
+  },
+  {
+    "UniqueId": 66512,
+    "Timestamp": "2026-12-23 16:28",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Silverado Ranch Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:28 PM, Dec 23 2026 Stalled vehicle on NB I-15\u00A0before Silverado Ranch Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908565/attachment_0.png",
+    "Latitude": 36.01340138174109,
+    "Longitude": -115.18049792344952
   }
 ]
