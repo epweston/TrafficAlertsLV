@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66477,
-    "Timestamp": "2026-12-23 09:35",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Wagon Wheel Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:35 AM, Dec 23 2026 Stalled vehicle on NB I-11\u00A0at Wagon Wheel Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908097/attachment_0.png",
-    "Latitude": 35.99545027410926,
-    "Longitude": -114.93416109029313
-  },
-  {
-    "UniqueId": 66478,
-    "Timestamp": "2026-12-23 09:52",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Lamb Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:52 AM, Dec 23 2026 Stalled vehicle on SB I-15\u00A0at Lamb Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908121/attachment_0.jpg",
-    "Latitude": 36.258134290000001,
-    "Longitude": -115.07989877
-  },
-  {
-    "UniqueId": 66479,
-    "Timestamp": "2026-12-23 09:55",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Rampart Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:55 AM, Dec 23 2026 Stalled vehicle on WB Summerlin Pkwy\u00A0at Rampart Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908126/attachment_0.jpg",
-    "Latitude": 36.159022,
-    "Longitude": -115.29140700000001
-  },
-  {
     "UniqueId": 66480,
     "Timestamp": "2026-12-23 10:06",
     "IncidentType": "Crash",
@@ -1258,5 +1216,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908841/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 66568,
+    "Timestamp": "2026-12-24 09:59",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Cactus Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:59 AM, Dec 24 2026 Stalled vehicle on NB I-15\u00A0before Cactus Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908850/attachment_0.png",
+    "Latitude": 35.999066361520875,
+    "Longitude": -115.18071595327889
   }
 ]
