@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66444,
-    "Timestamp": "2026-12-22 18:25",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Center lane blocked. Expect Delays",
-    "Notes": "6:25 PM, Dec 22 2026 Stalled vehicle on SB I-15 \u00A0at Sahara Ave. Center lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907685/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
-    "UniqueId": 66445,
-    "Timestamp": "2026-12-22 18:41",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Rainbow Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Spring Mountain Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:41 PM, Dec 22 2026 Crash on SB Rainbow Blvd\u00A0at Spring Mountain Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907687/attachment_0.png",
-    "Latitude": 36.125772300000001,
-    "Longitude": -115.2428882
-  },
-  {
     "UniqueId": 66446,
     "Timestamp": "2026-12-22 19:12",
     "IncidentType": "Crash",
@@ -1314,5 +1286,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908643/attachment_0.png",
     "Latitude": 36.125535343092892,
     "Longitude": -115.16933459027077
+  },
+  {
+    "UniqueId": 66538,
+    "Timestamp": "2026-12-23 18:44",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Washington Ave",
+    "Relationship": "before",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Multiple lanes blocked.",
+    "Notes": "6:44 PM, Dec 23 2026 Crash on EB Washington Ave\u00A0before Las Vegas Blvd. Multiple lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908658/attachment_0.png",
+    "Latitude": 36.181269899999997,
+    "Longitude": -115.1342183
   }
 ]
