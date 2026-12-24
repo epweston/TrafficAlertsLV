@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66439,
-    "Timestamp": "2026-12-22 17:43",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "after",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:43 PM, Dec 22 2026 Crash on WB Tropicana Ave\u00A0after Las Vegas Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/22/file_attachments/3907659/attachment_0.png",
-    "Latitude": 36.100781423246033,
-    "Longitude": -115.17291721759118
-  },
-  {
     "UniqueId": 66440,
     "Timestamp": "2026-12-22 17:50",
     "IncidentType": "Stalled vehicle",
@@ -1272,5 +1258,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908604/attachment_0.png",
     "Latitude": 36.115025099999997,
     "Longitude": -115.2969282
+  },
+  {
+    "UniqueId": 66530,
+    "Timestamp": "2026-12-23 17:41",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Lake Mead Blvd",
+    "Relationship": "before",
+    "CrossStreet": "Rock Springs Dr",
+    "Impact": "Center lane blocked.",
+    "Notes": "5:41 PM, Dec 23 2026 Crash on EB Lake Mead Blvd\u00A0before Rock Springs Dr. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908626/attachment_0.png",
+    "Latitude": 36.196109700000001,
+    "Longitude": -115.2470922
   }
 ]
