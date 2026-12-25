@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66555,
-    "Timestamp": "2026-12-23 23:17",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Las Vegas Blvd",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Left lane blocked.",
-    "Notes": "11:17 PM, Dec 23 2026 Crash on NB Las Vegas Blvd\u00A0at 215 Southern Beltway. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908684/attachment_0.png",
-    "Latitude": 36.063540607409585,
-    "Longitude": -115.17238147551866
-  },
-  {
-    "UniqueId": 66556,
-    "Timestamp": "2026-12-24 00:08",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Left lane blocked Right lane blocked.",
-    "Notes": "12:08 AM, Dec 24 2026 Crash on SB I-11\u00A0before Russell Rd. Left lane blocked Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3908686/attachment_0.png",
-    "Latitude": 36.083251347122911,
-    "Longitude": -115.04975616931917
-  },
-  {
     "UniqueId": 66557,
     "Timestamp": "2026-12-24 00:33",
     "IncidentType": "Crash",
@@ -824,5 +796,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3909025/attachment_0.png",
     "Latitude": 36.158801293307732,
     "Longitude": -115.09162008762361
+  },
+  {
+    "UniqueId": 66616,
+    "Timestamp": "2026-12-25 00:05",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "at",
+    "CrossStreet": "Duke Ellington Way",
+    "Impact": "Left lane blocked.",
+    "Notes": "12:05 AM, Dec 25 2026 Crash on WB Tropicana Ave\u00A0at Duke Ellington Way. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/25/file_attachments/3909028/attachment_0.jpg",
+    "Latitude": 36.100868718168044,
+    "Longitude": -115.16666053089598
   }
 ]
