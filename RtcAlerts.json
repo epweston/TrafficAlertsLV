@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66552,
-    "Timestamp": "2026-12-23 21:05",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Cactus Ave",
-    "Relationship": "at",
-    "CrossStreet": "Hinson St",
-    "Impact": "",
-    "Notes": "9:05 PM, Dec 23 2026 Stalled vehicle on WB Cactus Ave\u00A0at Hinson St. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908693/attachment_0.png",
-    "Latitude": 35.998812399999998,
-    "Longitude": -115.1941638
-  },
-  {
-    "UniqueId": 66553,
-    "Timestamp": "2026-12-23 21:18",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Russell Rd",
-    "Relationship": "at",
-    "CrossStreet": "Wynn Rd",
-    "Impact": "Right lanes blocked.",
-    "Notes": "9:18 PM, Dec 23 2026 Crash on EB Russell Rd\u00A0at Wynn Rd. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/23/file_attachments/3908695/attachment_0.png",
-    "Latitude": 36.086331800000004,
-    "Longitude": -115.194518
-  },
-  {
     "UniqueId": 66554,
     "Timestamp": "2026-12-23 21:37",
     "IncidentType": "Crash",
@@ -782,5 +754,19 @@
     "ImagePath": "",
     "Latitude": 36.0703216,
     "Longitude": -115.2931701
+  },
+  {
+    "UniqueId": 66610,
+    "Timestamp": "2026-12-24 21:16",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Northern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Hualapai Way",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "9:16 PM, Dec 24 2026 Stalled vehicle on WB 215 Northern Beltway\u00A0before Hualapai Way. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/24/file_attachments/3909021/attachment_0.png",
+    "Latitude": 36.281605159999998,
+    "Longitude": -115.3151178
   }
 ]
