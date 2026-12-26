@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66617,
-    "Timestamp": "2026-12-25 00:50",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "at",
-    "CrossStreet": "Duke Ellington Way",
-    "Impact": "Left lane blocked.",
-    "Notes": "12:50 AM, Dec 25 2026 Crash on EB Tropicana Ave\u00A0at Duke Ellington Way. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/25/file_attachments/3909046/attachment_0.jpg",
-    "Latitude": 36.100868718168044,
-    "Longitude": -115.16666053089598
-  },
-  {
     "UniqueId": 66618,
     "Timestamp": "2026-12-25 00:59",
     "IncidentType": "Stalled vehicle",
@@ -82,5 +68,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909131/attachment_0.png",
     "Latitude": 36.066203023950436,
     "Longitude": -115.27945518493652
+  },
+  {
+    "UniqueId": 66630,
+    "Timestamp": "2026-12-26 00:48",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "after",
+    "CrossStreet": "Arville St All Lanes Are",
+    "Impact": "",
+    "Notes": "12:48 AM, Dec 26 2026 Crash on EB Tropicana Ave\u00A0after Arville St. All lanes are blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909153/attachment_0.png",
+    "Latitude": 36.100971100000002,
+    "Longitude": -115.199292
   }
 ]
