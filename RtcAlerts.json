@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66644,
-    "Timestamp": "2026-12-26 08:26",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:26 AM, Dec 26 2026 Stalled vehicle on SB I-15\u00A0after Lake Mead Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909242/attachment_0.png",
-    "Latitude": 36.195823874771833,
-    "Longitude": -115.13858020305635
-  },
-  {
     "UniqueId": 66645,
     "Timestamp": "2026-12-26 10:01",
     "IncidentType": "Crash",
@@ -1006,5 +992,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909442/attachment_0.png",
     "Latitude": 36.175245009999998,
     "Longitude": -115.16082640000001
+  },
+  {
+    "UniqueId": 66717,
+    "Timestamp": "2026-12-27 08:26",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Marion Dr",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "8:26 AM, Dec 27 2026 Crash on WB Charleston Blvd\u00A0at Marion Dr. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909454/attachment_0.jpg",
+    "Latitude": 36.159038700000004,
+    "Longitude": -115.074563
   }
 ]
