@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66660,
-    "Timestamp": "2026-12-26 13:20",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Mcdaniel St",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Intersection partially blocked",
-    "Notes": "1:20 PM, Dec 26 2026 Crash on NB McDaniel St\u00A0at Lake Mead Blvd. Intersection partially blocked",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909291/attachment_0.jpg",
-    "Latitude": 36.195763300000003,
-    "Longitude": -115.12070660000001
-  },
-  {
-    "UniqueId": 66661,
-    "Timestamp": "2026-12-26 13:22",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Sky Pointe Dr",
-    "Relationship": "over",
-    "CrossStreet": "215 Northern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:22 PM, Dec 26 2026 Crash on NB Sky Pointe Dr\u00A0over 215 Northern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909298/attachment_0.jpg",
-    "Latitude": 36.279313100000003,
-    "Longitude": -115.2648477
-  },
-  {
     "UniqueId": 66662,
     "Timestamp": "2026-12-26 13:41",
     "IncidentType": "Stalled vehicle",
@@ -978,5 +950,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909528/attachment_0.png",
     "Latitude": 36.173306500000002,
     "Longitude": -115.2242504
+  },
+  {
+    "UniqueId": 66740,
+    "Timestamp": "2026-12-27 13:26",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Valley View Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:26 PM, Dec 27 2026 Stalled vehicle on NB I-11\u00A0before Valley View Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909553/attachment_0.png",
+    "Latitude": 36.176171251817379,
+    "Longitude": -115.19257306423404
   }
 ]
