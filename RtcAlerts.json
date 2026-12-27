@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66663,
-    "Timestamp": "2026-12-26 13:51",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "at",
-    "CrossStreet": "Karen Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:51 PM, Dec 26 2026 Crash on SB Eastern Ave\u00A0at Karen Ave. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909299/attachment_0.jpg",
-    "Latitude": 36.140701499999999,
-    "Longitude": -115.11871669999999
-  },
-  {
-    "UniqueId": 66664,
-    "Timestamp": "2026-12-26 13:59",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Hualapai Way",
-    "Relationship": "at",
-    "CrossStreet": "Dorrell La",
-    "Impact": "Right lanes blocked.",
-    "Notes": "1:59 PM, Dec 26 2026 Crash on SB Hualapai Way\u00A0at Dorrell La. Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909301/attachment_0.png",
-    "Latitude": 36.288301799999999,
-    "Longitude": -115.315022
-  },
-  {
     "UniqueId": 66665,
     "Timestamp": "2026-12-26 14:19",
     "IncidentType": "Crash",
@@ -978,5 +950,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909555/attachment_0.jpg",
     "Latitude": 36.240197551211345,
     "Longitude": -115.10190368118145
+  },
+  {
+    "UniqueId": 66743,
+    "Timestamp": "2026-12-27 13:56",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Silverado Ranch Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:56 PM, Dec 27 2026 Stalled vehicle on SB I-15\u00A0after Silverado Ranch Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909544/attachment_0.png",
+    "Latitude": 36.01340138174109,
+    "Longitude": -115.18049792344952
+  },
+  {
+    "UniqueId": 66744,
+    "Timestamp": "2026-12-27 13:57",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Russell Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:57 PM, Dec 27 2026 Stalled vehicle on NB I-11\u00A0after Russell Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909545/attachment_0.png",
+    "Latitude": 36.083251347122911,
+    "Longitude": -115.04975616931917
   }
 ]
