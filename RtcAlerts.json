@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66671,
-    "Timestamp": "2026-12-26 15:31",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "Airport Tunnel",
-    "Relationship": "after",
-    "CrossStreet": "Sunset Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:31 PM, Dec 26 2026 Stalled vehicle on NB Airport Tunnel\u00A0after Sunset Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909326/attachment_0.png",
-    "Latitude": 36.071561899999999,
-    "Longitude": -115.1215997
-  },
-  {
     "UniqueId": 66672,
     "Timestamp": "2026-12-26 15:45",
     "IncidentType": "Crash",
@@ -1006,5 +992,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909592/attachment_0.png",
     "Latitude": 36.048893200000002,
     "Longitude": -115.1835639
+  },
+  {
+    "UniqueId": 66754,
+    "Timestamp": "2026-12-27 15:40",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Russell Rd",
+    "Relationship": "before",
+    "CrossStreet": "Stephanie St",
+    "Impact": "",
+    "Notes": "3:40 PM, Dec 27 2026 Crash on EB Russell Rd\u00A0before Stephanie St. Center lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909577/attachment_0.jpg",
+    "Latitude": 36.083983199999999,
+    "Longitude": -115.04395289999999
   }
 ]
