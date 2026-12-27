@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66648,
-    "Timestamp": "2026-12-26 11:29",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Owens Ave",
-    "Relationship": "at",
-    "CrossStreet": "Bruce St",
-    "Impact": "",
-    "Notes": "11:29 AM, Dec 26 2026 Crash on EB Owens Ave\u00A0at Bruce St. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.188509199999999,
-    "Longitude": -115.1251134
-  },
-  {
-    "UniqueId": 66649,
-    "Timestamp": "2026-12-26 11:46",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:46 AM, Dec 26 2026 Stalled vehicle on SB I-15\u00A0after Lake Mead Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909267/attachment_0.png",
-    "Latitude": 36.195823874771833,
-    "Longitude": -115.13858020305635
-  },
-  {
     "UniqueId": 66650,
     "Timestamp": "2026-12-26 12:01",
     "IncidentType": "Crash",
@@ -1090,5 +1062,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909519/attachment_0.png",
     "Latitude": 36.17515833813831,
     "Longitude": -115.17439842224121
+  },
+  {
+    "UniqueId": 66736,
+    "Timestamp": "2026-12-27 11:53",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:53 AM, Dec 27 2026 Stalled vehicle on SB I-15\u00A0at Cheyenne Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909534/attachment_0.png",
+    "Latitude": 36.217617875912651,
+    "Longitude": -115.12388861409171
   }
 ]
