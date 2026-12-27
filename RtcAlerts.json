@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66636,
-    "Timestamp": "2026-12-26 06:33",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:33 AM, Dec 26 2026 Crash on NB I-11\u00A0before Las Vegas Blvd . Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909165/attachment_0.jpg",
-    "Latitude": 36.173755550244252,
-    "Longitude": -115.13794856955228
-  },
-  {
-    "UniqueId": 66637,
-    "Timestamp": "2026-12-26 06:40",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Sahara Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:40 AM, Dec 26 2026 Stalled vehicle on SB I-15\u00A0at Sahara Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909168/attachment_0.png",
-    "Latitude": 36.143974367032428,
-    "Longitude": -115.1712317755692
-  },
-  {
     "UniqueId": 66638,
     "Timestamp": "2026-12-26 06:41",
     "IncidentType": "Stalled vehicle",
@@ -1048,5 +1020,33 @@
     "ImagePath": "",
     "Latitude": 36.1429464,
     "Longitude": -115.17493589999999
+  },
+  {
+    "UniqueId": 66712,
+    "Timestamp": "2026-12-27 06:34",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "before",
+    "CrossStreet": "Mile 21",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:34 AM, Dec 27 2026 Stalled vehicle on SB I-15\u00A0before Mile 21. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909425/attachment_0.png",
+    "Latitude": null,
+    "Longitude": null
+  },
+  {
+    "UniqueId": 66713,
+    "Timestamp": "2026-12-27 06:35",
+    "IncidentType": "Abandoned vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Mile 112",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:35 AM, Dec 27 2026 Abandoned vehicle on SB I-15\u00A0at Mile 112. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": null,
+    "Longitude": null
   }
 ]
