@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66638,
-    "Timestamp": "2026-12-26 06:41",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Flamingo Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:41 AM, Dec 26 2026 Stalled vehicle on SB I-11\u00A0before Flamingo Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909169/attachment_0.png",
-    "Latitude": 36.11502744006151,
-    "Longitude": -115.08282365906119
-  },
-  {
-    "UniqueId": 66639,
-    "Timestamp": "2026-12-26 06:49",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Mm 112",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:49 AM, Dec 26 2026 Stalled vehicle on SB I-15\u00A0at MM 112. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909209/attachment_0.png",
-    "Latitude": 41.127296600000001,
-    "Longitude": -112.0255346
-  },
-  {
     "UniqueId": 66640,
     "Timestamp": "2026-12-26 07:21",
     "IncidentType": "Stalled vehicle",
@@ -1048,5 +1020,19 @@
     "ImagePath": "",
     "Latitude": null,
     "Longitude": null
+  },
+  {
+    "UniqueId": 66714,
+    "Timestamp": "2026-12-27 06:53",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Bonanza Rd",
+    "Relationship": "after",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Left lane blocked.",
+    "Notes": "6:53 AM, Dec 27 2026 Crash on WB Bonanza Rd\u00A0after Las Vegas Blvd . Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909438/attachment_0.jpg",
+    "Latitude": 36.174907193288441,
+    "Longitude": -115.13711572951844
   }
 ]
