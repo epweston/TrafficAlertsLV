@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66643,
-    "Timestamp": "2026-12-26 08:23",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "to",
-    "CrossStreet": "Cactus Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "8:23 AM, Dec 26 2026 Crash on NB I-15\u00A0to Cactus Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909240/attachment_0.jpg",
-    "Latitude": 35.999066361520875,
-    "Longitude": -115.18071595327889
-  },
-  {
     "UniqueId": 66644,
     "Timestamp": "2026-12-26 08:26",
     "IncidentType": "Stalled vehicle",
@@ -1006,5 +992,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909452/attachment_0.png",
     "Latitude": 36.0256525,
     "Longitude": -115.2256967
+  },
+  {
+    "UniqueId": 66716,
+    "Timestamp": "2026-12-27 08:23",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Martin L King Blvd",
+    "Relationship": "under",
+    "CrossStreet": "I-11",
+    "Impact": "Right lane blocked.",
+    "Notes": "8:23 AM, Dec 27 2026 Crash on NB Martin L King Blvd\u00A0under I-11. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909442/attachment_0.png",
+    "Latitude": 36.175245009999998,
+    "Longitude": -115.16082640000001
   }
 ]
