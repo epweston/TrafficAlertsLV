@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66668,
-    "Timestamp": "2026-12-26 15:01",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "before",
-    "CrossStreet": "Stewart Ave",
-    "Impact": "Left lane blocked.",
-    "Notes": "3:01 PM, Dec 26 2026 Crash on NB Eastern Ave\u00A0before Stewart Ave. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909325/attachment_0.png",
-    "Latitude": 36.16654933682149,
-    "Longitude": -115.11579751968384
-  },
-  {
     "UniqueId": 66669,
     "Timestamp": "2026-12-26 15:23",
     "IncidentType": "Stalled vehicle",
@@ -1006,5 +992,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909568/attachment_0.png",
     "Latitude": 36.100223,
     "Longitude": -115.31523900000001
+  },
+  {
+    "UniqueId": 66751,
+    "Timestamp": "2026-12-27 14:56",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:56 PM, Dec 27 2026 Stalled vehicle on SB I-15\u00A0after Flamingo Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909570/attachment_0.png",
+    "Latitude": 36.114494117320874,
+    "Longitude": -115.18065333366396
   }
 ]
