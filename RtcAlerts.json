@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66631,
-    "Timestamp": "2026-12-26 03:44",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Pecos Rd",
-    "Relationship": "before",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "2 Right lanes blocked.",
-    "Notes": "3:44 AM, Dec 26 2026 Crash on SB Pecos Rd\u00A0before Tropicana Ave. 2 Right lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909174/attachment_0.png",
-    "Latitude": 36.100036091395793,
-    "Longitude": -115.10098681541832
-  },
-  {
     "UniqueId": 66632,
     "Timestamp": "2026-12-26 04:19",
     "IncidentType": "Hazard",
@@ -1006,5 +992,19 @@
     "ImagePath": "",
     "Latitude": null,
     "Longitude": null
+  },
+  {
+    "UniqueId": 66703,
+    "Timestamp": "2026-12-27 03:45",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "Cheyenne Ave",
+    "Relationship": "at",
+    "CrossStreet": "Rancho Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:45 AM, Dec 27 2026 Stalled vehicle on WB Cheyenne Ave\u00A0at Rancho Dr. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.217081399999998,
+    "Longitude": -115.2119732
   }
 ]
