@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66628,
-    "Timestamp": "2026-12-26 00:05",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Hualapai Way",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:05 AM, Dec 26 2026 Stalled vehicle on WB 215 Northern Beltway\u00A0before Hualapai Way. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909150/attachment_0.png",
-    "Latitude": 36.281605159999998,
-    "Longitude": -115.3151178
-  },
-  {
-    "UniqueId": 66629,
-    "Timestamp": "2026-12-26 00:09",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Durango Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:09 AM, Dec 26 2026 Stalled vehicle on EB 215 Southern Beltway\u00A0after Durango Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909131/attachment_0.png",
-    "Latitude": 36.066203023950436,
-    "Longitude": -115.27945518493652
-  },
-  {
-    "UniqueId": 66630,
-    "Timestamp": "2026-12-26 00:48",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "after",
-    "CrossStreet": "Arville St All Lanes Are",
-    "Impact": "",
-    "Notes": "12:48 AM, Dec 26 2026 Crash on EB Tropicana Ave\u00A0after Arville St. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909153/attachment_0.png",
-    "Latitude": 36.100971100000002,
-    "Longitude": -115.199292
-  },
-  {
     "UniqueId": 66631,
     "Timestamp": "2026-12-26 03:44",
     "IncidentType": "Crash",
@@ -922,5 +880,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909371/attachment_0.png",
     "Latitude": 35.998949400000001,
     "Longitude": -115.1896289
+  },
+  {
+    "UniqueId": 66694,
+    "Timestamp": "2026-12-27 00:49",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Lake Mead Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Civic Center Dr",
+    "Impact": "Multiple lanes blocked.",
+    "Notes": "12:49 AM, Dec 27 2026 Crash on EB Lake Mead Blvd\u00A0after Civic Center Dr. Multiple lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909374/attachment_0.png",
+    "Latitude": 36.195946300000003,
+    "Longitude": -115.11643030000001
   }
 ]
