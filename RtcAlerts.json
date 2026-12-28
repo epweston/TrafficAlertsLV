@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66711,
-    "Timestamp": "2026-12-27 06:06",
-    "IncidentType": "Police activity",
-    "Direction": "EB",
-    "PrimaryRoad": "Sahara Ave",
-    "Relationship": "at",
-    "CrossStreet": "Palace Station",
-    "Impact": "All lanes are blocked. Expect Delays Use other routes",
-    "Notes": "6:06 AM, Dec 27 2026 Police activity on EB Sahara Ave\u00A0at Palace Station. All lanes are blocked. Expect Delays Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.1429464,
-    "Longitude": -115.17493589999999
-  },
-  {
     "UniqueId": 66712,
     "Timestamp": "2026-12-27 06:34",
     "IncidentType": "Stalled vehicle",
@@ -1048,5 +1034,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909768/attachment_0.png",
     "Latitude": 36.115066053957577,
     "Longitude": -115.30244890820951
+  },
+  {
+    "UniqueId": 66796,
+    "Timestamp": "2026-12-28 06:05",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Boulder Hwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:05 AM, Dec 28 2026 Stalled vehicle on SB I-11\u00A0at Boulder Hwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909770/attachment_0.jpg",
+    "Latitude": 36.135899162360708,
+    "Longitude": -115.09041309356691
+  },
+  {
+    "UniqueId": 66797,
+    "Timestamp": "2026-12-28 06:09",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:09 AM, Dec 28 2026 Stalled vehicle on NB 215 Southern Beltway\u00A0at Eastern Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909787/attachment_0.jpg",
+    "Latitude": 36.167891848962327,
+    "Longitude": -115.11588871479036
   }
 ]
