@@ -1,61 +1,5 @@
 [
   {
-    "UniqueId": 66678,
-    "Timestamp": "2026-12-26 18:03",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Nellis Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:03 PM, Dec 26 2026 Crash on SB Nellis Blvd\u00A0at Lake Mead Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909354/attachment_0.png",
-    "Latitude": 36.196209164023024,
-    "Longitude": -115.06218552589418
-  },
-  {
-    "UniqueId": 66679,
-    "Timestamp": "2026-12-26 18:04",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "at",
-    "CrossStreet": "Andover Dr",
-    "Impact": "Left lane blocked.",
-    "Notes": "6:04 PM, Dec 26 2026 Crash on WB Tropicana Ave\u00A0at Andover Dr. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909340/attachment_0.png",
-    "Latitude": 36.1005027,
-    "Longitude": -115.0535776
-  },
-  {
-    "UniqueId": 66680,
-    "Timestamp": "2026-12-26 18:05",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "after",
-    "CrossStreet": "Windmill Ln",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:05 PM, Dec 26 2026 Stalled vehicle on SB 215 Southern Beltway\u00A0after Windmill Ln. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909355/attachment_0.png",
-    "Latitude": 36.042627600123957,
-    "Longitude": -115.13402582473329
-  },
-  {
-    "UniqueId": 66681,
-    "Timestamp": "2026-12-26 18:19",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Ogden Ave",
-    "Relationship": "at",
-    "CrossStreet": "Las Vegas Blvd North",
-    "Impact": "Right lane blocked.",
-    "Notes": "6:19 PM, Dec 26 2026 Crash on EB Ogden Ave\u00A0at Las Vegas Blvd North. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909342/attachment_0.png",
-    "Latitude": 36.170422799999997,
-    "Longitude": -115.139985
-  },
-  {
     "UniqueId": 66682,
     "Timestamp": "2026-12-26 19:05",
     "IncidentType": "Crash",
@@ -1104,5 +1048,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909591/attachment_0.png",
     "Latitude": 36.079031000000001,
     "Longitude": -115.207995
+  },
+  {
+    "UniqueId": 66768,
+    "Timestamp": "2026-12-27 18:45",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:45 PM, Dec 27 2026 Stalled vehicle on SB 215 Western Beltway\u00A0at Flamingo Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909613/attachment_0.png",
+    "Latitude": 36.115066053957577,
+    "Longitude": -115.30244890820951
   }
 ]
