@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66714,
-    "Timestamp": "2026-12-27 06:53",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Bonanza Rd",
-    "Relationship": "after",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Left lane blocked.",
-    "Notes": "6:53 AM, Dec 27 2026 Crash on WB Bonanza Rd\u00A0after Las Vegas Blvd . Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909438/attachment_0.jpg",
-    "Latitude": 36.174907193288441,
-    "Longitude": -115.13711572951844
-  },
-  {
     "UniqueId": 66715,
     "Timestamp": "2026-12-27 07:52",
     "IncidentType": "Crash",
@@ -1048,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909821/attachment_0.png",
     "Latitude": 35.999014299999999,
     "Longitude": -115.18064087000001
+  },
+  {
+    "UniqueId": 66799,
+    "Timestamp": "2026-12-28 06:50",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Gibson Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "6:50 AM, Dec 28 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Gibson Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909854/attachment_0.png",
+    "Latitude": 36.031900195953142,
+    "Longitude": -115.02954303693952
   }
 ]
