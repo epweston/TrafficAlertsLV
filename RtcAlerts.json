@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66716,
-    "Timestamp": "2026-12-27 08:23",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Martin L King Blvd",
-    "Relationship": "under",
-    "CrossStreet": "I-11",
-    "Impact": "Right lane blocked.",
-    "Notes": "8:23 AM, Dec 27 2026 Crash on NB Martin L King Blvd\u00A0under I-11. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909442/attachment_0.png",
-    "Latitude": 36.175245009999998,
-    "Longitude": -115.16082640000001
-  },
-  {
-    "UniqueId": 66717,
-    "Timestamp": "2026-12-27 08:26",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Marion Dr",
-    "Impact": "2 Left lanes blocked.",
-    "Notes": "8:26 AM, Dec 27 2026 Crash on WB Charleston Blvd\u00A0at Marion Dr. 2 Left lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909454/attachment_0.jpg",
-    "Latitude": 36.159038700000004,
-    "Longitude": -115.074563
-  },
-  {
     "UniqueId": 66727,
     "Timestamp": "2026-12-27 08:56",
     "IncidentType": "Stalled vehicle",
@@ -1076,5 +1048,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909944/attachment_0.png",
     "Latitude": 36.100031538544258,
     "Longitude": -115.29390153647363
+  },
+  {
+    "UniqueId": 66803,
+    "Timestamp": "2026-12-28 08:23",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "after",
+    "CrossStreet": "Eastern Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "8:23 AM, Dec 28 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0after Eastern Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909950/attachment_0.png",
+    "Latitude": 36.167891848962327,
+    "Longitude": -115.11588871479036
   }
 ]
