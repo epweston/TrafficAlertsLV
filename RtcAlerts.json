@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66734,
-    "Timestamp": "2026-12-27 11:04",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Sunset Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:04 AM, Dec 27 2026 Stalled vehicle on SB 215 Western Beltway\u00A0before Sunset Rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909517/attachment_0.png",
-    "Latitude": 36.070274645187922,
-    "Longitude": -115.28855877956086
-  },
-  {
-    "UniqueId": 66735,
-    "Timestamp": "2026-12-27 11:10",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Rancho Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "11:10 AM, Dec 27 2026 Stalled vehicle on NB I-11\u00A0at Rancho Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909519/attachment_0.png",
-    "Latitude": 36.17515833813831,
-    "Longitude": -115.17439842224121
-  },
-  {
     "UniqueId": 66736,
     "Timestamp": "2026-12-27 11:53",
     "IncidentType": "Stalled vehicle",
@@ -1146,5 +1118,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910173/attachment_0.jpg",
     "Latitude": 36.11502744006151,
     "Longitude": -115.08282365906119
+  },
+  {
+    "UniqueId": 66818,
+    "Timestamp": "2026-12-28 11:19",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Arville St",
+    "Relationship": "at",
+    "CrossStreet": "Reno Ave",
+    "Impact": "Multiple lanes blocked.",
+    "Notes": "11:19 AM, Dec 28 2026 Crash on NB Arville St\u00A0at Reno Ave. Multiple lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910185/attachment_0.jpg",
+    "Latitude": 36.097268399999997,
+    "Longitude": -115.199214
   }
 ]
