@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66715,
-    "Timestamp": "2026-12-27 07:52",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "after",
-    "CrossStreet": "Blue Diamond Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:52 AM, Dec 27 2026 Crash on SB Jones Blvd\u00A0after Blue Diamond Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909452/attachment_0.png",
-    "Latitude": 36.0256525,
-    "Longitude": -115.2256967
-  },
-  {
     "UniqueId": 66716,
     "Timestamp": "2026-12-27 08:23",
     "IncidentType": "Crash",
@@ -1076,5 +1062,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909902/attachment_0.jpg",
     "Latitude": 36.000027078919814,
     "Longitude": -114.96325289321217
+  },
+  {
+    "UniqueId": 66802,
+    "Timestamp": "2026-12-28 08:10",
+    "IncidentType": "Police activity",
+    "Direction": "NB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Tropicana Ave",
+    "Impact": "2 Left lanes blocked.",
+    "Notes": "8:10 AM, Dec 28 2026 Police activity on NB 215 Western Beltway\u00A0at Tropicana Ave. 2 Left lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909944/attachment_0.png",
+    "Latitude": 36.100031538544258,
+    "Longitude": -115.29390153647363
   }
 ]
