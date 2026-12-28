@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66672,
-    "Timestamp": "2026-12-26 15:45",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Alta Dr",
-    "Relationship": "at",
-    "CrossStreet": "Buffalo Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:45 PM, Dec 26 2026 Crash on EB Alta Dr\u00A0at Buffalo Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909328/attachment_0.png",
-    "Latitude": 36.1665572,
-    "Longitude": -115.26004070000001
-  },
-  {
-    "UniqueId": 66673,
-    "Timestamp": "2026-12-26 16:22",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Valley View Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:22 PM, Dec 26 2026 Stalled vehicle on NB I-11\u00A0at Valley View Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909332/attachment_0.png",
-    "Latitude": 36.176171251817379,
-    "Longitude": -115.19257306423404
-  },
-  {
     "UniqueId": 66674,
     "Timestamp": "2026-12-26 16:46",
     "IncidentType": "Crash",
@@ -1006,5 +978,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909577/attachment_0.jpg",
     "Latitude": 36.083983199999999,
     "Longitude": -115.04395289999999
+  },
+  {
+    "UniqueId": 66755,
+    "Timestamp": "2026-12-27 16:28",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Goldstrike Canyon Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:28 PM, Dec 27 2026 Stalled vehicle on NB I-11\u00A0at Goldstrike Canyon Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909578/attachment_0.png",
+    "Latitude": 36.276800299999998,
+    "Longitude": -115.3097531
+  },
+  {
+    "UniqueId": 66756,
+    "Timestamp": "2026-12-27 16:30",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "Horizon Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "4:30 PM, Dec 27 2026 Stalled vehicle on NB I-11\u00A0after Horizon Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909596/attachment_0.png",
+    "Latitude": 36.011871323210563,
+    "Longitude": -114.99005374546798
   }
 ]
