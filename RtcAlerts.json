@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66708,
-    "Timestamp": "2026-12-27 04:46",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Mile 112",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "4:46 AM, Dec 27 2026 Stalled vehicle on SB I-15\u00A0at Mile 112. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 66709,
     "Timestamp": "2026-12-27 05:20",
     "IncidentType": "Stalled vehicle",
@@ -978,5 +964,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909710/attachment_0.png",
     "Latitude": 36.240197551211345,
     "Longitude": -115.10190368118145
+  },
+  {
+    "UniqueId": 66789,
+    "Timestamp": "2026-12-28 05:00",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Goldstrike Canyon Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:00 AM, Dec 28 2026 Stalled vehicle on NB I-11\u00A0at Goldstrike Canyon Rd. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.276800299999998,
+    "Longitude": -115.3097531
+  },
+  {
+    "UniqueId": 66790,
+    "Timestamp": "2026-12-28 05:01",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Northern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Decatur Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:01 AM, Dec 28 2026 Stalled vehicle on EB 215 Northern Beltway\u00A0before Decatur Blvd. Right shoulder blocked.",
+    "ImagePath": "",
+    "Latitude": 36.274993366998793,
+    "Longitude": -115.20657961738746
   }
 ]
