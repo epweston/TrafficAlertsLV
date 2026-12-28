@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66692,
-    "Timestamp": "2026-12-26 23:26",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15 Collector Distributor",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:26 PM, Dec 26 2026 Crash on SB I-15 Collector Distributor\u00A0at 215 Southern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909372/attachment_0.png",
-    "Latitude": 41.127296600000001,
-    "Longitude": -112.0255346
-  },
-  {
-    "UniqueId": 66693,
-    "Timestamp": "2026-12-26 23:28",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Cactus Ave",
-    "Relationship": "at",
-    "CrossStreet": "Valley View Blvd",
-    "Impact": "Center lane blocked.",
-    "Notes": "11:28 PM, Dec 26 2026 Crash on WB Cactus Ave\u00A0at Valley View Blvd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/26/file_attachments/3909371/attachment_0.png",
-    "Latitude": 35.998949400000001,
-    "Longitude": -115.1896289
-  },
-  {
     "UniqueId": 66694,
     "Timestamp": "2026-12-27 00:49",
     "IncidentType": "Crash",
@@ -1062,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909625/attachment_0.png",
     "Latitude": 36.022412007316184,
     "Longitude": -115.24351356526064
+  },
+  {
+    "UniqueId": 66779,
+    "Timestamp": "2026-12-27 23:29",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "after",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:29 PM, Dec 27 2026 Stalled vehicle on SB I-11\u00A0after 215 Southern Beltway. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909645/attachment_0.png",
+    "Latitude": 36.033763127706131,
+    "Longitude": -115.01569752958496
   }
 ]
