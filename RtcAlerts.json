@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66712,
-    "Timestamp": "2026-12-27 06:34",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Mile 21",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:34 AM, Dec 27 2026 Stalled vehicle on SB I-15\u00A0before Mile 21. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909425/attachment_0.png",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
-    "UniqueId": 66713,
-    "Timestamp": "2026-12-27 06:35",
-    "IncidentType": "Abandoned vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Mile 112",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:35 AM, Dec 27 2026 Abandoned vehicle on SB I-15\u00A0at Mile 112. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": null,
-    "Longitude": null
-  },
-  {
     "UniqueId": 66714,
     "Timestamp": "2026-12-27 06:53",
     "IncidentType": "Crash",
@@ -1062,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909787/attachment_0.jpg",
     "Latitude": 36.167891848962327,
     "Longitude": -115.11588871479036
+  },
+  {
+    "UniqueId": 66798,
+    "Timestamp": "2026-12-28 06:32",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Cactus Ave",
+    "Relationship": "at",
+    "CrossStreet": "I-15",
+    "Impact": "Right lane blocked.",
+    "Notes": "6:32 AM, Dec 28 2026 Crash on EB Cactus Ave\u00A0at I-15. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3909821/attachment_0.png",
+    "Latitude": 35.999014299999999,
+    "Longitude": -115.18064087000001
   }
 ]
