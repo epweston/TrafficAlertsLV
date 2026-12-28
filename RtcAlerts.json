@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66729,
-    "Timestamp": "2026-12-27 09:44",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:44 AM, Dec 27 2026 Stalled vehicle on SB I-15\u00A0before 215 Southern Beltway. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909473/attachment_0.png",
-    "Latitude": 36.063705299035611,
-    "Longitude": -115.18077135086061
-  },
-  {
     "UniqueId": 66730,
     "Timestamp": "2026-12-27 09:55",
     "IncidentType": "Police activity",
@@ -1104,5 +1090,19 @@
     "ImagePath": "",
     "Latitude": 36.043451719876728,
     "Longitude": -115.18080353736879
+  },
+  {
+    "UniqueId": 66810,
+    "Timestamp": "2026-12-28 09:40",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Charleston Blvd",
+    "Relationship": "after",
+    "CrossStreet": "I-15",
+    "Impact": "Right lane blocked.",
+    "Notes": "9:40 AM, Dec 28 2026 Crash on WB Charleston Blvd\u00A0after I-15. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910052/attachment_0.png",
+    "Latitude": 36.158996094562028,
+    "Longitude": -115.16085736012774
   }
 ]
