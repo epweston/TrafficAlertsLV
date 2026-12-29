@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66831,
-    "Timestamp": "2026-12-28 14:03",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Galleria Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "2:03 PM, Dec 28 2026 Stalled vehicle on SB I-11\u00A0at Galleria Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910401/attachment_0.jpg",
-    "Latitude": 36.071512268486451,
-    "Longitude": -115.03666022156237
-  },
-  {
     "UniqueId": 66832,
     "Timestamp": "2026-12-28 14:44",
     "IncidentType": "Stalled vehicle",
@@ -1090,5 +1076,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911695/attachment_0.jpg",
     "Latitude": 36.085986896880186,
     "Longitude": -115.18073380622651
+  },
+  {
+    "UniqueId": 66911,
+    "Timestamp": "2026-12-29 13:59",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Sunset Rd",
+    "Relationship": "at",
+    "CrossStreet": "Quarterhorse Ln",
+    "Impact": "Intersection partially blocked Expect Delays",
+    "Notes": "1:59 PM, Dec 29 2026 Crash on WB Sunset Rd\u00A0at Quarterhorse Ln. Intersection partially blocked Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911706/attachment_0.jpg",
+    "Latitude": 36.0703216,
+    "Longitude": -115.2931701
+  },
+  {
+    "UniqueId": 66912,
+    "Timestamp": "2026-12-29 14:00",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "Airport Connector",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:00 PM, Dec 29 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at Airport Connector. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911717/attachment_0.jpg",
+    "Latitude": 36.062760057022381,
+    "Longitude": -115.14973283652975
+  },
+  {
+    "UniqueId": 66913,
+    "Timestamp": "2026-12-29 14:01",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "at",
+    "CrossStreet": "St Rose Pkwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:01 PM, Dec 29 2026 Stalled vehicle on WB 215 Southern Beltway\u00A0at St Rose Pkwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911720/attachment_0.jpg",
+    "Latitude": 36.023410016643204,
+    "Longitude": -115.10067737781434
   }
 ]
