@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66773,
-    "Timestamp": "2026-12-27 21:01",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Lone Mountain Rd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:01 PM, Dec 27 2026 Stalled vehicle on NB 215 Western Beltway\u00A0before Lone Mountain rd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909637/attachment_0.png",
-    "Latitude": 36.247864105361664,
-    "Longitude": -115.3179235052795
-  },
-  {
-    "UniqueId": 66774,
-    "Timestamp": "2026-12-27 21:03",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:03 PM, Dec 27 2026 Stalled vehicle on EB 215 Northern Beltway\u00A0before Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909618/attachment_0.png",
-    "Latitude": 36.274993366998793,
-    "Longitude": -115.20657961738746
-  },
-  {
     "UniqueId": 66775,
     "Timestamp": "2026-12-27 21:18",
     "IncidentType": "Crash",
@@ -1048,5 +1020,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910551/attachment_0.png",
     "Latitude": 36.063556878517637,
     "Longitude": -115.18083173887375
+  },
+  {
+    "UniqueId": 66851,
+    "Timestamp": "2026-12-28 21:03",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Tropicana Ave",
+    "Relationship": "before",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "3 Left lanes blocked. Expect Delays",
+    "Notes": "9:03 PM, Dec 28 2026 Crash on EB Tropicana Ave\u00A0before Las Vegas Blvd. 3 Left lanes blocked. Expect Delays",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910572/attachment_0.png",
+    "Latitude": 36.100781423246033,
+    "Longitude": -115.17291721759118
   }
 ]
