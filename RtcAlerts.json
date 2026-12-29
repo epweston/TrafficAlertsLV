@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66830,
-    "Timestamp": "2026-12-28 13:41",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Las Vegas Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:41 PM, Dec 28 2026 Crash on NB I-11\u00A0before Las Vegas Blvd . Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910392/attachment_0.jpg",
-    "Latitude": 36.173755550244252,
-    "Longitude": -115.13794856955228
-  },
-  {
     "UniqueId": 66831,
     "Timestamp": "2026-12-28 14:03",
     "IncidentType": "Stalled vehicle",
@@ -1090,5 +1076,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911675/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 66910,
+    "Timestamp": "2026-12-29 13:42",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Russell Rd",
+    "Relationship": "over",
+    "CrossStreet": "I-15",
+    "Impact": "Left lane blocked.",
+    "Notes": "1:42 PM, Dec 29 2026 Crash on EB Russell Rd\u00A0over I-15. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911695/attachment_0.jpg",
+    "Latitude": 36.085986896880186,
+    "Longitude": -115.18073380622651
   }
 ]
