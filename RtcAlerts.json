@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66823,
-    "Timestamp": "2026-12-28 11:56",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "after",
-    "CrossStreet": "Sloan Rd",
-    "Impact": "Left shoulder blocked.",
-    "Notes": "11:56 AM, Dec 28 2026 Stalled vehicle on SB I-15\u00A0after Sloan Rd. Left shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910242/attachment_0.png",
-    "Latitude": 35.930534841935703,
-    "Longitude": -115.193088054657
-  },
-  {
     "UniqueId": 66824,
     "Timestamp": "2026-12-28 12:03",
     "IncidentType": "Stalled vehicle",
@@ -1048,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911572/attachment_0.png",
     "Latitude": 36.121397100000003,
     "Longitude": -115.0831993
+  },
+  {
+    "UniqueId": 66900,
+    "Timestamp": "2026-12-29 11:59",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Rainbow Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Alta Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "11:59 AM, Dec 29 2026 Crash on NB Rainbow Blvd\u00A0at Alta Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911581/attachment_0.png",
+    "Latitude": 36.166451199999997,
+    "Longitude": -115.2444019
   }
 ]
