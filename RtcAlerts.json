@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66775,
-    "Timestamp": "2026-12-27 21:18",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Desert Inn Rd",
-    "Relationship": "at",
-    "CrossStreet": "Paradise Rd",
-    "Impact": "3 Right lanes blocked. Expect Delays",
-    "Notes": "9:18 PM, Dec 27 2026 Crash on EB Desert Inn Rd\u00A0at Paradise Rd. 3 Right lanes blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909639/attachment_0.png",
-    "Latitude": 36.129609100000003,
-    "Longitude": -115.1547559
-  },
-  {
-    "UniqueId": 66776,
-    "Timestamp": "2026-12-27 21:44",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Airport Connector",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "9:44 PM, Dec 27 2026 Crash on EB 215 Southern Beltway\u00A0at Airport Connector. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/27/file_attachments/3909621/attachment_0.png",
-    "Latitude": 36.062760057022381,
-    "Longitude": -115.14973283652975
-  },
-  {
     "UniqueId": 66777,
     "Timestamp": "2026-12-27 22:50",
     "IncidentType": "Crash",
@@ -1034,5 +1006,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910572/attachment_0.png",
     "Latitude": 36.100781423246033,
     "Longitude": -115.17291721759118
+  },
+  {
+    "UniqueId": 66852,
+    "Timestamp": "2026-12-28 22:42",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Sloan Rd",
+    "Impact": "",
+    "Notes": "10:42 PM, Dec 28 2026 Stalled vehicle on NB I-15\u00A0after Sloan Rd on right shoulder.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910573/attachment_0.png",
+    "Latitude": 35.930534841935703,
+    "Longitude": -115.193088054657
   }
 ]
