@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66819,
-    "Timestamp": "2026-12-28 11:28",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Far Hills Ave",
-    "Relationship": "at",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "11:28 AM, Dec 28 2026 Crash on WB Far Hills Ave\u00A0at 215 Western Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910213/attachment_0.png",
-    "Latitude": 36.18145166,
-    "Longitude": -115.34132636
-  },
-  {
-    "UniqueId": 66820,
-    "Timestamp": "2026-12-28 11:32",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Nb I-15",
-    "Impact": "Right lane blocked. Expect Delays",
-    "Notes": "11:32 AM, Dec 28 2026 Crash on EB 215 Southern Beltway\u00A0at NB I-15. Right lane blocked. Expect Delays",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910209/attachment_0.jpg",
-    "Latitude": 36.162990899999997,
-    "Longitude": -115.1604596
-  },
-  {
     "UniqueId": 66821,
     "Timestamp": "2026-12-28 11:38",
     "IncidentType": "Crash",
@@ -1062,5 +1034,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911518/attachment_0.png",
     "Latitude": 36.023410016643204,
     "Longitude": -115.10067737781434
+  },
+  {
+    "UniqueId": 66897,
+    "Timestamp": "2026-12-29 11:30",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "WB",
+    "PrimaryRoad": "Summerlin Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Buffalo Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "11:30 AM, Dec 29 2026 Stalled vehicle on WB Summerlin Pkwy\u00A0at Buffalo Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911525/attachment_0.jpg",
+    "Latitude": 36.178483896259188,
+    "Longitude": -115.25997161865236
   }
 ]
