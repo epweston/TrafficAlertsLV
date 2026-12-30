@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66841,
-    "Timestamp": "2026-12-28 17:18",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Gibson Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "5:18 PM, Dec 28 2026 Crash on EB 215 Southern Beltway\u00A0at Gibson Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910508/attachment_0.png",
-    "Latitude": 36.031900195953142,
-    "Longitude": -115.02954303693952
-  },
-  {
     "UniqueId": 66842,
     "Timestamp": "2026-12-28 17:25",
     "IncidentType": "Stalled vehicle",
@@ -1314,5 +1300,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911844/attachment_0.png",
     "Latitude": 36.033552862846953,
     "Longitude": -115.01434604859962
+  },
+  {
+    "UniqueId": 66937,
+    "Timestamp": "2026-12-29 17:17",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Craig Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:17 PM, Dec 29 2026 Stalled vehicle on NB I-11\u00A0before Craig Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911851/attachment_0.png",
+    "Latitude": 36.24008509526989,
+    "Longitude": -115.10174274444582
   }
 ]
