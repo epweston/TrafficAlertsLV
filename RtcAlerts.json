@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 66864,
-    "Timestamp": "2026-12-29 05:33",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "at",
-    "CrossStreet": "Mountain Vista St Multiple Lanes",
-    "Impact": "",
-    "Notes": "5:33 AM, Dec 29 2026 Crash on EB Tropicana Ave\u00A0at Mountain Vista St. Multiple lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3910623/attachment_0.jpg",
-    "Latitude": 36.1003519,
-    "Longitude": -115.0733187
-  },
-  {
-    "UniqueId": 66865,
-    "Timestamp": "2026-12-29 05:39",
-    "IncidentType": "Abandoned vehicle",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Northern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Decatur Blvd",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "5:39 AM, Dec 29 2026 Abandoned vehicle on EB 215 Northern Beltway\u00A0before Decatur Blvd. Right shoulder blocked.",
-    "ImagePath": "",
-    "Latitude": 36.274993366998793,
-    "Longitude": -115.20657961738746
-  },
-  {
-    "UniqueId": 66866,
-    "Timestamp": "2026-12-29 05:49",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Maryland Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "NB Maryland Pkwy is blocked Use other routes",
-    "Notes": "5:49 AM, Dec 29 2026 Crash on NB Maryland Pkwy\u00A0at Tropicana Ave. NB Maryland Pkwy is blocked Use other routes",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3910626/attachment_0.jpg",
-    "Latitude": 36.101038899999999,
-    "Longitude": -115.1370057
-  },
-  {
     "UniqueId": 66867,
     "Timestamp": "2026-12-29 06:15",
     "IncidentType": "Stalled vehicle",
@@ -1398,5 +1356,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3911974/attachment_0.png",
     "Latitude": 36.122551399999999,
     "Longitude": -115.2080967
+  },
+  {
+    "UniqueId": 66964,
+    "Timestamp": "2026-12-30 05:47",
+    "IncidentType": "Police activity",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "5:47 AM, Dec 30 2026 Police activity on NB I-15\u00A0at Flamingo Rd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3911981/attachment_0.png",
+    "Latitude": 36.114494117320874,
+    "Longitude": -115.18065333366396
+  },
+  {
+    "UniqueId": 66965,
+    "Timestamp": "2026-12-30 05:48",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Sahara Ave",
+    "Relationship": "before",
+    "CrossStreet": "Paradise Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:48 AM, Dec 30 2026 Crash on EB Sahara Ave\u00A0before Paradise Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3911994/attachment_0.png",
+    "Latitude": 36.143606130000002,
+    "Longitude": -115.15479685
   }
 ]
