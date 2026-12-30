@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66840,
-    "Timestamp": "2026-12-28 17:12",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Martin L King Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Washington Ave",
-    "Impact": "Center lanes blocked.",
-    "Notes": "5:12 PM, Dec 28 2026 Crash on SB Martin L King Blvd\u00A0at Washington Ave. Center lanes blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/28/file_attachments/3910524/attachment_0.png",
-    "Latitude": 36.180861052200697,
-    "Longitude": -115.16088006783248
-  },
-  {
     "UniqueId": 66841,
     "Timestamp": "2026-12-28 17:18",
     "IncidentType": "Crash",
@@ -1272,5 +1258,47 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911838/attachment_0.png",
     "Latitude": 36.085973850000002,
     "Longitude": -115.18076596
+  },
+  {
+    "UniqueId": 66933,
+    "Timestamp": "2026-12-29 17:06",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "Blue Diamond Rd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:06 PM, Dec 29 2026 Stalled vehicle on SB I-15\u00A0after Blue Diamond Rd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911840/attachment_0.png",
+    "Latitude": 36.043451719876728,
+    "Longitude": -115.18080353736879
+  },
+  {
+    "UniqueId": 66934,
+    "Timestamp": "2026-12-29 17:08",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Pebble Rd",
+    "Relationship": "at",
+    "CrossStreet": "Durango Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:08 PM, Dec 29 2026 Crash on SB Pebble Rd\u00A0at Durango Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911850/attachment_0.png",
+    "Latitude": 36.026146300000001,
+    "Longitude": -115.2786598
+  },
+  {
+    "UniqueId": 66935,
+    "Timestamp": "2026-12-29 17:08",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "215 Southern Beltway",
+    "Relationship": "before",
+    "CrossStreet": "Green Valley Pkwy",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:08 PM, Dec 29 2026 Crash on EB 215 Southern Beltway\u00A0before Green Valley Pkwy. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911842/attachment_0.png",
+    "Latitude": 36.024537892813889,
+    "Longitude": -115.08493065834047
   }
 ]
