@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66863,
-    "Timestamp": "2026-12-29 05:14",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Lamb Blvd",
-    "Relationship": "at",
-    "CrossStreet": "Carey Ave",
-    "Impact": "All lanes are blocked. Expect Delays Use other routes",
-    "Notes": "5:14 AM, Dec 29 2026 Crash on NB Lamb Blvd\u00A0at Carey Ave. All lanes are blocked. Expect Delays Use other routes",
-    "ImagePath": "",
-    "Latitude": 36.203105088026433,
-    "Longitude": -115.08019387302542
-  },
-  {
     "UniqueId": 66864,
     "Timestamp": "2026-12-29 05:33",
     "IncidentType": "Crash",
@@ -1398,5 +1384,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3911945/attachment_0.png",
     "Latitude": 36.1645672,
     "Longitude": -115.1436787
+  },
+  {
+    "UniqueId": 66963,
+    "Timestamp": "2026-12-30 05:17",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Decatur Blvd",
+    "Relationship": "after",
+    "CrossStreet": "Twain Ave",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "5:17 AM, Dec 30 2026 Crash on SB Decatur Blvd\u00A0after Twain Ave. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3911974/attachment_0.png",
+    "Latitude": 36.122551399999999,
+    "Longitude": -115.2080967
   }
 ]
