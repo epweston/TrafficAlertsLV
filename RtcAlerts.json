@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66867,
-    "Timestamp": "2026-12-29 06:15",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:15 AM, Dec 29 2026 Stalled vehicle on NB I-11\u00A0at 215 Southern BeltWay. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3910690/attachment_0.png",
-    "Latitude": 36.033763127706131,
-    "Longitude": -115.01569752958496
-  },
-  {
-    "UniqueId": 66868,
-    "Timestamp": "2026-12-29 06:20",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "to",
-    "CrossStreet": "Nb I-15 Transiti",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "6:20 AM, Dec 29 2026 Stalled vehicle on NB I-11\u00A0to NB I-15 Transition Ramp. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3910706/attachment_0.jpg",
-    "Latitude": 36.162990899999997,
-    "Longitude": -115.1604596
-  },
-  {
     "UniqueId": 66869,
     "Timestamp": "2026-12-29 06:38",
     "IncidentType": "Stalled vehicle",
@@ -1398,5 +1370,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3911985/attachment_0.png",
     "Latitude": 35.780752004513424,
     "Longitude": -115.32833047101389
+  },
+  {
+    "UniqueId": 66967,
+    "Timestamp": "2026-12-30 06:23",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "to",
+    "CrossStreet": "215 Southern Beltway",
+    "Impact": "Left lane blocked.",
+    "Notes": "6:23 AM, Dec 30 2026 Stalled vehicle on SB I-11\u00A0to 215 Southern Beltway. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912017/attachment_0.png",
+    "Latitude": 36.033763127706131,
+    "Longitude": -115.01569752958496
   }
 ]
