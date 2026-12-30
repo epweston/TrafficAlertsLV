@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66902,
-    "Timestamp": "2026-12-29 12:20",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "SB",
-    "PrimaryRoad": "Buffalo Dr",
-    "Relationship": "at",
-    "CrossStreet": "Elkhorn Rd",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:20 PM, Dec 29 2026 Stalled vehicle on SB Buffalo Dr\u00A0at Elkhorn Rd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911591/attachment_0.png",
-    "Latitude": 36.290615500000001,
-    "Longitude": -115.26024820000001
-  },
-  {
-    "UniqueId": 66903,
-    "Timestamp": "2026-12-29 12:24",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "at",
-    "CrossStreet": "Cheyenne Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "12:24 PM, Dec 29 2026 Stalled vehicle on NB I-11\u00A0at Cheyenne Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911609/attachment_0.jpg",
-    "Latitude": 36.218340499999996,
-    "Longitude": -115.2466541
-  },
-  {
     "UniqueId": 66904,
     "Timestamp": "2026-12-29 12:45",
     "IncidentType": "Stalled vehicle",
@@ -1384,5 +1356,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912516/attachment_0.png",
     "Latitude": 36.133130899999998,
     "Longitude": -115.24306009999999
+  },
+  {
+    "UniqueId": 67001,
+    "Timestamp": "2026-12-30 12:17",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Buffalo Dr",
+    "Relationship": "after",
+    "CrossStreet": "Vegas Dr",
+    "Impact": "2 Right lanes blocked.",
+    "Notes": "12:17 PM, Dec 30 2026 Crash on NB Buffalo Dr\u00A0after Vegas Dr. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912534/attachment_0.png",
+    "Latitude": 36.188771000000003,
+    "Longitude": -115.2599802
+  },
+  {
+    "UniqueId": 67002,
+    "Timestamp": "2026-12-30 12:20",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Valley View Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Nevso Dr",
+    "Impact": "2 Right lanes blocked.",
+    "Notes": "12:20 PM, Dec 30 2026 Crash on SB Valley View Blvd\u00A0at Nevso Dr.. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912541/attachment_0.png",
+    "Latitude": 36.113672800000003,
+    "Longitude": -115.1901208
   }
 ]
