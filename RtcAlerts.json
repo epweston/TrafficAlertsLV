@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 66870,
-    "Timestamp": "2026-12-29 06:44",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "WB",
-    "PrimaryRoad": "Tropicana Ave",
-    "Relationship": "at",
-    "CrossStreet": "Koval Ln",
-    "Impact": "Left-turn lane blocked.",
-    "Notes": "6:44 AM, Dec 29 2026 Stalled vehicle on WB Tropicana Ave\u00A0at Koval Ln. Left-turn lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3910740/attachment_0.jpg",
-    "Latitude": 36.100859441550384,
-    "Longitude": -115.16388414057163
-  },
-  {
     "UniqueId": 66871,
     "Timestamp": "2026-12-29 06:59",
     "IncidentType": "Crash",
@@ -1384,5 +1370,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912021/attachment_0.png",
     "Latitude": 36.177181599999997,
     "Longitude": -115.1756073
+  },
+  {
+    "UniqueId": 66969,
+    "Timestamp": "2026-12-30 06:46",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Silverado Ranch Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Las Vegas Blvd",
+    "Impact": "Left lane blocked Right lane blocked.",
+    "Notes": "6:46 AM, Dec 30 2026 Crash on WB Silverado Ranch Blvd\u00A0at Las Vegas Blvd. Left lane blocked Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912047/attachment_0.png",
+    "Latitude": 36.013793100000001,
+    "Longitude": -115.1722729
   }
 ]
