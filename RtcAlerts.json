@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 66925,
-    "Timestamp": "2026-12-29 15:39",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:39 PM, Dec 29 2026 Stalled vehicle on NB I-11\u00A0before Tropicana Ave. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911827/attachment_0.png",
-    "Latitude": 36.100573374055692,
-    "Longitude": -115.18049240112306
-  },
-  {
-    "UniqueId": 66926,
-    "Timestamp": "2026-12-29 15:43",
-    "IncidentType": "Stalled vehicle",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "to",
-    "CrossStreet": "Auto Show Dr",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "3:43 PM, Dec 29 2026 Stalled vehicle on NB I-11 offramp to Auto Show Dr. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/29/file_attachments/3911812/attachment_0.png",
-    "Latitude": 36.04604550983511,
-    "Longitude": -115.02263862305127
-  },
-  {
     "UniqueId": 66927,
     "Timestamp": "2026-12-29 16:03",
     "IncidentType": "Stalled vehicle",
@@ -1244,5 +1216,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912722/attachment_0.png",
     "Latitude": 36.129711,
     "Longitude": -115.13700900000001
+  },
+  {
+    "UniqueId": 67014,
+    "Timestamp": "2026-12-30 15:39",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Charleston Blvd",
+    "Impact": "Right lanes blocked.",
+    "Notes": "3:39 PM, Dec 30 2026 Crash on SB I-15\u00A0at Charleston Blvd. Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912723/attachment_0.png",
+    "Latitude": 36.15899619479174,
+    "Longitude": -115.16101956367494
+  },
+  {
+    "UniqueId": 67015,
+    "Timestamp": "2026-12-30 15:40",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "at",
+    "CrossStreet": "Main St",
+    "Impact": "",
+    "Notes": "3:40 PM, Dec 30 2026 Stalled vehicle on NB I-15\u00A0at Main St. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912738/attachment_0.png",
+    "Latitude": 36.175399899145084,
+    "Longitude": -115.14399336646459
   }
 ]
