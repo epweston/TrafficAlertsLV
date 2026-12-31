@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67016,
-    "Timestamp": "2026-12-30 15:55",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Lamb Blvd",
-    "Relationship": "before",
-    "CrossStreet": "Las Vegas Blvd North",
-    "Impact": "Left lane blocked.",
-    "Notes": "3:55 PM, Dec 30 2026 Crash on SB Lamb Blvd\u00A0before Las Vegas Blvd North. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912746/attachment_0.png",
-    "Latitude": 36.2254231,
-    "Longitude": -115.08002999999999
-  },
-  {
     "UniqueId": 67017,
     "Timestamp": "2026-12-30 16:00",
     "IncidentType": "Stalled vehicle",
@@ -1174,5 +1160,19 @@
     "ImagePath": "",
     "Latitude": 36.100677398719725,
     "Longitude": -115.1805353164673
+  },
+  {
+    "UniqueId": 67109,
+    "Timestamp": "2026-12-31 15:52",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Jones Blvd",
+    "Relationship": "at",
+    "CrossStreet": "Rafael Rivera Way",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:52 PM, Dec 31 2026 Crash on NB Jones Blvd\u00A0at Rafael Rivera Way. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913502/attachment_0.png",
+    "Latitude": 36.067833440492173,
+    "Longitude": -115.22450208663942
   }
 ]
