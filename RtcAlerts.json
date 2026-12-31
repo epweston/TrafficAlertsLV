@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67005,
-    "Timestamp": "2026-12-30 13:54",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "at",
-    "CrossStreet": "Green Valley Pkwy",
-    "Impact": "Right lane blocked.",
-    "Notes": "1:54 PM, Dec 30 2026 Crash on EB 215 Southern Beltway\u00A0at Green Valley Pkwy. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912640/attachment_0.png",
-    "Latitude": 36.024537892813889,
-    "Longitude": -115.08493065834047
-  },
-  {
     "UniqueId": 67006,
     "Timestamp": "2026-12-30 14:05",
     "IncidentType": "Crash",
@@ -1132,5 +1118,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913447/attachment_0.png",
     "Latitude": 36.144340100000001,
     "Longitude": -115.1371013
+  },
+  {
+    "UniqueId": 67091,
+    "Timestamp": "2026-12-31 13:56",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "SB",
+    "PrimaryRoad": "I-15",
+    "Relationship": "after",
+    "CrossStreet": "215 Northern Beltway",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "1:56 PM, Dec 31 2026 Stalled vehicle on SB I-15\u00A0after 215 Northern Beltway. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913446/attachment_0.png",
+    "Latitude": 36.174083889581247,
+    "Longitude": -115.15534412685216
   }
 ]
