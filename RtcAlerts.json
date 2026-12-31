@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67006,
-    "Timestamp": "2026-12-30 14:05",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "Charleston Blvd",
-    "Relationship": "at",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "2:05 PM, Dec 30 2026 Crash on WB Charleston Blvd\u00A0at 215 Western Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912660/attachment_0.jpg",
-    "Latitude": 36.159048129218675,
-    "Longitude": -115.160685082124
-  },
-  {
     "UniqueId": 67007,
     "Timestamp": "2026-12-30 14:34",
     "IncidentType": "Crash",
@@ -1132,5 +1118,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913446/attachment_0.png",
     "Latitude": 36.174083889581247,
     "Longitude": -115.15534412685216
+  },
+  {
+    "UniqueId": 67092,
+    "Timestamp": "2026-12-31 14:07",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "before",
+    "CrossStreet": "Buchanan Blvd",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "2:07 PM, Dec 31 2026 Stalled vehicle on NB I-11\u00A0before Buchanan Blvd. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913454/attachment_0.jpg",
+    "Latitude": 35.934200883777393,
+    "Longitude": -114.84135389747479
   }
 ]
