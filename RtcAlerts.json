@@ -1,47 +1,5 @@
 [
   {
-    "UniqueId": 67009,
-    "Timestamp": "2026-12-30 14:45",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "after",
-    "CrossStreet": "215 Western Beltway",
-    "Impact": "Left lane blocked.",
-    "Notes": "2:45 PM, Dec 30 2026 Crash on EB Summerlin Pkwy\u00A0after 215 Western Beltway. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912694/attachment_0.png",
-    "Latitude": 36.191661379999999,
-    "Longitude": -115.34257559
-  },
-  {
-    "UniqueId": 67010,
-    "Timestamp": "2026-12-30 14:55",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Washington Ave",
-    "Impact": "Center lane blocked.",
-    "Notes": "2:55 PM, Dec 30 2026 Crash on SB I-15\u00A0before Washington Ave. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912697/attachment_0.png",
-    "Latitude": 36.18108189032673,
-    "Longitude": -115.14517307281496
-  },
-  {
-    "UniqueId": 67011,
-    "Timestamp": "2026-12-30 15:03",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "5Th St",
-    "Relationship": "at",
-    "CrossStreet": "Lake Mead Blvd",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:03 PM, Dec 30 2026 Crash on NB 5th St\u00A0at Lake Mead Blvd. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912711/attachment_0.jpg",
-    "Latitude": 36.196914831708639,
-    "Longitude": -115.13399363403036
-  },
-  {
     "UniqueId": 67012,
     "Timestamp": "2026-12-30 15:27",
     "IncidentType": "Stalled vehicle",
@@ -1160,5 +1118,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913473/attachment_0.jpg",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 67099,
+    "Timestamp": "2026-12-31 15:01",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Flamingo Rd",
+    "Relationship": "at",
+    "CrossStreet": "Paradise Rd",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:01 PM, Dec 31 2026 Crash on WB Flamingo Rd\u00A0at Paradise Rd. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913466/attachment_0.png",
+    "Latitude": 36.114320797279156,
+    "Longitude": -115.15402971020316
+  },
+  {
+    "UniqueId": 67100,
+    "Timestamp": "2026-12-31 15:00",
+    "IncidentType": "Crash",
+    "Direction": "WB",
+    "PrimaryRoad": "Flamingo Rd",
+    "Relationship": "at",
+    "CrossStreet": "Howard Hughes Pkwy",
+    "Impact": "2 Right lanes blocked.",
+    "Notes": "3:00 PM, Dec 31 2026 Crash on WB Flamingo Rd\u00A0at Howard Hughes Pkwy. 2 Right lanes blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913465/attachment_0.jpg",
+    "Latitude": 36.114469900000003,
+    "Longitude": -115.158985
   }
 ]
