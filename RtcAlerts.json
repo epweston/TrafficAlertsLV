@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67108,
-    "Timestamp": "2026-12-31 15:44",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Tropicana Ave",
-    "Impact": "Right lane blocked.",
-    "Notes": "3:44 PM, Dec 31 2026 Crash on SB I-15\u00A0at Tropicana Ave. Right lane blocked.",
-    "ImagePath": "",
-    "Latitude": 36.100677398719725,
-    "Longitude": -115.1805353164673
-  },
-  {
     "UniqueId": 67109,
     "Timestamp": "2026-12-31 15:52",
     "IncidentType": "Crash",
@@ -964,5 +950,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/01/file_attachments/3913770/attachment_0.jpg",
     "Latitude": 36.100677398719725,
     "Longitude": -115.1805353164673
+  },
+  {
+    "UniqueId": 67184,
+    "Timestamp": "2027-01-01 15:49",
+    "IncidentType": "Stalled vehicle",
+    "Direction": "NB",
+    "PrimaryRoad": "I-11",
+    "Relationship": "at",
+    "CrossStreet": "Auto Show Dr",
+    "Impact": "Right shoulder blocked.",
+    "Notes": "3:49 PM, Jan 01 2027 Stalled vehicle on NB I-11\u00A0at Auto Show Dr. Right shoulder blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/01/file_attachments/3913757/attachment_0.jpg",
+    "Latitude": 36.04604550983511,
+    "Longitude": -115.02263862305127
   }
 ]
