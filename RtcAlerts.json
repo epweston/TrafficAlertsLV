@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67048,
-    "Timestamp": "2026-12-31 02:54",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "before",
-    "CrossStreet": "Railroad Pass Casino Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "2:54 AM, Dec 31 2026 Crash on NB I-11\u00A0before Railroad Pass Casino Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3912871/attachment_0.png",
-    "Latitude": 35.968342972997235,
-    "Longitude": -114.91009383325343
-  },
-  {
     "UniqueId": 67049,
     "Timestamp": "2026-12-31 04:29",
     "IncidentType": "Crash",
@@ -1468,5 +1454,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/01/file_attachments/3913633/attachment_0.png",
     "Latitude": 36.195669100000003,
     "Longitude": -115.0263638
+  },
+  {
+    "UniqueId": 67167,
+    "Timestamp": "2027-01-01 02:48",
+    "IncidentType": "Update Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "to",
+    "CrossStreet": "Far Hills Ave",
+    "Impact": "Incident clear.",
+    "Notes": "2:48 AM, Jan 01 2027 Update Crash on SB 215 Western Beltway\u00A0to Far Hills Ave off-ramp. Incident clear.",
+    "ImagePath": "",
+    "Latitude": 36.181486768045396,
+    "Longitude": -115.34132270562058
   }
 ]
