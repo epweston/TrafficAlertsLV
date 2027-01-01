@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 67025,
-    "Timestamp": "2026-12-30 17:30",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "at",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:30 PM, Dec 30 2026 Crash on NB I-15\u00A0at Russell Rd. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912765/attachment_0.png",
-    "Latitude": 36.085973850000002,
-    "Longitude": -115.18076596
-  },
-  {
-    "UniqueId": 67026,
-    "Timestamp": "2026-12-30 17:35",
-    "IncidentType": "Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "Eastern Ave",
-    "Relationship": "after",
-    "CrossStreet": "I-11",
-    "Impact": "Left lane blocked.",
-    "Notes": "5:35 PM, Dec 30 2026 Crash on SB Eastern Ave\u00A0after I-11. Left lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912790/attachment_0.png",
-    "Latitude": 36.167915800000003,
-    "Longitude": -115.11588380000001
-  },
-  {
     "UniqueId": 67027,
     "Timestamp": "2026-12-30 17:45",
     "IncidentType": "Stalled vehicle",
@@ -1258,5 +1230,33 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913551/attachment_0.png",
     "Latitude": 36.121397100000003,
     "Longitude": -115.0831993
+  },
+  {
+    "UniqueId": 67128,
+    "Timestamp": "2026-12-31 17:34",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "Grand Canyon Dr",
+    "Relationship": "at",
+    "CrossStreet": "Cheyenne Ave",
+    "Impact": "Intersection Partially Blocked.",
+    "Notes": "5:34 PM, Dec 31 2026 Crash on SB Grand Canyon Dr\u00A0at Cheyenne Ave. Intersection Partially Blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913544/attachment_0.jpg",
+    "Latitude": 36.218512199999999,
+    "Longitude": -115.30635580000001
+  },
+  {
+    "UniqueId": 67129,
+    "Timestamp": "2026-12-31 17:36",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Buffalo Dr",
+    "Relationship": "at",
+    "CrossStreet": "Westcliff Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "5:36 PM, Dec 31 2026 Crash on NB Buffalo Dr\u00A0at Westcliff Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913554/attachment_0.png",
+    "Latitude": 36.174088699999999,
+    "Longitude": -115.25966940000001
   }
 ]
