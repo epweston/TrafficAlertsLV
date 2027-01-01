@@ -1,33 +1,5 @@
 [
   {
-    "UniqueId": 67038,
-    "Timestamp": "2026-12-30 19:45",
-    "IncidentType": "Crash",
-    "Direction": "EB",
-    "PrimaryRoad": "Summerlin Pkwy",
-    "Relationship": "at",
-    "CrossStreet": "Anasazi Dr",
-    "Impact": "Right lane blocked.",
-    "Notes": "7:45 PM, Dec 30 2026 Crash on EB Summerlin Pkwy\u00A0at Anasazi Dr. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912831/attachment_0.png",
-    "Latitude": 36.193165999999998,
-    "Longitude": -115.32371600000001
-  },
-  {
-    "UniqueId": 67039,
-    "Timestamp": "2026-12-30 20:02",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-11",
-    "Relationship": "to",
-    "CrossStreet": "Nb I-15",
-    "Impact": "All lanes are blocked.",
-    "Notes": "8:02 PM, Dec 30 2026 Crash on NB I-11 ramp to NB I-15. All lanes are blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912850/attachment_0.png",
-    "Latitude": 36.162990899999997,
-    "Longitude": -115.1604596
-  },
-  {
     "UniqueId": 67040,
     "Timestamp": "2026-12-30 20:11",
     "IncidentType": "Crash",
@@ -1300,5 +1272,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913608/attachment_0.png",
     "Latitude": 36.129711,
     "Longitude": -115.13700900000001
+  },
+  {
+    "UniqueId": 67145,
+    "Timestamp": "2026-12-31 20:03",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Hualapai Way",
+    "Relationship": "after",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "8:03 PM, Dec 31 2026 Crash on NB Hualapai Way\u00A0after Flamingo Rd. Left lane blocked.",
+    "ImagePath": "",
+    "Latitude": 36.115357500000002,
+    "Longitude": -115.314774
   }
 ]
