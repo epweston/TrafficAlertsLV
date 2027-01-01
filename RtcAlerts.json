@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67028,
-    "Timestamp": "2026-12-30 18:13",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "I-15",
-    "Relationship": "before",
-    "CrossStreet": "Russell Rd",
-    "Impact": "Center lane blocked.",
-    "Notes": "6:13 PM, Dec 30 2026 Crash on NB I-15\u00A0before Russell Rd. Center lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/30/file_attachments/3912815/attachment_0.png",
-    "Latitude": 36.085973850000002,
-    "Longitude": -115.18076596
-  },
-  {
     "UniqueId": 67029,
     "Timestamp": "2026-12-30 18:16",
     "IncidentType": "Crash",
@@ -1286,5 +1272,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913575/attachment_0.png",
     "Latitude": 36.173306500000002,
     "Longitude": -115.2242504
+  },
+  {
+    "UniqueId": 67134,
+    "Timestamp": "2026-12-31 18:13",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Hualapai Way",
+    "Relationship": "after",
+    "CrossStreet": "Flamingo Rd",
+    "Impact": "Left lane blocked.",
+    "Notes": "6:13 PM, Dec 31 2026 Crash on NB Hualapai Way\u00A0after Flamingo Rd. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3913576/attachment_0.png",
+    "Latitude": 36.115357500000002,
+    "Longitude": -115.314774
   }
 ]
