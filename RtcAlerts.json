@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67046,
-    "Timestamp": "2026-12-31 01:19",
-    "IncidentType": "Crash",
-    "Direction": "WB",
-    "PrimaryRoad": "215 Southern Beltway",
-    "Relationship": "before",
-    "CrossStreet": "Windmill Ln",
-    "Impact": "Right shoulder blocked.",
-    "Notes": "1:19 AM, Dec 31 2026 Crash on WB 215 Southern Beltway\u00A0before Windmill Ln. Right shoulder blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2026/12/31/file_attachments/3912863/attachment_0.png",
-    "Latitude": 36.042627600123957,
-    "Longitude": -115.13402582473329
-  },
-  {
     "UniqueId": 67047,
     "Timestamp": "2026-12-31 01:36",
     "IncidentType": "Crash",
@@ -1412,5 +1398,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/01/file_attachments/3913622/attachment_0.png",
     "Latitude": 36.066255059042923,
     "Longitude": -115.26065826416017
+  },
+  {
+    "UniqueId": 67161,
+    "Timestamp": "2027-01-01 01:25",
+    "IncidentType": "Crash",
+    "Direction": "SB",
+    "PrimaryRoad": "215 Western Beltway",
+    "Relationship": "to",
+    "CrossStreet": "Far Hills Ave",
+    "Impact": "Left lane blocked.",
+    "Notes": "1:25 AM, Jan 01 2027 Crash on SB 215 Western Beltway\u00A0to Far Hills Ave. Left lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/01/file_attachments/3913630/attachment_0.png",
+    "Latitude": 36.181486768045396,
+    "Longitude": -115.34132270562058
   }
 ]
