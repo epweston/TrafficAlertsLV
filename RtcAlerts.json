@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67167,
-    "Timestamp": "2027-01-01 02:48",
-    "IncidentType": "Update Crash",
-    "Direction": "SB",
-    "PrimaryRoad": "215 Western Beltway",
-    "Relationship": "to",
-    "CrossStreet": "Far Hills Ave",
-    "Impact": "Incident clear.",
-    "Notes": "2:48 AM, Jan 01 2027 Update Crash on SB 215 Western Beltway\u00A0to Far Hills Ave off-ramp. Incident clear.",
-    "ImagePath": "",
-    "Latitude": 36.181486768045396,
-    "Longitude": -115.34132270562058
-  },
-  {
     "UniqueId": 67169,
     "Timestamp": "2027-01-01 05:34",
     "IncidentType": "Crash",
@@ -306,5 +292,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/02/file_attachments/3913798/attachment_0.png",
     "Latitude": 36.143974367032428,
     "Longitude": -115.1712317755692
+  },
+  {
+    "UniqueId": 67192,
+    "Timestamp": "2027-01-02 03:47",
+    "IncidentType": "Crash",
+    "Direction": "NB",
+    "PrimaryRoad": "Maryland Pkwy",
+    "Relationship": "at",
+    "CrossStreet": "Bonneville Ave",
+    "Impact": "Right lane blocked.",
+    "Notes": "3:47 AM, Jan 02 2027 Crash on NB Maryland Pkwy\u00A0at Bonneville Ave. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/02/file_attachments/3913777/attachment_0.png",
+    "Latitude": 36.160036400000003,
+    "Longitude": -115.13653549999999
   }
 ]
