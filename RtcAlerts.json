@@ -1,19 +1,5 @@
 [
   {
-    "UniqueId": 67157,
-    "Timestamp": "2027-01-01 00:37",
-    "IncidentType": "Crash",
-    "Direction": "NB",
-    "PrimaryRoad": "Jones Blvd",
-    "Relationship": "to",
-    "CrossStreet": "215 Southern Beltway",
-    "Impact": "Right lane blocked.",
-    "Notes": "12:37 AM, Jan 01 2027 Crash on NB Jones Blvd\u00A0to 215 Southern Beltway. Right lane blocked.",
-    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/01/file_attachments/3913627/attachment_0.png",
-    "Latitude": 36.174100794708579,
-    "Longitude": -115.22413731670025
-  },
-  {
     "UniqueId": 67158,
     "Timestamp": "2027-01-01 00:57",
     "IncidentType": "Police activity",
@@ -390,5 +376,19 @@
     "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/02/file_attachments/3913790/attachment_0.png",
     "Latitude": 36.032730099999988,
     "Longitude": -115.2077869
+  },
+  {
+    "UniqueId": 67188,
+    "Timestamp": "2027-01-02 00:44",
+    "IncidentType": "Crash",
+    "Direction": "EB",
+    "PrimaryRoad": "Desert Inn Rd",
+    "Relationship": "at",
+    "CrossStreet": "University Center Dr",
+    "Impact": "Right lane blocked.",
+    "Notes": "12:44 AM, Jan 02 2027 Crash on EB Desert Inn Rd\u00A0at University Center Dr. Right lane blocked.",
+    "ImagePath": "https://content.govdelivery.com/attachments/NVRTC/2027/01/02/file_attachments/3913792/attachment_0.png",
+    "Latitude": 36.129843100000002,
+    "Longitude": -115.14594150000001
   }
 ]
